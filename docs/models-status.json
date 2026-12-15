@@ -1,0 +1,4724 @@
+{
+  "generatedAt": "2026-12-15T00:58:12.321Z",
+  "capturedDate": "2026-12-15",
+  "totalTracked": 7972,
+  "upcomingDeprecationsCount": 354,
+  "deprecations": [
+    {
+      "modelId": "gemini-2.5-flash",
+      "bareModelId": "gemini-2.5-flash",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2026-10-20",
+      "daysUntil": -56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-2.5-flash-lite",
+      "bareModelId": "gemini-2.5-flash-lite",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2026-10-20",
+      "daysUntil": -56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-2.5-pro",
+      "bareModelId": "gemini-2.5-pro",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2026-10-20",
+      "daysUntil": -56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/deepseek-ai/deepseek-ocr-maas",
+      "bareModelId": "deepseek-ocr-maas",
+      "provider": "vertex_ai",
+      "deprecationDate": "2026-10-21",
+      "daysUntil": -55,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-omni-flash-preview",
+      "bareModelId": "gemini-omni-flash-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-10-22",
+      "daysUntil": -54,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/veo-3.1-fast-generate-preview",
+      "bareModelId": "veo-3.1-fast-generate-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-10-22",
+      "daysUntil": -54,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/veo-3.1-generate-preview",
+      "bareModelId": "veo-3.1-generate-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-10-22",
+      "daysUntil": -54,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/veo-3.1-lite-generate-preview",
+      "bareModelId": "veo-3.1-lite-generate-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-10-22",
+      "daysUntil": -54,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-3.5-turbo",
+      "bareModelId": "ft:gpt-3.5-turbo",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-3.5-turbo-0125",
+      "bareModelId": "ft:gpt-3.5-turbo-0125",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-3.5-turbo-0613",
+      "bareModelId": "ft:gpt-3.5-turbo-0613",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4-0613",
+      "bareModelId": "ft:gpt-4-0613",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4.1-nano-2025-04-14",
+      "bareModelId": "ft:gpt-4.1-nano-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:o4-mini-2025-04-16",
+      "bareModelId": "ft:o4-mini-2025-04-16",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/deep-research-pro-preview-12-2025",
+      "bareModelId": "deep-research-pro-preview-12-2025",
+      "provider": "gemini",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-3.5-turbo",
+      "bareModelId": "gpt-3.5-turbo",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-3.5-turbo-0125",
+      "bareModelId": "gpt-3.5-turbo-0125",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-3.5-turbo-16k",
+      "bareModelId": "gpt-3.5-turbo-16k",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4",
+      "bareModelId": "gpt-4",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4-0613",
+      "bareModelId": "gpt-4-0613",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4-1106-preview",
+      "bareModelId": "gpt-4-1106-preview",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4-turbo",
+      "bareModelId": "gpt-4-turbo",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4-turbo-2024-04-09",
+      "bareModelId": "gpt-4-turbo-2024-04-09",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1-nano",
+      "bareModelId": "gpt-4.1-nano",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1-nano-2025-04-14",
+      "bareModelId": "gpt-4.1-nano-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o1",
+      "bareModelId": "o1",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o1-2024-12-17",
+      "bareModelId": "o1-2024-12-17",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o1-pro",
+      "bareModelId": "o1-pro",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o1-pro-2025-03-19",
+      "bareModelId": "o1-pro-2025-03-19",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3-mini",
+      "bareModelId": "o3-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3-mini-2025-01-31",
+      "bareModelId": "o3-mini-2025-01-31",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o4-mini",
+      "bareModelId": "o4-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o4-mini-2025-04-16",
+      "bareModelId": "o4-mini-2025-04-16",
+      "provider": "openai",
+      "deprecationDate": "2026-10-23",
+      "daysUntil": -53,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1024-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1024-x-1536/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1536-x-1024/gpt-image-1",
+      "bareModelId": "gpt-image-1",
+      "provider": "azure",
+      "deprecationDate": "2026-10-28",
+      "daysUntil": -48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/glm-5-2",
+      "bareModelId": "glm-5-2",
+      "provider": "mistral",
+      "deprecationDate": "2026-10-31",
+      "daysUntil": -45,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/zai-glm-5-2",
+      "bareModelId": "zai-glm-5-2",
+      "provider": "mistral",
+      "deprecationDate": "2026-10-31",
+      "daysUntil": -45,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/sora-2",
+      "bareModelId": "sora-2",
+      "provider": "azure",
+      "deprecationDate": "2026-11-02",
+      "daysUntil": -43,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "xai/grok-imagine-image-quality",
+      "bareModelId": "grok-imagine-image-quality",
+      "provider": "xai",
+      "deprecationDate": "2026-11-02",
+      "daysUntil": -43,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "xai/grok-imagine-image-quality-20260403",
+      "bareModelId": "grok-imagine-image-quality-20260403",
+      "provider": "xai",
+      "deprecationDate": "2026-11-02",
+      "daysUntil": -43,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "xai/grok-imagine-image-quality-latest",
+      "bareModelId": "grok-imagine-image-quality-latest",
+      "provider": "xai",
+      "deprecationDate": "2026-11-02",
+      "daysUntil": -43,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-omni-flash-preview",
+      "bareModelId": "gemini-omni-flash-preview",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2026-11-06",
+      "daysUntil": -39,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-embedding-2-preview",
+      "bareModelId": "gemini-embedding-2-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-11-06",
+      "daysUntil": -39,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "bareModelId": "anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "bareModelId": "anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/invoke/anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "bareModelId": "anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "eu.anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "bareModelId": "eu.anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "eu.anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "bareModelId": "eu.anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "eu.anthropic.claude-3-7-sonnet-20250219-v1:0",
+      "bareModelId": "eu.anthropic.claude-3-7-sonnet-20250219-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "bareModelId": "us.anthropic.claude-3-5-sonnet-20240620-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "bareModelId": "us.anthropic.claude-3-5-sonnet-20241022-v2:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-13",
+      "daysUntil": -32,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/codex-mini",
+      "bareModelId": "codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-17",
+      "daysUntil": -28,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/codex-mini",
+      "bareModelId": "codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-17",
+      "daysUntil": -28,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/codex-mini",
+      "bareModelId": "codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-17",
+      "daysUntil": -28,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o1",
+      "bareModelId": "o1",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o1-2024-12-17",
+      "bareModelId": "o1-2024-12-17",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o3",
+      "bareModelId": "o3",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o3-2025-04-16",
+      "bareModelId": "o3-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o3-deep-research",
+      "bareModelId": "o3-deep-research",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o3-mini",
+      "bareModelId": "o3-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o3-mini-2025-01-31",
+      "bareModelId": "o3-mini-2025-01-31",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o4-mini",
+      "bareModelId": "o4-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/o4-mini-2025-04-16",
+      "bareModelId": "o4-mini-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o1",
+      "bareModelId": "o1",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o1-2024-12-17",
+      "bareModelId": "o1-2024-12-17",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3",
+      "bareModelId": "o3",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-2025-04-16",
+      "bareModelId": "o3-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-deep-research",
+      "bareModelId": "o3-deep-research",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-mini",
+      "bareModelId": "o3-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-mini-2025-01-31",
+      "bareModelId": "o3-mini-2025-01-31",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-pro",
+      "bareModelId": "o3-pro",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o3-pro-2025-06-10",
+      "bareModelId": "o3-pro-2025-06-10",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o4-mini",
+      "bareModelId": "o4-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/o4-mini-2025-04-16",
+      "bareModelId": "o4-mini-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/o3-mini",
+      "bareModelId": "o3-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/o3-mini-2025-01-31",
+      "bareModelId": "o3-mini-2025-01-31",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o1",
+      "bareModelId": "o1",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o1-2024-12-17",
+      "bareModelId": "o1-2024-12-17",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o3",
+      "bareModelId": "o3",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o3-2025-04-16",
+      "bareModelId": "o3-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o3-deep-research",
+      "bareModelId": "o3-deep-research",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o3-mini",
+      "bareModelId": "o3-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o3-mini-2025-01-31",
+      "bareModelId": "o3-mini-2025-01-31",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o4-mini",
+      "bareModelId": "o4-mini",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/o4-mini-2025-04-16",
+      "bareModelId": "o4-mini-2025-04-16",
+      "provider": "azure",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "xai/grok-build-0.1",
+      "bareModelId": "grok-build-0.1",
+      "provider": "xai",
+      "deprecationDate": "2026-11-19",
+      "daysUntil": -26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ai21.jamba-1-5-large-v1:0",
+      "bareModelId": "ai21.jamba-1-5-large-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-26",
+      "daysUntil": -19,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ai21.jamba-1-5-mini-v1:0",
+      "bareModelId": "ai21.jamba-1-5-mini-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-26",
+      "daysUntil": -19,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/claude_platform/claude-sonnet-4-5",
+      "bareModelId": "claude-sonnet-4-5",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "claude-sonnet-4-5",
+      "bareModelId": "claude-sonnet-4-5",
+      "provider": "anthropic",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "claude-sonnet-4-5-20250929",
+      "bareModelId": "claude-sonnet-4-5-20250929",
+      "provider": "anthropic",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "eu.twelvelabs.marengo-embed-2-7-v1:0",
+      "bareModelId": "eu.twelvelabs.marengo-embed-2-7-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "twelvelabs.marengo-embed-2-7-v1:0",
+      "bareModelId": "twelvelabs.marengo-embed-2-7-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.twelvelabs.marengo-embed-2-7-v1:0",
+      "bareModelId": "us.twelvelabs.marengo-embed-2-7-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2026-11-30",
+      "daysUntil": -15,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "1024-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "1024-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "1024-x-1536/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "1024-x-1536/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "1536-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "1536-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "chatgpt-image-latest",
+      "bareModelId": "chatgpt-image-latest",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "gemini/gemini-2.5-flash",
+      "bareModelId": "gemini-2.5-flash",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "CRITICAL"
+    },
+    {
+      "modelId": "gemini/gemini-2.5-pro",
+      "bareModelId": "gemini-2.5-pro",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1536/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1024-x-1536/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1536-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "high/1536-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1536/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1536/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1024-x-1536/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1536-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1536-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "low/1536-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1536/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1536/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1024-x-1536/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1536-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1536-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "medium/1536-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1024-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1024-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1024-x-1536/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1024-x-1536/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1536-x-1024/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "standard/1536-x-1024/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-01",
+      "daysUntil": -14,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-omni-1.1-flash",
+      "bareModelId": "gemini-omni-1.1-flash",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-10",
+      "daysUntil": -5,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5",
+      "bareModelId": "gpt-5",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-2025-08-07",
+      "bareModelId": "gpt-5-2025-08-07",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-mini",
+      "bareModelId": "gpt-5-mini",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-mini-2025-08-07",
+      "bareModelId": "gpt-5-mini-2025-08-07",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-nano-2025-08-07",
+      "bareModelId": "gpt-5-nano-2025-08-07",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-pro",
+      "bareModelId": "gpt-5-pro",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5-pro-2025-10-06",
+      "bareModelId": "gpt-5-pro-2025-10-06",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3",
+      "bareModelId": "o3",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3-2025-04-16",
+      "bareModelId": "o3-2025-04-16",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3-pro",
+      "bareModelId": "o3-pro",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "o3-pro-2025-06-10",
+      "bareModelId": "o3-pro-2025-06-10",
+      "provider": "openai",
+      "deprecationDate": "2026-12-11",
+      "daysUntil": -4,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-live-2.5-flash-native-audio",
+      "bareModelId": "gemini-live-2.5-flash-native-audio",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2026-12-13",
+      "daysUntil": -2,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/gemini-2.5-flash-native-audio",
+      "bareModelId": "gemini-2.5-flash-native-audio",
+      "provider": "vertex_ai",
+      "deprecationDate": "2026-12-13",
+      "daysUntil": -2,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/tts-1",
+      "bareModelId": "tts-1",
+      "provider": "azure",
+      "deprecationDate": "2026-12-15",
+      "daysUntil": 0,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/tts-1-hd",
+      "bareModelId": "tts-1-hd",
+      "provider": "azure",
+      "deprecationDate": "2026-12-15",
+      "daysUntil": 0,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-4-argon",
+      "bareModelId": "gemini-4-argon",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-15",
+      "daysUntil": 0,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/lyria-realtime-exp",
+      "bareModelId": "lyria-realtime-exp",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-15",
+      "daysUntil": 0,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "inclusionai/ling-3.0-flash-vl",
+      "bareModelId": "ling-3.0-flash-vl",
+      "provider": "inclusionai",
+      "deprecationDate": "2026-12-15",
+      "daysUntil": 0,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-2.5-flash-preview-tts",
+      "bareModelId": "gemini-2.5-flash-preview-tts",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-18",
+      "daysUntil": 3,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-2.5-flash-preview-tts",
+      "bareModelId": "gemini-2.5-flash-preview-tts",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-18",
+      "daysUntil": 3,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-2.5-pro-preview-tts",
+      "bareModelId": "gemini-2.5-pro-preview-tts",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-18",
+      "daysUntil": 3,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-3.1-flash-tts-preview",
+      "bareModelId": "gemini-3.1-flash-tts-preview",
+      "provider": "gemini",
+      "deprecationDate": "2026-12-18",
+      "daysUntil": 3,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "microsoft/phi-4",
+      "bareModelId": "phi-4",
+      "provider": "microsoft",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/codestral-2508",
+      "bareModelId": "codestral-2508",
+      "provider": "mistral",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/codestral-latest",
+      "bareModelId": "codestral-latest",
+      "provider": "mistral",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-code-fim-latest",
+      "bareModelId": "mistral-code-fim-latest",
+      "provider": "mistral",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-code-latest",
+      "bareModelId": "mistral-code-latest",
+      "provider": "mistral",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistralai/codestral-2508",
+      "bareModelId": "codestral-2508",
+      "provider": "mistralai",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistralai/codestral-2508:batch",
+      "bareModelId": "codestral-2508:batch",
+      "provider": "mistralai",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "z-ai/glm-4.5",
+      "bareModelId": "glm-4.5",
+      "provider": "z-ai",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "z-ai/glm-4.5v",
+      "bareModelId": "glm-4.5v",
+      "provider": "z-ai",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "z-ai/glm-4.7",
+      "bareModelId": "glm-4.7",
+      "provider": "z-ai",
+      "deprecationDate": "2026-12-31",
+      "daysUntil": 16,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-tts",
+      "bareModelId": "gpt-4o-mini-tts",
+      "provider": "openai",
+      "deprecationDate": "2027-01-06",
+      "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-tts-2025-03-20",
+      "bareModelId": "gpt-4o-mini-tts-2025-03-20",
+      "provider": "openai",
+      "deprecationDate": "2027-01-06",
+      "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-tts-2025-12-15",
+      "bareModelId": "gpt-4o-mini-tts-2025-12-15",
+      "provider": "openai",
+      "deprecationDate": "2027-01-06",
+      "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "tts-1",
+      "bareModelId": "tts-1",
+      "provider": "openai",
+      "deprecationDate": "2027-01-06",
+      "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "tts-1-hd",
+      "bareModelId": "tts-1-hd",
+      "provider": "openai",
+      "deprecationDate": "2027-01-06",
+      "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "inclusionai/lingsante-3.1-air-vl",
+      "bareModelId": "lingsante-3.1-air-vl",
+      "provider": "inclusionai",
+      "deprecationDate": "2027-01-10",
+      "daysUntil": 26,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "openai/gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "openai",
+      "deprecationDate": "2027-01-13",
+      "daysUntil": 29,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "azure",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "azure",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "azure",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o-2024-05-13",
+      "bareModelId": "gpt-4o-2024-05-13",
+      "provider": "azure",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4.1-2025-04-14",
+      "bareModelId": "ft:gpt-4.1-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4.1-mini-2025-04-14",
+      "bareModelId": "ft:gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4o-2024-08-06",
+      "bareModelId": "ft:gpt-4o-2024-08-06",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4o-2024-11-20",
+      "bareModelId": "ft:gpt-4o-2024-11-20",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "ft:gpt-4o-mini-2024-07-18",
+      "bareModelId": "ft:gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1",
+      "bareModelId": "gpt-4.1",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1-2025-04-14",
+      "bareModelId": "gpt-4.1-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4.1-mini-2025-04-14",
+      "bareModelId": "gpt-4.1-mini-2025-04-14",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o",
+      "bareModelId": "gpt-4o",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini",
+      "bareModelId": "gpt-4o-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-2024-07-18",
+      "bareModelId": "gpt-4o-mini-2024-07-18",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2",
+      "bareModelId": "gpt-realtime-2",
+      "provider": "azure",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-audio-preview-2024-12-17",
+      "bareModelId": "gpt-4o-audio-preview-2024-12-17",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-audio-preview-2025-06-03",
+      "bareModelId": "gpt-4o-audio-preview-2025-06-03",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-audio-preview-2024-12-17",
+      "bareModelId": "gpt-4o-mini-audio-preview-2024-12-17",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-realtime-preview-2024-12-17",
+      "bareModelId": "gpt-4o-mini-realtime-preview-2024-12-17",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-transcribe-2025-03-20",
+      "bareModelId": "gpt-4o-mini-transcribe-2025-03-20",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-audio",
+      "bareModelId": "gpt-audio",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-audio-2025-08-28",
+      "bareModelId": "gpt-audio-2025-08-28",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-audio-mini",
+      "bareModelId": "gpt-audio-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-audio-mini-2025-12-15",
+      "bareModelId": "gpt-audio-mini-2025-12-15",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-realtime",
+      "bareModelId": "gpt-realtime",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-realtime-2025-08-28",
+      "bareModelId": "gpt-realtime-2025-08-28",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-realtime-mini",
+      "bareModelId": "gpt-realtime-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-realtime-mini-2025-12-15",
+      "bareModelId": "gpt-realtime-mini-2025-12-15",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/claude_platform/claude-opus-4-5",
+      "bareModelId": "claude-opus-4-5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-01-22",
+      "daysUntil": 38,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "claude-opus-4-5",
+      "bareModelId": "claude-opus-4-5",
+      "provider": "anthropic",
+      "deprecationDate": "2027-01-22",
+      "daysUntil": 38,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "claude-opus-4-5-20251101",
+      "bareModelId": "claude-opus-4-5-20251101",
+      "provider": "anthropic",
+      "deprecationDate": "2027-01-22",
+      "daysUntil": 38,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-3.6-flash",
+      "bareModelId": "gemini-3.6-flash",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-3.7-flash",
+      "bareModelId": "gemini-3.7-flash",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/gemini-3.6-flash",
+      "bareModelId": "gemini-3.6-flash",
+      "provider": "vertex_ai",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/gemini-3.7-flash",
+      "bareModelId": "gemini-3.7-flash",
+      "provider": "vertex_ai",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.5-cyber-preview",
+      "bareModelId": "gpt-5.5-cyber-preview",
+      "provider": "openai",
+      "deprecationDate": "2027-02-01",
+      "daysUntil": 48,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/chat-latest",
+      "bareModelId": "chat-latest",
+      "provider": "azure",
+      "deprecationDate": "2027-02-02",
+      "daysUntil": 49,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-chat-latest",
+      "bareModelId": "gpt-chat-latest",
+      "provider": "azure",
+      "deprecationDate": "2027-02-02",
+      "daysUntil": 49,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-chat-latest",
+      "bareModelId": "gpt-chat-latest",
+      "provider": "azure",
+      "deprecationDate": "2027-02-02",
+      "daysUntil": 49,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5",
+      "bareModelId": "gpt-5",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-2025-08-07",
+      "bareModelId": "gpt-5-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-nano-2025-08-07",
+      "bareModelId": "gpt-5-nano-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5",
+      "bareModelId": "gpt-5",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-2025-08-07",
+      "bareModelId": "gpt-5-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-nano-2025-08-07",
+      "bareModelId": "gpt-5-nano-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5",
+      "bareModelId": "gpt-5",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-2025-08-07",
+      "bareModelId": "gpt-5-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-nano-2025-08-07",
+      "bareModelId": "gpt-5-nano-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-2",
+      "bareModelId": "gpt-image-2",
+      "provider": "openai",
+      "deprecationDate": "2027-02-10",
+      "daysUntil": 57,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-image-2-2026-04-21",
+      "bareModelId": "gpt-image-2-2026-04-21",
+      "provider": "openai",
+      "deprecationDate": "2027-02-10",
+      "daysUntil": 57,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-transcribe",
+      "bareModelId": "gpt-4o-transcribe",
+      "provider": "azure",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/whisper",
+      "bareModelId": "whisper",
+      "provider": "azure",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/whisper-1",
+      "bareModelId": "whisper-1",
+      "provider": "azure",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-transcribe",
+      "bareModelId": "gpt-4o-mini-transcribe",
+      "provider": "openai",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-mini-transcribe-2025-12-15",
+      "bareModelId": "gpt-4o-mini-transcribe-2025-12-15",
+      "provider": "openai",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-transcribe",
+      "bareModelId": "gpt-4o-transcribe",
+      "provider": "openai",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-4o-transcribe-diarize",
+      "bareModelId": "gpt-4o-transcribe-diarize",
+      "provider": "openai",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "whisper-1",
+      "bareModelId": "whisper-1",
+      "provider": "openai",
+      "deprecationDate": "2027-02-26",
+      "daysUntil": 73,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-audio",
+      "bareModelId": "gpt-audio",
+      "provider": "azure",
+      "deprecationDate": "2027-03-02",
+      "daysUntil": 77,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-audio-2025-08-28",
+      "bareModelId": "gpt-audio-2025-08-28",
+      "provider": "azure",
+      "deprecationDate": "2027-03-02",
+      "daysUntil": 77,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime",
+      "bareModelId": "gpt-realtime",
+      "provider": "azure",
+      "deprecationDate": "2027-03-02",
+      "daysUntil": 77,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2025-08-28",
+      "bareModelId": "gpt-realtime-2025-08-28",
+      "provider": "azure",
+      "deprecationDate": "2027-03-02",
+      "daysUntil": 77,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-2.5-flash-image",
+      "bareModelId": "gemini-2.5-flash-image",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2027-03-15",
+      "daysUntil": 90,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-2.5-flash-image",
+      "bareModelId": "gemini-2.5-flash-image",
+      "provider": "gemini",
+      "deprecationDate": "2027-03-15",
+      "daysUntil": 90,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-2.5-flash-image",
+      "bareModelId": "gemini-2.5-flash-image",
+      "provider": "google",
+      "deprecationDate": "2027-03-15",
+      "daysUntil": 90,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/gemini-2.5-flash-image",
+      "bareModelId": "gemini-2.5-flash-image",
+      "provider": "vertex_ai-language-models",
+      "deprecationDate": "2027-03-15",
+      "daysUntil": 90,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "vertex_ai/virtual-try-on-001",
+      "bareModelId": "virtual-try-on-001",
+      "provider": "vertex_ai",
+      "deprecationDate": "2027-03-15",
+      "daysUntil": 90,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-codex",
+      "bareModelId": "gpt-5-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-03-17",
+      "daysUntil": 92,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-codex",
+      "bareModelId": "gpt-5-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-03-17",
+      "daysUntil": 92,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-codex",
+      "bareModelId": "gpt-5-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-03-17",
+      "daysUntil": 92,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "eu.twelvelabs.pegasus-1-2-v1:0",
+      "bareModelId": "eu.twelvelabs.pegasus-1-2-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-22",
+      "daysUntil": 97,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "global.twelvelabs.pegasus-1-2-v1:0",
+      "bareModelId": "global.twelvelabs.pegasus-1-2-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-22",
+      "daysUntil": 97,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "twelvelabs.pegasus-1-2-v1:0",
+      "bareModelId": "twelvelabs.pegasus-1-2-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-22",
+      "daysUntil": 97,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.twelvelabs.pegasus-1-2-v1:0",
+      "bareModelId": "us.twelvelabs.pegasus-1-2-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-22",
+      "daysUntil": 97,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-northeast-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-northeast-1/mistral.voxtral-mini-3b-2507",
+      "bareModelId": "mistral.voxtral-mini-3b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-northeast-1/mistral.voxtral-small-24b-2507",
+      "bareModelId": "mistral.voxtral-small-24b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-northeast-1/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-2/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-2/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-2/mistral.voxtral-mini-3b-2507",
+      "bareModelId": "mistral.voxtral-mini-3b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-2/mistral.voxtral-small-24b-2507",
+      "bareModelId": "mistral.voxtral-small-24b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-3/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ca-central-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ca-central-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ca-central-1/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ca-central-1/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-central-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-north-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-south-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/mistral.voxtral-mini-3b-2507",
+      "bareModelId": "mistral.voxtral-mini-3b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/mistral.voxtral-small-24b-2507",
+      "bareModelId": "mistral.voxtral-small-24b-2507",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-3/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-3/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-2/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-2/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-east-1/nvidia.nemotron-nano-12b-v2",
+      "bareModelId": "nvidia.nemotron-nano-12b-v2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-east-1/nvidia.nemotron-nano-9b-v2",
+      "bareModelId": "nvidia.nemotron-nano-9b-v2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-west-1/nvidia.nemotron-nano-12b-v2",
+      "bareModelId": "nvidia.nemotron-nano-12b-v2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-west-1/nvidia.nemotron-nano-9b-v2",
+      "bareModelId": "nvidia.nemotron-nano-9b-v2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/minimax.minimax-m2.1",
+      "bareModelId": "minimax.minimax-m2.1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/moonshotai.kimi-k2-thinking",
+      "bareModelId": "moonshotai.kimi-k2-thinking",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "meta.llama3-1-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-1-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "meta.llama3-1-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-1-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral.mistral-7b-instruct-v0:2",
+      "bareModelId": "mistral.mistral-7b-instruct-v0:2",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "bareModelId": "mistral.mixtral-8x7b-instruct-v0:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.meta.llama3-1-70b-instruct-v1:0",
+      "bareModelId": "us.meta.llama3-1-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.meta.llama3-1-8b-instruct-v1:0",
+      "bareModelId": "us.meta.llama3-1-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-03-30",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "bareModelId": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "provider": "gemini",
+      "deprecationDate": "2027-03-31",
+      "daysUntil": 106,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-2.5-flash-native-audio-preview-12-2025",
+      "bareModelId": "gemini-2.5-flash-native-audio-preview-12-2025",
+      "provider": "gemini",
+      "deprecationDate": "2027-03-31",
+      "daysUntil": 106,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "openai",
+      "deprecationDate": "2027-04-01",
+      "daysUntil": 107,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.1-2025-11-13",
+      "bareModelId": "gpt-5.1-2025-11-13",
+      "provider": "openai",
+      "deprecationDate": "2027-04-01",
+      "daysUntil": 107,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.3-codex",
+      "bareModelId": "gpt-5.3-codex",
+      "provider": "openai",
+      "deprecationDate": "2027-04-01",
+      "daysUntil": 107,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.4-nano",
+      "bareModelId": "gpt-5.4-nano",
+      "provider": "openai",
+      "deprecationDate": "2027-04-01",
+      "daysUntil": 107,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-5.4-nano-2026-03-17",
+      "bareModelId": "gpt-5.4-nano-2026-03-17",
+      "provider": "openai",
+      "deprecationDate": "2027-04-01",
+      "daysUntil": 107,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-audio-mini-2025-10-06",
+      "bareModelId": "gpt-audio-mini-2025-10-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-06",
+      "daysUntil": 112,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-mini-2025-10-06",
+      "bareModelId": "gpt-realtime-mini-2025-10-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-06",
+      "daysUntil": 112,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-pro",
+      "bareModelId": "gpt-5-pro",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-pro",
+      "bareModelId": "gpt-5-pro",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1024-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1024-x-1536/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/high/1536-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1024-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1024-x-1536/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/low/1536-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1024-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1024-x-1536/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/medium/1536-x-1024/gpt-image-1-mini",
+      "bareModelId": "gpt-image-1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-pro",
+      "bareModelId": "gpt-5-pro",
+      "provider": "azure",
+      "deprecationDate": "2027-04-07",
+      "daysUntil": 113,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "claude-sonnet-4-5-20250929-v1:0",
+      "bareModelId": "claude-sonnet-4-5-20250929-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-08",
+      "daysUntil": 114,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4.1",
+      "bareModelId": "gpt-4.1",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4.1-nano",
+      "bareModelId": "gpt-4.1-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o",
+      "bareModelId": "gpt-4o",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o-mini",
+      "bareModelId": "gpt-4o-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-4o-mini-2024-07-18",
+      "bareModelId": "gpt-4o-mini-2024-07-18",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global-standard/gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global-standard/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global-standard/gpt-4o-mini",
+      "bareModelId": "gpt-4o-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global/gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1",
+      "bareModelId": "gpt-4.1",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1-2025-04-14",
+      "bareModelId": "gpt-4.1-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1-mini-2025-04-14",
+      "bareModelId": "gpt-4.1-mini-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1-nano",
+      "bareModelId": "gpt-4.1-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4.1-nano-2025-04-14",
+      "bareModelId": "gpt-4.1-nano-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o",
+      "bareModelId": "gpt-4o",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-mini",
+      "bareModelId": "gpt-4o-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-mini-2024-07-18",
+      "bareModelId": "gpt-4o-mini-2024-07-18",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-4.1",
+      "bareModelId": "gpt-4.1",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-4o",
+      "bareModelId": "gpt-4o",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1",
+      "bareModelId": "gpt-4.1",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1-2025-04-14",
+      "bareModelId": "gpt-4.1-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1-mini-2025-04-14",
+      "bareModelId": "gpt-4.1-mini-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1-nano",
+      "bareModelId": "gpt-4.1-nano",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4.1-nano-2025-04-14",
+      "bareModelId": "gpt-4.1-nano-2025-04-14",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o",
+      "bareModelId": "gpt-4o",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o-2024-08-06",
+      "bareModelId": "gpt-4o-2024-08-06",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o-2024-11-20",
+      "bareModelId": "gpt-4o-2024-11-20",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o-mini",
+      "bareModelId": "gpt-4o-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-4o-mini-2024-07-18",
+      "bareModelId": "gpt-4o-mini-2024-07-18",
+      "provider": "azure",
+      "deprecationDate": "2027-04-14",
+      "daysUntil": 120,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-transcribe-diarize",
+      "bareModelId": "gpt-4o-transcribe-diarize",
+      "provider": "azure",
+      "deprecationDate": "2027-04-15",
+      "daysUntil": 121,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/text-embedding-3-large",
+      "bareModelId": "text-embedding-3-large",
+      "provider": "azure",
+      "deprecationDate": "2027-04-15",
+      "daysUntil": 121,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/text-embedding-3-small",
+      "bareModelId": "text-embedding-3-small",
+      "provider": "azure",
+      "deprecationDate": "2027-04-15",
+      "daysUntil": 121,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/text-embedding-ada-002",
+      "bareModelId": "text-embedding-ada-002",
+      "provider": "azure",
+      "deprecationDate": "2027-04-15",
+      "daysUntil": 121,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-northeast-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-south-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-2/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/ap-southeast-3/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-central-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-north-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-south-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/eu-west-2/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/sa-east-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-1/zai.glm-5",
+      "bareModelId": "zai.glm-5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-east-2/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/moonshotai.kimi-k2.5",
+      "bareModelId": "moonshotai.kimi-k2.5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-west-2/zai.glm-5",
+      "bareModelId": "zai.glm-5",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-25",
+      "daysUntil": 131,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-east-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "bareModelId": "anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-27",
+      "daysUntil": 133,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-west-1/anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "bareModelId": "anthropic.claude-sonnet-4-5-20250929-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-04-27",
+      "daysUntil": 133,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-large-2512",
+      "bareModelId": "mistral-large-2512",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium",
+      "bareModelId": "mistral-medium",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium-2604",
+      "bareModelId": "mistral-medium-2604",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium-3",
+      "bareModelId": "mistral-medium-3",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium-3-5",
+      "bareModelId": "mistral-medium-3-5",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium-3.5",
+      "bareModelId": "mistral-medium-3.5",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-medium-latest",
+      "bareModelId": "mistral-medium-latest",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-vibe-cli-latest",
+      "bareModelId": "mistral-vibe-cli-latest",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/mistral-vibe-cli-with-tools",
+      "bareModelId": "mistral-vibe-cli-with-tools",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-2602",
+      "bareModelId": "voxtral-mini-2602",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-latest",
+      "bareModelId": "voxtral-mini-latest",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-realtime-2602",
+      "bareModelId": "voxtral-mini-realtime-2602",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-realtime-latest",
+      "bareModelId": "voxtral-mini-realtime-latest",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-transcribe-realtime-2602",
+      "bareModelId": "voxtral-mini-transcribe-realtime-2602",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "mistral/voxtral-mini-tts-2603",
+      "bareModelId": "voxtral-mini-tts-2603",
+      "provider": "mistral",
+      "deprecationDate": "2027-04-30",
+      "daysUntil": 136,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini/gemini-3.1-flash-lite",
+      "bareModelId": "gemini-3.1-flash-lite",
+      "provider": "gemini",
+      "deprecationDate": "2027-05-07",
+      "daysUntil": 143,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-west-1/meta.llama3-70b-instruct-v1:0",
+      "bareModelId": "meta.llama3-70b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "bedrock/us-gov-west-1/meta.llama3-8b-instruct-v1:0",
+      "bareModelId": "meta.llama3-8b-instruct-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.sd3-5-large-v1:0",
+      "bareModelId": "stability.sd3-5-large-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-conservative-upscale-v1:0",
+      "bareModelId": "stability.stable-conservative-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-creative-upscale-v1:0",
+      "bareModelId": "stability.stable-creative-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-fast-upscale-v1:0",
+      "bareModelId": "stability.stable-fast-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-control-sketch-v1:0",
+      "bareModelId": "stability.stable-image-control-sketch-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-control-structure-v1:0",
+      "bareModelId": "stability.stable-image-control-structure-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-core-v1:1",
+      "bareModelId": "stability.stable-image-core-v1:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-erase-object-v1:0",
+      "bareModelId": "stability.stable-image-erase-object-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-inpaint-v1:0",
+      "bareModelId": "stability.stable-image-inpaint-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-remove-background-v1:0",
+      "bareModelId": "stability.stable-image-remove-background-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-search-recolor-v1:0",
+      "bareModelId": "stability.stable-image-search-recolor-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-search-replace-v1:0",
+      "bareModelId": "stability.stable-image-search-replace-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-style-guide-v1:0",
+      "bareModelId": "stability.stable-image-style-guide-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-image-ultra-v1:1",
+      "bareModelId": "stability.stable-image-ultra-v1:1",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-outpaint-v1:0",
+      "bareModelId": "stability.stable-outpaint-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "stability.stable-style-transfer-v1:0",
+      "bareModelId": "stability.stable-style-transfer-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-conservative-upscale-v1:0",
+      "bareModelId": "us.stability.stable-conservative-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-creative-upscale-v1:0",
+      "bareModelId": "us.stability.stable-creative-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-fast-upscale-v1:0",
+      "bareModelId": "us.stability.stable-fast-upscale-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-control-sketch-v1:0",
+      "bareModelId": "us.stability.stable-image-control-sketch-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-control-structure-v1:0",
+      "bareModelId": "us.stability.stable-image-control-structure-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-erase-object-v1:0",
+      "bareModelId": "us.stability.stable-image-erase-object-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-inpaint-v1:0",
+      "bareModelId": "us.stability.stable-image-inpaint-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-remove-background-v1:0",
+      "bareModelId": "us.stability.stable-image-remove-background-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-search-recolor-v1:0",
+      "bareModelId": "us.stability.stable-image-search-recolor-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-search-replace-v1:0",
+      "bareModelId": "us.stability.stable-image-search-replace-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-image-style-guide-v1:0",
+      "bareModelId": "us.stability.stable-image-style-guide-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-outpaint-v1:0",
+      "bareModelId": "us.stability.stable-outpaint-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "us.stability.stable-style-transfer-v1:0",
+      "bareModelId": "us.stability.stable-style-transfer-v1:0",
+      "provider": "bedrock",
+      "deprecationDate": "2027-05-09",
+      "daysUntil": 145,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.1-codex",
+      "bareModelId": "gpt-5.1-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.1-codex-mini",
+      "bareModelId": "gpt-5.1-codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global/gpt-5.1-codex",
+      "bareModelId": "gpt-5.1-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global/gpt-5.1-codex-mini",
+      "bareModelId": "gpt-5.1-codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-codex",
+      "bareModelId": "gpt-5.1-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-codex-2025-11-13",
+      "bareModelId": "gpt-5.1-codex-2025-11-13",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-codex-mini",
+      "bareModelId": "gpt-5.1-codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-codex-mini-2025-11-13",
+      "bareModelId": "gpt-5.1-codex-mini-2025-11-13",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.1-codex",
+      "bareModelId": "gpt-5.1-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.1-codex-mini",
+      "bareModelId": "gpt-5.1-codex-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-05-15",
+      "daysUntil": 151,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.1-codex-max",
+      "bareModelId": "gpt-5.1-codex-max",
+      "provider": "azure",
+      "deprecationDate": "2027-05-18",
+      "daysUntil": 154,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-codex-max",
+      "bareModelId": "gpt-5.1-codex-max",
+      "provider": "azure",
+      "deprecationDate": "2027-05-18",
+      "daysUntil": 154,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.1-codex-max",
+      "bareModelId": "gpt-5.1-codex-max",
+      "provider": "azure",
+      "deprecationDate": "2027-05-18",
+      "daysUntil": 154,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/model-router",
+      "bareModelId": "model-router",
+      "provider": "azure",
+      "deprecationDate": "2027-05-20",
+      "daysUntil": 156,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-live-1",
+      "bareModelId": "gpt-live-1",
+      "provider": "openai",
+      "deprecationDate": "2027-06-01",
+      "daysUntil": 168,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gpt-realtime-2",
+      "bareModelId": "gpt-realtime-2",
+      "provider": "openai",
+      "deprecationDate": "2027-06-01",
+      "daysUntil": 168,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.2",
+      "bareModelId": "gpt-5.2",
+      "provider": "azure",
+      "deprecationDate": "2027-06-08",
+      "daysUntil": 175,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.2",
+      "bareModelId": "gpt-5.2",
+      "provider": "azure",
+      "deprecationDate": "2027-06-08",
+      "daysUntil": 175,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.2-2025-12-11",
+      "bareModelId": "gpt-5.2-2025-12-11",
+      "provider": "azure",
+      "deprecationDate": "2027-06-08",
+      "daysUntil": 175,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.2",
+      "bareModelId": "gpt-5.2",
+      "provider": "azure",
+      "deprecationDate": "2027-06-08",
+      "daysUntil": 175,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-mini-transcribe",
+      "bareModelId": "gpt-4o-mini-transcribe",
+      "provider": "azure",
+      "deprecationDate": "2027-06-15",
+      "daysUntil": 182,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-4o-mini-tts",
+      "bareModelId": "gpt-4o-mini-tts",
+      "provider": "azure",
+      "deprecationDate": "2027-06-15",
+      "daysUntil": 182,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-audio-mini",
+      "bareModelId": "gpt-audio-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-06-15",
+      "daysUntil": 182,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-mini",
+      "bareModelId": "gpt-realtime-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-06-15",
+      "daysUntil": 182,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-image-1.5",
+      "bareModelId": "gpt-image-1.5",
+      "provider": "azure",
+      "deprecationDate": "2027-06-16",
+      "daysUntil": 183,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-image-1.5-2025-12-16",
+      "bareModelId": "gpt-image-1.5-2025-12-16",
+      "provider": "azure",
+      "deprecationDate": "2027-06-16",
+      "daysUntil": 183,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-mini",
+      "bareModelId": "gpt-5-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5-mini-2025-08-07",
+      "bareModelId": "gpt-5-mini-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/eu/gpt-5.2-codex",
+      "bareModelId": "gpt-5.2-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/global/gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-mini",
+      "bareModelId": "gpt-5-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5-mini-2025-08-07",
+      "bareModelId": "gpt-5-mini-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.1-2025-11-13",
+      "bareModelId": "gpt-5.1-2025-11-13",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-5.2-codex",
+      "bareModelId": "gpt-5.2-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us-gov/gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-mini",
+      "bareModelId": "gpt-5-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5-mini-2025-08-07",
+      "bareModelId": "gpt-5-mini-2025-08-07",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.1",
+      "bareModelId": "gpt-5.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-5.2-codex",
+      "bareModelId": "gpt-5.2-codex",
+      "provider": "azure",
+      "deprecationDate": "2027-07-13",
+      "daysUntil": 210,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2.1",
+      "bareModelId": "gpt-realtime-2.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2.1-2026-07-07",
+      "bareModelId": "gpt-realtime-2.1-2026-07-07",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2.1-mini",
+      "bareModelId": "gpt-realtime-2.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/gpt-realtime-2.1-mini-2026-07-07",
+      "bareModelId": "gpt-realtime-2.1-mini-2026-07-07",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-realtime-2.1",
+      "bareModelId": "gpt-realtime-2.1",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "azure/us/gpt-realtime-2.1-mini",
+      "bareModelId": "gpt-realtime-2.1-mini",
+      "provider": "azure",
+      "deprecationDate": "2027-07-31",
+      "daysUntil": 228,
+      "recommendedReplacement": null,
+      "urgency": null
+    }
+  ]
+}

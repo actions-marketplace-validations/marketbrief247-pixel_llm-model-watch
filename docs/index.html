@@ -1,0 +1,2245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LLM Model Watch — Deprecation Countdown &amp; Live Pricing Tracker</title>
+  <meta name="description" content="Daily automated LLM model deprecation, expiration countdown, and pricing tracker across 7,972 model entries from OpenAI, Anthropic, Google Gemini, DeepSeek, and OpenRouter.">
+  <link rel="canonical" href="https://marketbrief247-pixel.github.io/llm-model-watch/">
+  <link rel="alternate" type="application/rss+xml" title="LLM Model Watch RSS" href="./rss.xml">
+  <style>
+    :root { --bg: #0b1020; --card: #131a2e; --text: #e8ecf4; --muted: #9aa7c2; --accent: #4ea1ff; --border: #24304d; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
+    main { max-width: 1080px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+    h1, h2 { line-height: 1.25; }
+    h2 { margin-top: 2.1rem; }
+    a { color: var(--accent); }
+    .sub { color: var(--muted); }
+    .muted-sm { color: var(--muted); font-size: 0.82rem; margin-top: 0.2rem; }
+    .feed-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.85rem; margin: 1.25rem 0; }
+    .kpi, .card, .table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.95rem 1.1rem; }
+    .kpi .label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi .val { font-size: 1.45rem; font-weight: 700; margin-top: 0.2rem; }
+    .cta { background: linear-gradient(135deg, #172342, #131a2e); border: 1px solid #33508a; border-radius: 10px; padding: 1rem 1.25rem; margin: 1.25rem 0; display: flex; flex-wrap: wrap; gap: 1rem; align-items: center; justify-content: space-between; }
+    .cta-btn { display: inline-block; background: var(--accent); color: #071022; font-weight: 700; text-decoration: none; padding: 0.55rem 0.95rem; border-radius: 7px; }
+    .search-input { width: 100%; padding: 0.65rem 0.9rem; border-radius: 8px; border: 1px solid var(--border); background: var(--card); color: var(--text); font-size: 0.95rem; margin: 0.75rem 0 1.2rem; }
+    .table-wrap { overflow-x: auto; padding: 0.5rem 1rem; margin-bottom: 1rem; }
+    table { width: 100%; border-collapse: collapse; min-width: 680px; }
+    th, td { text-align: left; padding: 0.65rem 0.5rem; border-bottom: 1px solid var(--border); font-size: 0.9rem; vertical-align: top; }
+    code { font-size: 0.85em; color: #c7d5f2; }
+    .badge { display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 0.1rem 0.45rem; border-radius: 4px; margin-top: 0.2rem; }
+    .badge-crit { background: rgba(255,92,122,0.24); color: #ff8ca1; }
+    .badge-warn { background: rgba(245,158,11,0.22); color: #fbbf24; }
+    .badge-expired { background: rgba(154,167,194,0.22); color: #cbd5e1; }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>LLM Model Watch</h1>
+    <p class="sub">Daily automated tracker for LLM deprecation deadlines, silent price shifts, and AI-assisted migration paths.</p>
+    <div class="feed-bar">
+      <a href="./rss.xml">RSS Feed</a> ·
+      <a href="./feed.json">JSON Feed</a> ·
+      <a href="./models-status.json">models-status.json</a> ·
+      <a href="https://github.com/marketbrief247-pixel/llm-model-watch" rel="noopener noreferrer">GitHub &amp; CI Scanner</a>
+    </div>
+
+    <section class="kpi-grid" aria-label="Registry summary">
+      <div class="kpi"><div class="label">Models Scanned</div><div class="val">7,972</div></div>
+      <div class="kpi"><div class="label">Upcoming Deprecations</div><div class="val">354</div></div>
+      <div class="kpi"><div class="label">AI Migration Briefs</div><div class="val">8</div></div>
+      <div class="kpi"><div class="label">Last Updated</div><div class="val" style="font-size:1rem;">2026-12-15 00:58 UTC</div></div>
+    </section>
+
+    <section class="cta">
+      <div>
+        <strong>Catch Hardcoded Deprecated Models Before Production Fails</strong>
+        <div class="sub">Run our zero-dep CLI in CI, or get Pro ($15/mo) Slack/Discord alerts for the exact models your team uses.</div>
+      </div>
+      <a class="cta-btn" href="https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request" rel="noopener noreferrer">Request Pro Alerts ($15/mo)</a>
+    </section>
+
+    <section class="card">
+      <strong>Local / CI Repo Scan:</strong>
+      <code>npx llm-model-watch .</code> (checks <code>.js/.ts/.py/.json/.yaml</code> against live <code>models-status.json</code>)
+    </section>
+
+    <input id="filterInput" class="search-input" type="search" placeholder="Filter by model ID or provider (e.g. openai, anthropic, gemini, gpt-4o, claude)..." aria-label="Filter models">
+
+    <h2>Upcoming &amp; Recent Model Deprecations</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th>Sunset Date</th><th>Suggested Replacement</th><th>Migration Brief</th></tr></thead>
+        <tbody><tr class="filter-row" data-search="gemini-2.5-flash vertex_ai-language-models ">
+  <td><code>gemini-2.5-flash</code><div class="muted-sm">vertex_ai-language-models · litellm</div></td>
+  <td>2026-10-20<div><span class="badge badge-expired">EXPIRED (56d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini-2.5-flash-lite vertex_ai-language-models ">
+  <td><code>gemini-2.5-flash-lite</code><div class="muted-sm">vertex_ai-language-models · litellm</div></td>
+  <td>2026-10-20<div><span class="badge badge-expired">EXPIRED (56d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini-2.5-pro vertex_ai-language-models ">
+  <td><code>gemini-2.5-pro</code><div class="muted-sm">vertex_ai-language-models · litellm</div></td>
+  <td>2026-10-20<div><span class="badge badge-expired">EXPIRED (56d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="vertex_ai/deepseek-ai/deepseek-ocr-maas vertex_ai ">
+  <td><code>vertex_ai/deepseek-ai/deepseek-ocr-maas</code><div class="muted-sm">vertex_ai · litellm</div></td>
+  <td>2026-10-21<div><span class="badge badge-expired">EXPIRED (55d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini/gemini-omni-flash-preview gemini ">
+  <td><code>gemini/gemini-omni-flash-preview</code><div class="muted-sm">gemini · litellm</div></td>
+  <td>2026-10-22<div><span class="badge badge-expired">EXPIRED (54d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini/veo-3.1-fast-generate-preview gemini ">
+  <td><code>gemini/veo-3.1-fast-generate-preview</code><div class="muted-sm">gemini · litellm</div></td>
+  <td>2026-10-22<div><span class="badge badge-expired">EXPIRED (54d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini/veo-3.1-generate-preview gemini ">
+  <td><code>gemini/veo-3.1-generate-preview</code><div class="muted-sm">gemini · litellm</div></td>
+  <td>2026-10-22<div><span class="badge badge-expired">EXPIRED (54d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini/veo-3.1-lite-generate-preview gemini ">
+  <td><code>gemini/veo-3.1-lite-generate-preview</code><div class="muted-sm">gemini · litellm</div></td>
+  <td>2026-10-22<div><span class="badge badge-expired">EXPIRED (54d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:gpt-3.5-turbo openai ">
+  <td><code>ft:gpt-3.5-turbo</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:gpt-3.5-turbo-0125 openai ">
+  <td><code>ft:gpt-3.5-turbo-0125</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:gpt-3.5-turbo-0613 openai ">
+  <td><code>ft:gpt-3.5-turbo-0613</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:gpt-4-0613 openai ">
+  <td><code>ft:gpt-4-0613</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:gpt-4.1-nano-2025-04-14 openai ">
+  <td><code>ft:gpt-4.1-nano-2025-04-14</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="ft:o4-mini-2025-04-16 openai ">
+  <td><code>ft:o4-mini-2025-04-16</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gemini/deep-research-pro-preview-12-2025 gemini ">
+  <td><code>gemini/deep-research-pro-preview-12-2025</code><div class="muted-sm">gemini · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-3.5-turbo openai ">
+  <td><code>gpt-3.5-turbo</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-3.5-turbo-0125 openai ">
+  <td><code>gpt-3.5-turbo-0125</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-3.5-turbo-16k openai ">
+  <td><code>gpt-3.5-turbo-16k</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4 openai ">
+  <td><code>gpt-4</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4-0613 openai ">
+  <td><code>gpt-4-0613</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4-1106-preview openai ">
+  <td><code>gpt-4-1106-preview</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4-turbo openai ">
+  <td><code>gpt-4-turbo</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4-turbo-2024-04-09 openai ">
+  <td><code>gpt-4-turbo-2024-04-09</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4.1-nano openai ">
+  <td><code>gpt-4.1-nano</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4.1-nano-2025-04-14 openai ">
+  <td><code>gpt-4.1-nano-2025-04-14</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-4o-2024-05-13 openai ">
+  <td><code>gpt-4o-2024-05-13</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="gpt-image-1 openai ">
+  <td><code>gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="high/1024-x-1024/gpt-image-1 openai ">
+  <td><code>high/1024-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="high/1024-x-1536/gpt-image-1 openai ">
+  <td><code>high/1024-x-1536/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="high/1536-x-1024/gpt-image-1 openai ">
+  <td><code>high/1536-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="low/1024-x-1024/gpt-image-1 openai ">
+  <td><code>low/1024-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="low/1024-x-1536/gpt-image-1 openai ">
+  <td><code>low/1024-x-1536/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="low/1536-x-1024/gpt-image-1 openai ">
+  <td><code>low/1536-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="medium/1024-x-1024/gpt-image-1 openai ">
+  <td><code>medium/1024-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="medium/1024-x-1536/gpt-image-1 openai ">
+  <td><code>medium/1024-x-1536/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="medium/1536-x-1024/gpt-image-1 openai ">
+  <td><code>medium/1536-x-1024/gpt-image-1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o1 openai ">
+  <td><code>o1</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o1-2024-12-17 openai ">
+  <td><code>o1-2024-12-17</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o1-pro openai ">
+  <td><code>o1-pro</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o1-pro-2025-03-19 openai ">
+  <td><code>o1-pro-2025-03-19</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o3-mini openai ">
+  <td><code>o3-mini</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o3-mini-2025-01-31 openai ">
+  <td><code>o3-mini-2025-01-31</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o4-mini openai ">
+  <td><code>o4-mini</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="o4-mini-2025-04-16 openai ">
+  <td><code>o4-mini-2025-04-16</code><div class="muted-sm">openai · litellm</div></td>
+  <td>2026-10-23<div><span class="badge badge-expired">EXPIRED (53d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/gpt-image-1 azure ">
+  <td><code>azure/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/high/1024-x-1024/gpt-image-1 azure ">
+  <td><code>azure/high/1024-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/high/1024-x-1536/gpt-image-1 azure ">
+  <td><code>azure/high/1024-x-1536/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/high/1536-x-1024/gpt-image-1 azure ">
+  <td><code>azure/high/1536-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/low/1024-x-1024/gpt-image-1 azure ">
+  <td><code>azure/low/1024-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/low/1024-x-1536/gpt-image-1 azure ">
+  <td><code>azure/low/1024-x-1536/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/low/1536-x-1024/gpt-image-1 azure ">
+  <td><code>azure/low/1536-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/medium/1024-x-1024/gpt-image-1 azure ">
+  <td><code>azure/medium/1024-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/medium/1024-x-1536/gpt-image-1 azure ">
+  <td><code>azure/medium/1024-x-1536/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/medium/1536-x-1024/gpt-image-1 azure ">
+  <td><code>azure/medium/1536-x-1024/gpt-image-1</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-10-28<div><span class="badge badge-expired">EXPIRED (48d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="mistral/glm-5-2 mistral ">
+  <td><code>mistral/glm-5-2</code><div class="muted-sm">mistral · litellm</div></td>
+  <td>2026-10-31<div><span class="badge badge-expired">EXPIRED (45d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="mistral/zai-glm-5-2 mistral ">
+  <td><code>mistral/zai-glm-5-2</code><div class="muted-sm">mistral · litellm</div></td>
+  <td>2026-10-31<div><span class="badge badge-expired">EXPIRED (45d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="azure/sora-2 azure ">
+  <td><code>azure/sora-2</code><div class="muted-sm">azure · litellm</div></td>
+  <td>2026-11-02<div><span class="badge badge-expired">EXPIRED (43d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="xai/grok-imagine-image-quality xai ">
+  <td><code>xai/grok-imagine-image-quality</code><div class="muted-sm">xai · litellm</div></td>
+  <td>2026-11-02<div><span class="badge badge-expired">EXPIRED (43d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="xai/grok-imagine-image-quality-20260403 xai ">
+  <td><code>xai/grok-imagine-image-quality-20260403</code><div class="muted-sm">xai · litellm</div></td>
+  <td>2026-11-02<div><span class="badge badge-expired">EXPIRED (43d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr>
+<tr class="filter-row" data-search="xai/grok-imagine-image-quality-latest xai ">
+  <td><code>xai/grok-imagine-image-quality-latest</code><div class="muted-sm">xai · litellm</div></td>
+  <td>2026-11-02<div><span class="badge badge-expired">EXPIRED (43d ago)</span></div></td>
+  <td>—</td>
+  <td><span class="muted-sm">Scheduled via litellm</span></td>
+</tr></tbody>
+      </table>
+    </div>
+
+    <h2>Active Flagship Pricing &amp; Context (OpenRouter Live Catalog)</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Model ID</th><th>Provider</th><th>Context</th><th>Input / 1M</th><th>Output / 1M</th><th>Status</th></tr></thead>
+        <tbody><tr class="filter-row" data-search="anthropic/claude-fable-5 anthropic anthropic: claude fable 5">
+  <td><code>anthropic/claude-fable-5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-fable-5:batch anthropic anthropic: claude fable 5 (batch)">
+  <td><code>anthropic/claude-fable-5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-fable-5.1 anthropic anthropic: claude fable 5.1">
+  <td><code>anthropic/claude-fable-5.1</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-fable-5.1:batch anthropic anthropic: claude fable 5.1 (batch)">
+  <td><code>anthropic/claude-fable-5.1:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-fable-5.2 anthropic anthropic: claude fable 5.2">
+  <td><code>anthropic/claude-fable-5.2</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$8</td>
+  <td>$40</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-fable-5.2:batch anthropic anthropic: claude fable 5.2 (batch)">
+  <td><code>anthropic/claude-fable-5.2:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-haiku-4.5 anthropic anthropic: claude haiku 4.5">
+  <td><code>anthropic/claude-haiku-4.5</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-haiku-4.5:batch anthropic anthropic: claude haiku 4.5 (batch)">
+  <td><code>anthropic/claude-haiku-4.5:batch</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$0.5</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-haiku-5.5 anthropic anthropic: claude haiku 5.5">
+  <td><code>anthropic/claude-haiku-5.5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$0.1</td>
+  <td>$0.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-haiku-5.5:batch anthropic anthropic: claude haiku 5.5 (batch)">
+  <td><code>anthropic/claude-haiku-5.5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$0.05</td>
+  <td>$0.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-mythos-5 anthropic anthropic: claude mythos 5">
+  <td><code>anthropic/claude-mythos-5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-mythos-5.1 anthropic anthropic: claude mythos 5.1">
+  <td><code>anthropic/claude-mythos-5.1</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-mythos-5.2 anthropic anthropic: claude mythos 5.2">
+  <td><code>anthropic/claude-mythos-5.2</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$8</td>
+  <td>$40</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.1 anthropic anthropic: claude opus 4.1">
+  <td><code>anthropic/claude-opus-4.1</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$15</td>
+  <td>$75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.1:batch anthropic anthropic: claude opus 4.1 (batch)">
+  <td><code>anthropic/claude-opus-4.1:batch</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$7.5</td>
+  <td>$37.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.5 anthropic anthropic: claude opus 4.5">
+  <td><code>anthropic/claude-opus-4.5</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.5:batch anthropic anthropic: claude opus 4.5 (batch)">
+  <td><code>anthropic/claude-opus-4.5:batch</code></td>
+  <td>anthropic</td>
+  <td>200k</td>
+  <td>$2.5</td>
+  <td>$12.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.6 anthropic anthropic: claude opus 4.6">
+  <td><code>anthropic/claude-opus-4.6</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.6:batch anthropic anthropic: claude opus 4.6 (batch)">
+  <td><code>anthropic/claude-opus-4.6:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2.5</td>
+  <td>$12.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.7 anthropic anthropic: claude opus 4.7">
+  <td><code>anthropic/claude-opus-4.7</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.7:batch anthropic anthropic: claude opus 4.7 (batch)">
+  <td><code>anthropic/claude-opus-4.7:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2.5</td>
+  <td>$12.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.8 anthropic anthropic: claude opus 4.8">
+  <td><code>anthropic/claude-opus-4.8</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-4.8:batch anthropic anthropic: claude opus 4.8 (batch)">
+  <td><code>anthropic/claude-opus-4.8:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2.5</td>
+  <td>$12.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-5 anthropic anthropic: claude opus 5">
+  <td><code>anthropic/claude-opus-5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-5:batch anthropic anthropic: claude opus 5 (batch)">
+  <td><code>anthropic/claude-opus-5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2.5</td>
+  <td>$12.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-5.5 anthropic anthropic: claude opus 5.5">
+  <td><code>anthropic/claude-opus-5.5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-opus-5.5:batch anthropic anthropic: claude opus 5.5 (batch)">
+  <td><code>anthropic/claude-opus-5.5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-4.5 anthropic anthropic: claude sonnet 4.5">
+  <td><code>anthropic/claude-sonnet-4.5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$3</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-4.6 anthropic anthropic: claude sonnet 4.6">
+  <td><code>anthropic/claude-sonnet-4.6</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$3</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-4.6:batch anthropic anthropic: claude sonnet 4.6 (batch)">
+  <td><code>anthropic/claude-sonnet-4.6:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-5 anthropic anthropic: claude sonnet 5">
+  <td><code>anthropic/claude-sonnet-5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-5:batch anthropic anthropic: claude sonnet 5 (batch)">
+  <td><code>anthropic/claude-sonnet-5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-5.5 anthropic anthropic: claude sonnet 5.5">
+  <td><code>anthropic/claude-sonnet-5.5</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="anthropic/claude-sonnet-5.5:batch anthropic anthropic: claude sonnet 5.5 (batch)">
+  <td><code>anthropic/claude-sonnet-5.5:batch</code></td>
+  <td>anthropic</td>
+  <td>1,000k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-chat deepseek deepseek: deepseek v3">
+  <td><code>deepseek/deepseek-chat</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.32</td>
+  <td>$0.89</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-chat-v3-0324 deepseek deepseek: deepseek v3 0324">
+  <td><code>deepseek/deepseek-chat-v3-0324</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.25</td>
+  <td>$1</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-chat-v3.1 deepseek deepseek: deepseek v3.1">
+  <td><code>deepseek/deepseek-chat-v3.1</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.25</td>
+  <td>$0.95</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-r1-0528 deepseek deepseek: r1 0528">
+  <td><code>deepseek/deepseek-r1-0528</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.5</td>
+  <td>$2.15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v3.1-terminus deepseek deepseek: deepseek v3.1 terminus">
+  <td><code>deepseek/deepseek-v3.1-terminus</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.27</td>
+  <td>$1</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v3.2 deepseek deepseek: deepseek v3.2">
+  <td><code>deepseek/deepseek-v3.2</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.28</td>
+  <td>$0.42</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v3.2-exp deepseek deepseek: deepseek v3.2 exp">
+  <td><code>deepseek/deepseek-v3.2-exp</code></td>
+  <td>deepseek</td>
+  <td>164k</td>
+  <td>$0.27</td>
+  <td>$0.41</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-flash deepseek deepseek: deepseek v4 flash 0423">
+  <td><code>deepseek/deepseek-v4-flash</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.09</td>
+  <td>$0.18</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-flash-0731 deepseek deepseek: deepseek v4 flash 0731">
+  <td><code>deepseek/deepseek-v4-flash-0731</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.06</td>
+  <td>$0.18</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-flash-0731:batch deepseek deepseek: deepseek v4 flash 0731 (batch)">
+  <td><code>deepseek/deepseek-v4-flash-0731:batch</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.048</td>
+  <td>$0.144</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-flash-vision-exp deepseek deepseek: deepseek v4 flash vision exp">
+  <td><code>deepseek/deepseek-v4-flash-vision-exp</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.2156</td>
+  <td>$0.6468</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-pro deepseek deepseek: deepseek v4 pro 0423">
+  <td><code>deepseek/deepseek-v4-pro</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.7285</td>
+  <td>$1.5777</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4-pro-0813 deepseek deepseek: deepseek v4 pro 0813">
+  <td><code>deepseek/deepseek-v4-pro-0813</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.55</td>
+  <td>$2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash deepseek deepseek: deepseek v4.1 flash">
+  <td><code>deepseek/deepseek-v4.1-flash</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.05</td>
+  <td>$0.48</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash-1017 deepseek deepseek: deepseek v4.1 flash 1017">
+  <td><code>deepseek/deepseek-v4.1-flash-1017</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.036</td>
+  <td>$0.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash-1017:batch deepseek deepseek: deepseek v4.1 flash 1017 (batch)">
+  <td><code>deepseek/deepseek-v4.1-flash-1017:batch</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.035</td>
+  <td>$0.149</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash-1017:tee deepseek deepseek: deepseek v4.1 flash 1017 (tee)">
+  <td><code>deepseek/deepseek-v4.1-flash-1017:tee</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.3</td>
+  <td>$1.2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash-1214 deepseek deepseek: deepseek v4.1 flash 1214">
+  <td><code>deepseek/deepseek-v4.1-flash-1214</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.1</td>
+  <td>$0.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="deepseek/deepseek-v4.1-flash:batch deepseek deepseek: deepseek v4.1 flash (batch)">
+  <td><code>deepseek/deepseek-v4.1-flash:batch</code></td>
+  <td>deepseek</td>
+  <td>1,049k</td>
+  <td>$0.05</td>
+  <td>$0.15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-2.5-flash-image google google: nano banana (gemini 2.5 flash image)">
+  <td><code>google/gemini-2.5-flash-image</code></td>
+  <td>google</td>
+  <td>33k</td>
+  <td>$0.3</td>
+  <td>$2.5</td>
+  <td><span class="badge badge-warn">2027-03-15</span></td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-2.5-flash-lite google google: gemini 2.5 flash lite">
+  <td><code>google/gemini-2.5-flash-lite</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.1</td>
+  <td>$0.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-2.5-pro-preview google google: gemini 2.5 pro preview 06-05">
+  <td><code>google/gemini-2.5-pro-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$1.25</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3-flash-preview google google: gemini 3 flash preview">
+  <td><code>google/gemini-3-flash-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.5</td>
+  <td>$3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3-flash-preview:batch google google: gemini 3 flash preview (batch)">
+  <td><code>google/gemini-3-flash-preview:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.25</td>
+  <td>$1.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3-pro-image google google: nano banana pro (gemini 3 pro image)">
+  <td><code>google/gemini-3-pro-image</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3-pro-image-preview google google: nano banana pro (gemini 3 pro image preview)">
+  <td><code>google/gemini-3-pro-image-preview</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-image google google: nano banana 2 (gemini 3.1 flash image)">
+  <td><code>google/gemini-3.1-flash-image</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$0.5</td>
+  <td>$3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-image-preview google google: nano banana 2 (gemini 3.1 flash image preview)">
+  <td><code>google/gemini-3.1-flash-image-preview</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$0.5</td>
+  <td>$3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-lite google google: gemini 3.1 flash lite">
+  <td><code>google/gemini-3.1-flash-lite</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.25</td>
+  <td>$1.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-lite-image google google: nano banana 2 lite (gemini 3.1 flash lite image)">
+  <td><code>google/gemini-3.1-flash-lite-image</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$0.25</td>
+  <td>$1.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-lite-image:batch google google: nano banana 2 lite (gemini 3.1 flash lite image) (batch)">
+  <td><code>google/gemini-3.1-flash-lite-image:batch</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$0.125</td>
+  <td>$0.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-lite-preview google google: gemini 3.1 flash lite preview">
+  <td><code>google/gemini-3.1-flash-lite-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.25</td>
+  <td>$1.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-flash-lite:batch google google: gemini 3.1 flash lite (batch)">
+  <td><code>google/gemini-3.1-flash-lite:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.125</td>
+  <td>$0.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-pro-preview google google: gemini 3.1 pro preview">
+  <td><code>google/gemini-3.1-pro-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-pro-preview-customtools google google: gemini 3.1 pro preview custom tools">
+  <td><code>google/gemini-3.1-pro-preview-customtools</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.1-pro-preview:batch google google: gemini 3.1 pro preview (batch)">
+  <td><code>google/gemini-3.1-pro-preview:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$1</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.5-flash google google: gemini 3.5 flash">
+  <td><code>google/gemini-3.5-flash</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$1.5</td>
+  <td>$9</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.5-flash-lite google google: gemini 3.5 flash lite">
+  <td><code>google/gemini-3.5-flash-lite</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.3</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.5-flash-lite:batch google google: gemini 3.5 flash lite (batch)">
+  <td><code>google/gemini-3.5-flash-lite:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.15</td>
+  <td>$1.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.5-flash:batch google google: gemini 3.5 flash (batch)">
+  <td><code>google/gemini-3.5-flash:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.75</td>
+  <td>$4.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.6-flash google google: gemini 3.6 flash">
+  <td><code>google/gemini-3.6-flash</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.75</td>
+  <td>$3.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.6-flash:batch google google: gemini 3.6 flash (batch)">
+  <td><code>google/gemini-3.6-flash:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.375</td>
+  <td>$1.875</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.7-flash google google: gemini 3.7 flash">
+  <td><code>google/gemini-3.7-flash</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.75</td>
+  <td>$3.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.7-flash:batch google google: gemini 3.7 flash (batch)">
+  <td><code>google/gemini-3.7-flash:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.375</td>
+  <td>$1.875</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.8-flash google google: gemini 3.8 flash">
+  <td><code>google/gemini-3.8-flash</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.825</td>
+  <td>$4.125</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-3.8-flash:batch google google: gemini 3.8 flash (batch)">
+  <td><code>google/gemini-3.8-flash:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.375</td>
+  <td>$1.875</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-argon google google: gemini 4 argon">
+  <td><code>google/gemini-4-argon</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-argon:batch google google: gemini 4 argon (batch)">
+  <td><code>google/gemini-4-argon:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-carbon google google: gemini 4 carbon">
+  <td><code>google/gemini-4-carbon</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-carbon:batch google google: gemini 4 carbon (batch)">
+  <td><code>google/gemini-4-carbon:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-hydrogen google google: gemini 4 hydrogen">
+  <td><code>google/gemini-4-hydrogen</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-hydrogen:batch google google: gemini 4 hydrogen (batch)">
+  <td><code>google/gemini-4-hydrogen:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0.75</td>
+  <td>$3.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-neon google google: gemini 4 neon">
+  <td><code>google/gemini-4-neon</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$3</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-4-neon:batch google google: gemini 4 neon (batch)">
+  <td><code>google/gemini-4-neon:batch</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-nano-banana-2.1 google google: nano banana 2.1">
+  <td><code>google/gemini-nano-banana-2.1</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-nano-banana-2.1:batch google google: nano banana 2.1 (batch)">
+  <td><code>google/gemini-nano-banana-2.1:batch</code></td>
+  <td>google</td>
+  <td>66k</td>
+  <td>$0.75</td>
+  <td>$3.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-nano-banana-3 google google: nano banana 3">
+  <td><code>google/gemini-nano-banana-3</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-omni-1.1-flash google google: gemini omni 1.1 flash">
+  <td><code>google/gemini-omni-1.1-flash</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$1.5</td>
+  <td>$9</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemini-omni-1.2-flash google google: gemini omni 1.2 flash">
+  <td><code>google/gemini-omni-1.2-flash</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$1.5</td>
+  <td>$9</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-2-27b-it google google: gemma 2 27b">
+  <td><code>google/gemma-2-27b-it</code></td>
+  <td>google</td>
+  <td>8k</td>
+  <td>$0.65</td>
+  <td>$0.65</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-3-12b-it google google: gemma 3 12b">
+  <td><code>google/gemma-3-12b-it</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$0.05</td>
+  <td>$0.15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-3-27b-it google google: gemma 3 27b">
+  <td><code>google/gemma-3-27b-it</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$0.08</td>
+  <td>$0.16</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-3-4b-it google google: gemma 3 4b">
+  <td><code>google/gemma-3-4b-it</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$0.05</td>
+  <td>$0.1</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-4-26b-a4b-it google google: gemma 4 26b a4b ">
+  <td><code>google/gemma-4-26b-a4b-it</code></td>
+  <td>google</td>
+  <td>262k</td>
+  <td>$0.0765</td>
+  <td>$0.2295</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-4-26b-a4b-it:tee google google: gemma 4 26b a4b  (tee)">
+  <td><code>google/gemma-4-26b-a4b-it:tee</code></td>
+  <td>google</td>
+  <td>262k</td>
+  <td>$0.032</td>
+  <td>$0.117</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-4-31b-it google google: gemma 4 31b">
+  <td><code>google/gemma-4-31b-it</code></td>
+  <td>google</td>
+  <td>262k</td>
+  <td>$0.2</td>
+  <td>$0.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/gemma-4-31b-it:tee google google: gemma 4 31b (tee)">
+  <td><code>google/gemma-4-31b-it:tee</code></td>
+  <td>google</td>
+  <td>131k</td>
+  <td>$0.096</td>
+  <td>$0.296</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/lyria-3-clip-preview google google: lyria 3 clip preview">
+  <td><code>google/lyria-3-clip-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0</td>
+  <td>$0</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="google/lyria-3-pro-preview google google: lyria 3 pro preview">
+  <td><code>google/lyria-3-pro-preview</code></td>
+  <td>google</td>
+  <td>1,049k</td>
+  <td>$0</td>
+  <td>$0</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/codestral-2508 mistralai mistral: codestral 2508">
+  <td><code>mistralai/codestral-2508</code></td>
+  <td>mistralai</td>
+  <td>256k</td>
+  <td>$0.3</td>
+  <td>$0.9</td>
+  <td><span class="badge badge-warn">2026-12-31</span></td>
+</tr>
+<tr class="filter-row" data-search="mistralai/codestral-2508:batch mistralai mistral: codestral 2508 (batch)">
+  <td><code>mistralai/codestral-2508:batch</code></td>
+  <td>mistralai</td>
+  <td>256k</td>
+  <td>$0.15</td>
+  <td>$0.45</td>
+  <td><span class="badge badge-warn">2026-12-31</span></td>
+</tr>
+<tr class="filter-row" data-search="mistralai/ministral-14b-2512 mistralai mistral: ministral 3 14b 2512">
+  <td><code>mistralai/ministral-14b-2512</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.2</td>
+  <td>$0.2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/ministral-3b-2512 mistralai mistral: ministral 3 3b 2512">
+  <td><code>mistralai/ministral-3b-2512</code></td>
+  <td>mistralai</td>
+  <td>131k</td>
+  <td>$0.1</td>
+  <td>$0.1</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/ministral-8b-2512 mistralai mistral: ministral 3 8b 2512">
+  <td><code>mistralai/ministral-8b-2512</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.15</td>
+  <td>$0.15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/ministral-8b-2512:batch mistralai mistral: ministral 3 8b 2512 (batch)">
+  <td><code>mistralai/ministral-8b-2512:batch</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.075</td>
+  <td>$0.075</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-large-2512 mistralai mistral: mistral large 3 2512">
+  <td><code>mistralai/mistral-large-2512</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.5</td>
+  <td>$1.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-large-2512:batch mistralai mistral: mistral large 3 2512 (batch)">
+  <td><code>mistralai/mistral-large-2512:batch</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.25</td>
+  <td>$0.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-large-4-0 mistralai mistral: mistral large 4">
+  <td><code>mistralai/mistral-large-4-0</code></td>
+  <td>mistralai</td>
+  <td>1,049k</td>
+  <td>$0.7</td>
+  <td>$2.1</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-medium-3-5 mistralai mistral: mistral medium 3.5">
+  <td><code>mistralai/mistral-medium-3-5</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$1.5</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-medium-3-5:batch mistralai mistral: mistral medium 3.5 (batch)">
+  <td><code>mistralai/mistral-medium-3-5:batch</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.75</td>
+  <td>$3.75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-nemo mistralai mistral: mistral nemo">
+  <td><code>mistralai/mistral-nemo</code></td>
+  <td>mistralai</td>
+  <td>131k</td>
+  <td>$0.029</td>
+  <td>$0.03</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-small-24b-instruct-2501 mistralai mistral: mistral small 3">
+  <td><code>mistralai/mistral-small-24b-instruct-2501</code></td>
+  <td>mistralai</td>
+  <td>33k</td>
+  <td>$0.05</td>
+  <td>$0.08</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-small-2603 mistralai mistral: mistral small 4">
+  <td><code>mistralai/mistral-small-2603</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.15</td>
+  <td>$0.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-small-2603:batch mistralai mistral: mistral small 4 (batch)">
+  <td><code>mistralai/mistral-small-2603:batch</code></td>
+  <td>mistralai</td>
+  <td>262k</td>
+  <td>$0.075</td>
+  <td>$0.3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-small-3.1-24b-instruct mistralai mistral: mistral small 3.1 24b">
+  <td><code>mistralai/mistral-small-3.1-24b-instruct</code></td>
+  <td>mistralai</td>
+  <td>128k</td>
+  <td>$0.351</td>
+  <td>$0.555</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/mistral-small-3.2-24b-instruct mistralai mistral: mistral small 3.2 24b">
+  <td><code>mistralai/mistral-small-3.2-24b-instruct</code></td>
+  <td>mistralai</td>
+  <td>131k</td>
+  <td>$0.075</td>
+  <td>$0.2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/pixtral-large-2502 mistralai mistral: pixtral large 2502">
+  <td><code>mistralai/pixtral-large-2502</code></td>
+  <td>mistralai</td>
+  <td>128k</td>
+  <td>$2</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="mistralai/voxtral-small-24b-2507 mistralai mistral: voxtral small 24b 2507">
+  <td><code>mistralai/voxtral-small-24b-2507</code></td>
+  <td>mistralai</td>
+  <td>33k</td>
+  <td>$0.1</td>
+  <td>$0.3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4.1 openai openai: gpt-4.1">
+  <td><code>openai/gpt-4.1</code></td>
+  <td>openai</td>
+  <td>1,048k</td>
+  <td>$2</td>
+  <td>$8</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4.1-mini openai openai: gpt-4.1 mini">
+  <td><code>openai/gpt-4.1-mini</code></td>
+  <td>openai</td>
+  <td>1,048k</td>
+  <td>$0.4</td>
+  <td>$1.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4.1-mini:batch openai openai: gpt-4.1 mini (batch)">
+  <td><code>openai/gpt-4.1-mini:batch</code></td>
+  <td>openai</td>
+  <td>1,048k</td>
+  <td>$0.2</td>
+  <td>$0.8</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4.1-nano openai openai: gpt-4.1 nano">
+  <td><code>openai/gpt-4.1-nano</code></td>
+  <td>openai</td>
+  <td>1,048k</td>
+  <td>$0.1</td>
+  <td>$0.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4.1:batch openai openai: gpt-4.1 (batch)">
+  <td><code>openai/gpt-4.1:batch</code></td>
+  <td>openai</td>
+  <td>1,048k</td>
+  <td>$1</td>
+  <td>$4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o openai openai: gpt-4o">
+  <td><code>openai/gpt-4o</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$2.5</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-2024-05-13 openai openai: gpt-4o (2024-05-13)">
+  <td><code>openai/gpt-4o-2024-05-13</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$5</td>
+  <td>$15</td>
+  <td><span class="badge badge-warn">2027-01-13</span></td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-2024-08-06 openai openai: gpt-4o (2024-08-06)">
+  <td><code>openai/gpt-4o-2024-08-06</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$2.5</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-2024-11-20 openai openai: gpt-4o (2024-11-20)">
+  <td><code>openai/gpt-4o-2024-11-20</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$2.5</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-mini openai openai: gpt-4o-mini">
+  <td><code>openai/gpt-4o-mini</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$0.15</td>
+  <td>$0.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-mini-2024-07-18 openai openai: gpt-4o-mini (2024-07-18)">
+  <td><code>openai/gpt-4o-mini-2024-07-18</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$0.15</td>
+  <td>$0.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o-mini:batch openai openai: gpt-4o-mini (batch)">
+  <td><code>openai/gpt-4o-mini:batch</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$0.075</td>
+  <td>$0.3</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-4o:batch openai openai: gpt-4o (batch)">
+  <td><code>openai/gpt-4o:batch</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$1.25</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5 openai openai: gpt-5">
+  <td><code>openai/gpt-5</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.25</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5-mini openai openai: gpt-5 mini">
+  <td><code>openai/gpt-5-mini</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.25</td>
+  <td>$2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5-nano openai openai: gpt-5 nano">
+  <td><code>openai/gpt-5-nano</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.05</td>
+  <td>$0.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.1 openai openai: gpt-5.1">
+  <td><code>openai/gpt-5.1</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.25</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.1-codex openai openai: gpt-5.1-codex">
+  <td><code>openai/gpt-5.1-codex</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.25</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.1-codex-max openai openai: gpt-5.1-codex-max">
+  <td><code>openai/gpt-5.1-codex-max</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.25</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.1-codex-mini openai openai: gpt-5.1-codex-mini">
+  <td><code>openai/gpt-5.1-codex-mini</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.25</td>
+  <td>$2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.1:batch openai openai: gpt-5.1 (batch)">
+  <td><code>openai/gpt-5.1:batch</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.625</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2 openai openai: gpt-5.2">
+  <td><code>openai/gpt-5.2</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.75</td>
+  <td>$14</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2-chat openai openai: gpt-5.2 chat">
+  <td><code>openai/gpt-5.2-chat</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$1.75</td>
+  <td>$14</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2-codex openai openai: gpt-5.2-codex">
+  <td><code>openai/gpt-5.2-codex</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.75</td>
+  <td>$14</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2-pro openai openai: gpt-5.2 pro">
+  <td><code>openai/gpt-5.2-pro</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$21</td>
+  <td>$168</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2-pro:batch openai openai: gpt-5.2 pro (batch)">
+  <td><code>openai/gpt-5.2-pro:batch</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$10.5</td>
+  <td>$84</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.2:batch openai openai: gpt-5.2 (batch)">
+  <td><code>openai/gpt-5.2:batch</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.875</td>
+  <td>$7</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.3-codex openai openai: gpt-5.3-codex">
+  <td><code>openai/gpt-5.3-codex</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$1.75</td>
+  <td>$14</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4 openai openai: gpt-5.4">
+  <td><code>openai/gpt-5.4</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2.5</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-image-2 openai openai: gpt-5.4 image 2">
+  <td><code>openai/gpt-5.4-image-2</code></td>
+  <td>openai</td>
+  <td>272k</td>
+  <td>$8</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-mini openai openai: gpt-5.4 mini">
+  <td><code>openai/gpt-5.4-mini</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.75</td>
+  <td>$4.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-mini:batch openai openai: gpt-5.4 mini (batch)">
+  <td><code>openai/gpt-5.4-mini:batch</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.375</td>
+  <td>$2.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-nano openai openai: gpt-5.4 nano">
+  <td><code>openai/gpt-5.4-nano</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.2</td>
+  <td>$1.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-nano:batch openai openai: gpt-5.4 nano (batch)">
+  <td><code>openai/gpt-5.4-nano:batch</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$0.1</td>
+  <td>$0.625</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-pro openai openai: gpt-5.4 pro">
+  <td><code>openai/gpt-5.4-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$30</td>
+  <td>$180</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4-pro:batch openai openai: gpt-5.4 pro (batch)">
+  <td><code>openai/gpt-5.4-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$15</td>
+  <td>$90</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.4:batch openai openai: gpt-5.4 (batch)">
+  <td><code>openai/gpt-5.4:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1.25</td>
+  <td>$7.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.5 openai openai: gpt-5.5">
+  <td><code>openai/gpt-5.5</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$5</td>
+  <td>$30</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.5-pro openai openai: gpt-5.5 pro">
+  <td><code>openai/gpt-5.5-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$30</td>
+  <td>$180</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.5-pro:batch openai openai: gpt-5.5 pro (batch)">
+  <td><code>openai/gpt-5.5-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$15</td>
+  <td>$90</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.5:batch openai openai: gpt-5.5 (batch)">
+  <td><code>openai/gpt-5.5:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2.5</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-cyber openai openai: gpt-5.6 cyber">
+  <td><code>openai/gpt-5.6-cyber</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$12.5</td>
+  <td>$75</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-luna openai openai: gpt-5.6 luna">
+  <td><code>openai/gpt-5.6-luna</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.2</td>
+  <td>$1.2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-luna-pro openai openai: gpt-5.6 luna pro">
+  <td><code>openai/gpt-5.6-luna-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.2</td>
+  <td>$1.2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-luna-pro:batch openai openai: gpt-5.6 luna pro (batch)">
+  <td><code>openai/gpt-5.6-luna-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.1</td>
+  <td>$0.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-luna:batch openai openai: gpt-5.6 luna (batch)">
+  <td><code>openai/gpt-5.6-luna:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.1</td>
+  <td>$0.6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-sol openai openai: gpt-5.6 sol">
+  <td><code>openai/gpt-5.6-sol</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$5</td>
+  <td>$30</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-sol-pro openai openai: gpt-5.6 sol pro">
+  <td><code>openai/gpt-5.6-sol-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$5</td>
+  <td>$30</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-sol-pro:batch openai openai: gpt-5.6 sol pro (batch)">
+  <td><code>openai/gpt-5.6-sol-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2.5</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-sol:batch openai openai: gpt-5.6 sol (batch)">
+  <td><code>openai/gpt-5.6-sol:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2.5</td>
+  <td>$15</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-terra openai openai: gpt-5.6 terra">
+  <td><code>openai/gpt-5.6-terra</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-terra-pro openai openai: gpt-5.6 terra pro">
+  <td><code>openai/gpt-5.6-terra-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$12</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-terra-pro:batch openai openai: gpt-5.6 terra pro (batch)">
+  <td><code>openai/gpt-5.6-terra-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-5.6-terra:batch openai openai: gpt-5.6 terra (batch)">
+  <td><code>openai/gpt-5.6-terra:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-astra openai openai: gpt-6 astra">
+  <td><code>openai/gpt-6-astra</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-astra-pro openai openai: gpt-6 astra pro">
+  <td><code>openai/gpt-6-astra-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$10</td>
+  <td>$50</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-astra-pro:batch openai openai: gpt-6 astra pro (batch)">
+  <td><code>openai/gpt-6-astra-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-astra:batch openai openai: gpt-6 astra (batch)">
+  <td><code>openai/gpt-6-astra:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$5</td>
+  <td>$25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-luna openai openai: gpt-6 luna">
+  <td><code>openai/gpt-6-luna</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.1</td>
+  <td>$0.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-luna-pro openai openai: gpt-6 luna pro">
+  <td><code>openai/gpt-6-luna-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.1</td>
+  <td>$0.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-luna-pro:batch openai openai: gpt-6 luna pro (batch)">
+  <td><code>openai/gpt-6-luna-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.05</td>
+  <td>$0.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-luna:batch openai openai: gpt-6 luna (batch)">
+  <td><code>openai/gpt-6-luna:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.05</td>
+  <td>$0.25</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-sol openai openai: gpt-6 sol">
+  <td><code>openai/gpt-6-sol</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-sol-pro openai openai: gpt-6 sol pro">
+  <td><code>openai/gpt-6-sol-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-sol-pro:batch openai openai: gpt-6 sol pro (batch)">
+  <td><code>openai/gpt-6-sol-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6-sol:batch openai openai: gpt-6 sol (batch)">
+  <td><code>openai/gpt-6-sol:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-sol openai openai: gpt-6.1 sol">
+  <td><code>openai/gpt-6.1-sol</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-sol-pro openai openai: gpt-6.1 sol pro">
+  <td><code>openai/gpt-6.1-sol-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-sol-pro:batch openai openai: gpt-6.1 sol pro (batch)">
+  <td><code>openai/gpt-6.1-sol-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-sol:batch openai openai: gpt-6.1 sol (batch)">
+  <td><code>openai/gpt-6.1-sol:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-terra openai openai: gpt-6.1 terra">
+  <td><code>openai/gpt-6.1-terra</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-terra-pro openai openai: gpt-6.1 terra pro">
+  <td><code>openai/gpt-6.1-terra-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-terra-pro:batch openai openai: gpt-6.1 terra pro (batch)">
+  <td><code>openai/gpt-6.1-terra-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.5</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.1-terra:batch openai openai: gpt-6.1 terra (batch)">
+  <td><code>openai/gpt-6.1-terra:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$0.5</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-astra openai openai: gpt-6.2 astra">
+  <td><code>openai/gpt-6.2-astra</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$8</td>
+  <td>$40</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-astra-pro openai openai: gpt-6.2 astra pro">
+  <td><code>openai/gpt-6.2-astra-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$8</td>
+  <td>$40</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-astra-pro:batch openai openai: gpt-6.2 astra pro (batch)">
+  <td><code>openai/gpt-6.2-astra-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-astra:batch openai openai: gpt-6.2 astra (batch)">
+  <td><code>openai/gpt-6.2-astra:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-sol openai openai: gpt-6.2 sol">
+  <td><code>openai/gpt-6.2-sol</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-sol-pro openai openai: gpt-6.2 sol pro">
+  <td><code>openai/gpt-6.2-sol-pro</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$2</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-sol-pro:batch openai openai: gpt-6.2 sol pro (batch)">
+  <td><code>openai/gpt-6.2-sol-pro:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.2-sol:batch openai openai: gpt-6.2 sol (batch)">
+  <td><code>openai/gpt-6.2-sol:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$1</td>
+  <td>$5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.3-astra openai openai: gpt-6.3 astra">
+  <td><code>openai/gpt-6.3-astra</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$8</td>
+  <td>$40</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-6.3-astra:batch openai openai: gpt-6.3 astra (batch)">
+  <td><code>openai/gpt-6.3-astra:batch</code></td>
+  <td>openai</td>
+  <td>1,050k</td>
+  <td>$4</td>
+  <td>$20</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-audio openai openai: gpt audio">
+  <td><code>openai/gpt-audio</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$2.5</td>
+  <td>$10</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-audio-mini openai openai: gpt audio mini">
+  <td><code>openai/gpt-audio-mini</code></td>
+  <td>openai</td>
+  <td>128k</td>
+  <td>$0.6</td>
+  <td>$2.4</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-chat-latest openai openai: gpt chat latest">
+  <td><code>openai/gpt-chat-latest</code></td>
+  <td>openai</td>
+  <td>400k</td>
+  <td>$5</td>
+  <td>$30</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-oss-120b openai openai: gpt-oss-120b">
+  <td><code>openai/gpt-oss-120b</code></td>
+  <td>openai</td>
+  <td>131k</td>
+  <td>$0.09</td>
+  <td>$0.36</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-oss-120b:batch openai openai: gpt-oss-120b (batch)">
+  <td><code>openai/gpt-oss-120b:batch</code></td>
+  <td>openai</td>
+  <td>131k</td>
+  <td>$0.0296</td>
+  <td>$0.136</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-oss-20b openai openai: gpt-oss-20b">
+  <td><code>openai/gpt-oss-20b</code></td>
+  <td>openai</td>
+  <td>131k</td>
+  <td>$0.03</td>
+  <td>$0.13</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-oss-20b:batch openai openai: gpt-oss-20b (batch)">
+  <td><code>openai/gpt-oss-20b:batch</code></td>
+  <td>openai</td>
+  <td>131k</td>
+  <td>$0.024</td>
+  <td>$0.112</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="openai/gpt-oss-safeguard-20b openai openai: gpt-oss-safeguard-20b">
+  <td><code>openai/gpt-oss-safeguard-20b</code></td>
+  <td>openai</td>
+  <td>131k</td>
+  <td>$0.17</td>
+  <td>$0.36</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.20 x-ai spacexsi: grok 4.20">
+  <td><code>x-ai/grok-4.20</code></td>
+  <td>x-ai</td>
+  <td>2,000k</td>
+  <td>$1.25</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.20-multi-agent x-ai spacexsi: grok 4.20 multi-agent">
+  <td><code>x-ai/grok-4.20-multi-agent</code></td>
+  <td>x-ai</td>
+  <td>2,000k</td>
+  <td>$1.25</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.3 x-ai spacexsi: grok 4.3">
+  <td><code>x-ai/grok-4.3</code></td>
+  <td>x-ai</td>
+  <td>1,000k</td>
+  <td>$1.25</td>
+  <td>$2.5</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.3:batch x-ai spacexsi: grok 4.3 (batch)">
+  <td><code>x-ai/grok-4.3:batch</code></td>
+  <td>x-ai</td>
+  <td>1,000k</td>
+  <td>$1</td>
+  <td>$2</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.5 x-ai spacexsi: grok 4.5">
+  <td><code>x-ai/grok-4.5</code></td>
+  <td>x-ai</td>
+  <td>500k</td>
+  <td>$2</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.6 x-ai spacexsi: grok 4.6">
+  <td><code>x-ai/grok-4.6</code></td>
+  <td>x-ai</td>
+  <td>500k</td>
+  <td>$2</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.6:batch x-ai spacexsi: grok 4.6 (batch)">
+  <td><code>x-ai/grok-4.6:batch</code></td>
+  <td>x-ai</td>
+  <td>500k</td>
+  <td>$1.6</td>
+  <td>$4.8</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.7 x-ai spacexsi: grok 4.7">
+  <td><code>x-ai/grok-4.7</code></td>
+  <td>x-ai</td>
+  <td>500k</td>
+  <td>$2</td>
+  <td>$6</td>
+  <td>Active</td>
+</tr>
+<tr class="filter-row" data-search="x-ai/grok-4.7:batch x-ai spacexsi: grok 4.7 (batch)">
+  <td><code>x-ai/grok-4.7:batch</code></td>
+  <td>x-ai</td>
+  <td>500k</td>
+  <td>$1.6</td>
+  <td>$4.8</td>
+  <td>Active</td>
+</tr></tbody>
+      </table>
+    </div>
+  </main>
+  <script>
+    (function () {
+      var input = document.getElementById("filterInput");
+      if (!input) return;
+      input.addEventListener("input", function () {
+        var q = input.value.trim().toLowerCase();
+        var rows = document.querySelectorAll(".filter-row");
+        for (var i = 0; i < rows.length; i++) {
+          var hay = rows[i].getAttribute("data-search") || "";
+          rows[i].classList.toggle("hidden", q !== "" && hay.indexOf(q) === -1);
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

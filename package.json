@@ -1,0 +1,19 @@
+{
+  "name": "llm-model-watch",
+  "version": "0.1.0",
+  "description": "Daily automated LLM model deprecation, expiration, and silent pricing-change tracker across OpenAI, Anthropic, Google, and OpenRouter.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "bin": {
+    "llm-model-watch": "./bin/llm-watch-cli.js"
+  },
+  "scripts": {
+    "poll": "node src/poll.mjs",
+    "enrich": "node src/enrich-ai.mjs",
+    "build-site": "node src/build-site.mjs",
+    "test": "node --test test/watch.test.mjs"
+  }
+}

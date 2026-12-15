@@ -1,0 +1,76 @@
+{
+  "items": {
+    "litellm:1024-x-1024/gpt-image-1.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:57:40.622Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "",
+      "costDelta": "Not comparable: current image pricing is unknown and catalog rates are per token.",
+      "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can generate 1024×1024 images. Migrate to an active image-generation model outside this catalog and verify LiteLLM support before switching traffic.",
+      "summaryJa": "廃止日から14日が経過しており、提示されたカタログには1024×1024の画像を生成できるモデルがありません。カタログ外の稼働中の画像生成モデルを選び、LiteLLMでの動作を確認してから切り替えてください。"
+    },
+    "litellm:1024-x-1024/gpt-image-1.5-2025-12-16": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:57:45.045Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Not comparable: legacy image pricing is unknown.",
+      "summaryEn": "The deprecation date passed 14 days ago, and no listed model can replace the 1024×1024 image generator. The listed ID is only a fallback for text tasks such as prompt drafting; verify a supported image-generation model in LiteLLM before rerouting image requests.",
+      "summaryJa": "非推奨化の日付から14日が経過しており、候補一覧には1024×1024の画像生成を代替できるモデルがありません。記載のIDはプロンプト作成などのテキスト処理専用の候補です。画像リクエストの切り替え前に、LiteLLMで利用可能な画像生成モデルを確認してください。"
+    },
+    "litellm:1024-x-1536/gpt-image-1.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:57:50.595Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "",
+      "costDelta": "Unknown: current pricing is unavailable and no comparable model is listed.",
+      "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can replace this image-generation endpoint. Verify an active LiteLLM image-generation model ID and test 1024×1536 output before switching traffic.",
+      "summaryJa": "廃止日から14日が経過しており、候補一覧にこの画像生成エンドポイントの代替モデルはありません。LiteLLMで利用可能な画像生成モデルIDを確認し、1024×1536の画像を出力できることを検証してから切り替えてください。"
+    },
+    "litellm:1024-x-1536/gpt-image-1.5-2025-12-16": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:57:54.573Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "",
+      "costDelta": "Not comparable: original pricing is unknown and no image-generation replacement is listed.",
+      "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can replace this image-generation endpoint. Verify an active image-generation model that supports 1024×1536 output before migrating.",
+      "summaryJa": "非推奨化の日付から14日が経過しており、一覧にはこの画像生成エンドポイントを置き換えられるモデルがありません。移行前に、1024×1536の出力に対応する現行の画像生成モデルを確認してください。"
+    },
+    "litellm:1536-x-1024/gpt-image-1.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:58:00.170Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "",
+      "costDelta": "Not comparable: legacy pricing is unknown, and no compatible replacement is listed.",
+      "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can generate images. Identify an active image-generation model and verify LiteLLM support for 1536×1024 output before switching.",
+      "summaryJa": "廃止日から14日が経過しており、提示されたモデルはいずれも画像生成に対応していません。現行の画像生成モデルを探し、LiteLLM経由で1536×1024の画像を出力できることを確認してから切り替えてください。"
+    },
+    "litellm:1536-x-1024/gpt-image-1.5-2025-12-16": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:58:04.063Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: legacy pricing is unknown, and the listed rate covers text tokens, not image output.",
+      "summaryEn": "The deprecation date passed 14 days ago, and no listed model can replace 1536×1024 image generation. Migrate image generation to a supported image model outside this catalog; use the listed model only to draft text prompts.",
+      "summaryJa": "非推奨化の日付から14日が経過しており、カタログ内に1536×1024の画像生成を代替できるモデルはありません。画像生成はカタログ外のサポート対象モデルに移行し、推奨モデルはテキストプロンプトの作成にのみ使用してください。"
+    },
+    "litellm:chatgpt-image-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:58:08.642Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Text-only fallback: 60% cheaper input; same listed output rate",
+      "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can replace image generation or editing. Use the recommended model only for text tasks and urgently migrate image workflows to an active image model outside this catalog.",
+      "summaryJa": "廃止日から14日が経過しており、提示された候補に画像生成・編集を代替できるモデルはありません。推奨モデルはテキスト処理にのみ使用し、画像処理はリスト外の提供中の画像モデルへ早急に移行してください。"
+    },
+    "litellm:gemini/gemini-2.5-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-15T00:58:12.254Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, 80% cheaper output",
+      "summaryEn": "The deprecation date passed 14 days ago; migrate immediately. Claude Haiku 5.5 offers a 1M-token context at lower cost, but verify tool calling and structured outputs before switching production traffic.",
+      "summaryJa": "非推奨化の日付から14日が経過しているため、直ちに移行してください。Claude Haiku 5.5は低コストで100万トークンのコンテキストに対応しますが、本番トラフィックの切り替え前にツール呼び出しと構造化出力の互換性を確認してください。"
+    }
+  }
+}

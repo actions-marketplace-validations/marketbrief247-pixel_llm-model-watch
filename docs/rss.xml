@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>LLM Model Watch — Deprecation &amp; Pricing Feed</title>
+    <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+    <description>Daily automated LLM model deprecation, expiration countdown, and pricing tracker across 7,972 model entries from OpenAI, Anthropic, Google Gemini, DeepSeek, and OpenRouter.</description>
+    <lastBuildDate>Tue, 15 Dec 2026 00:58:12 GMT</lastBuildDate>
+    <item>
+      <title>[SUNSET 2026-10-20] gemini-2.5-flash</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini-2.5-flash-2026-10-20</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-20 (-56d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-20] gemini-2.5-flash-lite</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini-2.5-flash-lite-2026-10-20</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-20 (-56d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-20] gemini-2.5-pro</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini-2.5-pro-2026-10-20</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-20 (-56d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-21] vertex_ai/deepseek-ai/deepseek-ocr-maas</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:vertex_ai/deepseek-ai/deepseek-ocr-maas-2026-10-21</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-21 (-55d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-22] gemini/gemini-omni-flash-preview</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini/gemini-omni-flash-preview-2026-10-22</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-22 (-54d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-22] gemini/veo-3.1-fast-generate-preview</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini/veo-3.1-fast-generate-preview-2026-10-22</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-22 (-54d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-22] gemini/veo-3.1-generate-preview</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini/veo-3.1-generate-preview-2026-10-22</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-22 (-54d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-22] gemini/veo-3.1-lite-generate-preview</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini/veo-3.1-lite-generate-preview-2026-10-22</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-22 (-54d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:gpt-3.5-turbo</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:gpt-3.5-turbo-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:gpt-3.5-turbo-0125</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:gpt-3.5-turbo-0125-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:gpt-3.5-turbo-0613</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:gpt-3.5-turbo-0613-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:gpt-4-0613</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:gpt-4-0613-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:gpt-4.1-nano-2025-04-14</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:gpt-4.1-nano-2025-04-14-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] ft:o4-mini-2025-04-16</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:ft:o4-mini-2025-04-16-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+    <item>
+      <title>[SUNSET 2026-10-23] gemini/deep-research-pro-preview-12-2025</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
+      <guid isPermaLink="false">litellm:gemini/deep-research-pro-preview-12-2025-2026-10-23</guid>
+      <pubDate>Tue, 15 Dec 2026 00:58:12 GMT</pubDate>
+      <description>Deprecation scheduled on 2026-10-23 (-53d).</description>
+    </item>
+  </channel>
+</rss>
