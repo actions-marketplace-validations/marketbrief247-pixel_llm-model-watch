@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-15T00:58:12.321Z",
+  "generatedAt": "2026-12-15T21:01:17.410Z",
   "capturedDate": "2026-12-15",
-  "totalTracked": 7972,
-  "upcomingDeprecationsCount": 354,
+  "totalTracked": 8000,
+  "upcomingDeprecationsCount": 368,
   "deprecations": [
     {
       "modelId": "gemini-2.5-flash",
@@ -1099,8 +1099,8 @@
       "provider": "gemini",
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "gpt-image-1-mini",
@@ -1109,7 +1109,7 @@
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
       "recommendedReplacement": null,
-      "urgency": null
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "gpt-image-1.5",
@@ -1117,8 +1117,8 @@
       "provider": "openai",
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "gpt-image-1.5-2025-12-16",
@@ -1126,8 +1126,8 @@
       "provider": "openai",
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "high/1024-x-1024/gpt-image-1.5",
@@ -1136,7 +1136,7 @@
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
       "recommendedReplacement": null,
-      "urgency": null
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "high/1024-x-1024/gpt-image-1.5-2025-12-16",
@@ -1145,7 +1145,7 @@
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
       "recommendedReplacement": null,
-      "urgency": null
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "high/1024-x-1536/gpt-image-1.5",
@@ -1153,8 +1153,8 @@
       "provider": "openai",
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "high/1024-x-1536/gpt-image-1.5-2025-12-16",
@@ -1162,8 +1162,8 @@
       "provider": "openai",
       "deprecationDate": "2026-12-01",
       "daysUntil": -14,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "urgency": "CRITICAL"
     },
     {
       "modelId": "high/1536-x-1024/gpt-image-1.5",
@@ -1571,15 +1571,6 @@
       "urgency": null
     },
     {
-      "modelId": "inclusionai/ling-3.0-flash-vl",
-      "bareModelId": "ling-3.0-flash-vl",
-      "provider": "inclusionai",
-      "deprecationDate": "2026-12-15",
-      "daysUntil": 0,
-      "recommendedReplacement": null,
-      "urgency": null
-    },
-    {
       "modelId": "gemini-2.5-flash-preview-tts",
       "bareModelId": "gemini-2.5-flash-preview-tts",
       "provider": "gemini",
@@ -1612,6 +1603,51 @@
       "provider": "gemini",
       "deprecationDate": "2026-12-18",
       "daysUntil": 3,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "anthropic/claude-opus-4.1:batch",
+      "bareModelId": "claude-opus-4.1:batch",
+      "provider": "anthropic",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-2.5-pro-preview",
+      "bareModelId": "gemini-2.5-pro-preview",
+      "provider": "google",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3-pro-image-preview",
+      "bareModelId": "gemini-3-pro-image-preview",
+      "provider": "google",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.1-flash-image-preview",
+      "bareModelId": "gemini-3.1-flash-image-preview",
+      "provider": "google",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.1-flash-lite-preview",
+      "bareModelId": "gemini-3.1-flash-lite-preview",
+      "provider": "google",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
       "recommendedReplacement": null,
       "urgency": null
     },
@@ -1697,15 +1733,6 @@
       "urgency": null
     },
     {
-      "modelId": "z-ai/glm-4.7",
-      "bareModelId": "glm-4.7",
-      "provider": "z-ai",
-      "deprecationDate": "2026-12-31",
-      "daysUntil": 16,
-      "recommendedReplacement": null,
-      "urgency": null
-    },
-    {
       "modelId": "gpt-4o-mini-tts",
       "bareModelId": "gpt-4o-mini-tts",
       "provider": "openai",
@@ -1747,6 +1774,15 @@
       "provider": "openai",
       "deprecationDate": "2027-01-06",
       "daysUntil": 22,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "anthropic/claude-opus-4.1",
+      "bareModelId": "claude-opus-4.1",
+      "provider": "anthropic",
+      "deprecationDate": "2027-01-08",
+      "daysUntil": 24,
       "recommendedReplacement": null,
       "urgency": null
     },
@@ -1931,6 +1967,24 @@
       "urgency": null
     },
     {
+      "modelId": "openai/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "openai/gpt-4.1-mini:batch",
+      "bareModelId": "gpt-4.1-mini:batch",
+      "provider": "openai",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
       "modelId": "azure/gpt-realtime-2",
       "bareModelId": "gpt-realtime-2",
       "provider": "azure",
@@ -2057,6 +2111,24 @@
       "urgency": null
     },
     {
+      "modelId": "openai/gpt-audio",
+      "bareModelId": "gpt-audio",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "openai/gpt-audio-mini",
+      "bareModelId": "gpt-audio-mini",
+      "provider": "openai",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
       "modelId": "bedrock/claude_platform/claude-opus-4-5",
       "bareModelId": "claude-opus-4-5",
       "provider": "bedrock",
@@ -2096,6 +2168,42 @@
       "modelId": "gemini-3.7-flash",
       "bareModelId": "gemini-3.7-flash",
       "provider": "vertex_ai-language-models",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.6-flash",
+      "bareModelId": "gemini-3.6-flash",
+      "provider": "google",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.6-flash:batch",
+      "bareModelId": "gemini-3.6-flash:batch",
+      "provider": "google",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.7-flash",
+      "bareModelId": "gemini-3.7-flash",
+      "provider": "google",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "google/gemini-3.7-flash:batch",
+      "bareModelId": "gemini-3.7-flash:batch",
+      "provider": "google",
       "deprecationDate": "2027-01-28",
       "daysUntil": 44,
       "recommendedReplacement": null,
@@ -2258,6 +2366,24 @@
       "modelId": "azure/us/gpt-5-nano-2025-08-07",
       "bareModelId": "gpt-5-nano-2025-08-07",
       "provider": "azure",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "openai/gpt-5",
+      "bareModelId": "gpt-5",
+      "provider": "openai",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "openai/gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "provider": "openai",
       "deprecationDate": "2027-02-09",
       "daysUntil": 56,
       "recommendedReplacement": null,

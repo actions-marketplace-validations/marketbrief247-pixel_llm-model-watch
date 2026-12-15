@@ -3,112 +3,112 @@
   "title": "LLM Model Watch — Deprecation & Pricing Feed",
   "home_page_url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
   "feed_url": "https://marketbrief247-pixel.github.io/llm-model-watch/feed.json",
-  "updated_at": "2026-12-15T00:58:12.321Z",
+  "updated_at": "2026-12-15T21:01:17.410Z",
   "items": [
     {
-      "id": "litellm:gemini-2.5-flash-2026-10-20",
-      "title": "[SUNSET 2026-10-20] gemini-2.5-flash",
+      "id": "2026-12-15-NEW_DEPRECATION-anthropic/claude-opus-4.1:batch",
+      "title": "[NEW_DEPRECATION] anthropic/claude-opus-4.1:batch",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-20 (-56d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2026-12-28 (13d)."
     },
     {
-      "id": "litellm:gemini-2.5-flash-lite-2026-10-20",
-      "title": "[SUNSET 2026-10-20] gemini-2.5-flash-lite",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-2.5-pro-preview",
+      "title": "[NEW_DEPRECATION] google/gemini-2.5-pro-preview",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-20 (-56d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2026-12-28 (13d)."
     },
     {
-      "id": "litellm:gemini-2.5-pro-2026-10-20",
-      "title": "[SUNSET 2026-10-20] gemini-2.5-pro",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3-pro-image-preview",
+      "title": "[NEW_DEPRECATION] google/gemini-3-pro-image-preview",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-20 (-56d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2026-12-28 (13d)."
     },
     {
-      "id": "litellm:vertex_ai/deepseek-ai/deepseek-ocr-maas-2026-10-21",
-      "title": "[SUNSET 2026-10-21] vertex_ai/deepseek-ai/deepseek-ocr-maas",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.1-flash-image-preview",
+      "title": "[NEW_DEPRECATION] google/gemini-3.1-flash-image-preview",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-21 (-55d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2026-12-28 (13d)."
     },
     {
-      "id": "litellm:gemini/gemini-omni-flash-preview-2026-10-22",
-      "title": "[SUNSET 2026-10-22] gemini/gemini-omni-flash-preview",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.1-flash-lite-preview",
+      "title": "[NEW_DEPRECATION] google/gemini-3.1-flash-lite-preview",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-22 (-54d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2026-12-28 (13d)."
     },
     {
-      "id": "litellm:gemini/veo-3.1-fast-generate-preview-2026-10-22",
-      "title": "[SUNSET 2026-10-22] gemini/veo-3.1-fast-generate-preview",
+      "id": "2026-12-15-NEW_DEPRECATION-anthropic/claude-opus-4.1",
+      "title": "[NEW_DEPRECATION] anthropic/claude-opus-4.1",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-22 (-54d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-08 (24d)."
     },
     {
-      "id": "litellm:gemini/veo-3.1-generate-preview-2026-10-22",
-      "title": "[SUNSET 2026-10-22] gemini/veo-3.1-generate-preview",
+      "id": "2026-12-15-NEW_DEPRECATION-openai/gpt-4.1-mini",
+      "title": "[NEW_DEPRECATION] openai/gpt-4.1-mini",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-22 (-54d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-14 (30d)."
     },
     {
-      "id": "litellm:gemini/veo-3.1-lite-generate-preview-2026-10-22",
-      "title": "[SUNSET 2026-10-22] gemini/veo-3.1-lite-generate-preview",
+      "id": "2026-12-15-NEW_DEPRECATION-openai/gpt-4.1-mini:batch",
+      "title": "[NEW_DEPRECATION] openai/gpt-4.1-mini:batch",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-22 (-54d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-14 (30d)."
     },
     {
-      "id": "litellm:ft:gpt-3.5-turbo-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:gpt-3.5-turbo",
+      "id": "2026-12-15-NEW_DEPRECATION-openai/gpt-audio",
+      "title": "[NEW_DEPRECATION] openai/gpt-audio",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-20 (36d)."
     },
     {
-      "id": "litellm:ft:gpt-3.5-turbo-0125-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:gpt-3.5-turbo-0125",
+      "id": "2026-12-15-NEW_DEPRECATION-openai/gpt-audio-mini",
+      "title": "[NEW_DEPRECATION] openai/gpt-audio-mini",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-20 (36d)."
     },
     {
-      "id": "litellm:ft:gpt-3.5-turbo-0613-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:gpt-3.5-turbo-0613",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.6-flash",
+      "title": "[NEW_DEPRECATION] google/gemini-3.6-flash",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-28 (44d)."
     },
     {
-      "id": "litellm:ft:gpt-4-0613-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:gpt-4-0613",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.6-flash:batch",
+      "title": "[NEW_DEPRECATION] google/gemini-3.6-flash:batch",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-28 (44d)."
     },
     {
-      "id": "litellm:ft:gpt-4.1-nano-2025-04-14-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:gpt-4.1-nano-2025-04-14",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.7-flash",
+      "title": "[NEW_DEPRECATION] google/gemini-3.7-flash",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-28 (44d)."
     },
     {
-      "id": "litellm:ft:o4-mini-2025-04-16-2026-10-23",
-      "title": "[SUNSET 2026-10-23] ft:o4-mini-2025-04-16",
+      "id": "2026-12-15-NEW_DEPRECATION-google/gemini-3.7-flash:batch",
+      "title": "[NEW_DEPRECATION] google/gemini-3.7-flash:batch",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-01-28 (44d)."
     },
     {
-      "id": "litellm:gemini/deep-research-pro-preview-12-2025-2026-10-23",
-      "title": "[SUNSET 2026-10-23] gemini/deep-research-pro-preview-12-2025",
+      "id": "2026-12-15-NEW_DEPRECATION-openai/gpt-5",
+      "title": "[NEW_DEPRECATION] openai/gpt-5",
       "url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
-      "date_published": "2026-12-15T00:58:12.321Z",
-      "summary": "Deprecation scheduled on 2026-10-23 (-53d)."
+      "date_published": "2026-12-15T21:00:37.182Z",
+      "summary": "Deprecation scheduled for 2027-02-09 (56d)."
     }
   ]
 }

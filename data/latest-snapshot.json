@@ -1,8 +1,8 @@
 {
   "capturedDate": "2026-12-15",
-  "totalOpenRouterModels": 469,
-  "totalLitellmModels": 7503,
-  "upcomingDeprecationsCount": 354,
+  "totalOpenRouterModels": 472,
+  "totalLitellmModels": 7528,
+  "upcomingDeprecationsCount": 368,
   "expiredRecentCount": 170,
   "deprecations": [
     {
@@ -2094,18 +2094,6 @@
       "contextLength": 1048576
     },
     {
-      "key": "openrouter:inclusionai/ling-3.0-flash-vl",
-      "source": "openrouter",
-      "provider": "inclusionai",
-      "modelId": "inclusionai/ling-3.0-flash-vl",
-      "bareModelId": "ling-3.0-flash-vl",
-      "deprecationDate": "2026-12-15",
-      "daysUntil": 0,
-      "inputPer1M": 0.06,
-      "outputPer1M": 0.18,
-      "contextLength": 131072
-    },
-    {
       "key": "litellm:gemini-2.5-flash-preview-tts",
       "source": "litellm",
       "provider": "gemini",
@@ -2152,6 +2140,66 @@
       "inputPer1M": 1,
       "outputPer1M": 20,
       "contextLength": 8192
+    },
+    {
+      "key": "openrouter:anthropic/claude-opus-4.1:batch",
+      "source": "openrouter",
+      "provider": "anthropic",
+      "modelId": "anthropic/claude-opus-4.1:batch",
+      "bareModelId": "claude-opus-4.1:batch",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "inputPer1M": 7.5,
+      "outputPer1M": 37.5,
+      "contextLength": 200000
+    },
+    {
+      "key": "openrouter:google/gemini-2.5-pro-preview",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-2.5-pro-preview",
+      "bareModelId": "gemini-2.5-pro-preview",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "inputPer1M": 1.25,
+      "outputPer1M": 10,
+      "contextLength": 1048576
+    },
+    {
+      "key": "openrouter:google/gemini-3-pro-image-preview",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3-pro-image-preview",
+      "bareModelId": "gemini-3-pro-image-preview",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "inputPer1M": 2,
+      "outputPer1M": 12,
+      "contextLength": 65536
+    },
+    {
+      "key": "openrouter:google/gemini-3.1-flash-image-preview",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.1-flash-image-preview",
+      "bareModelId": "gemini-3.1-flash-image-preview",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "inputPer1M": 0.5,
+      "outputPer1M": 3,
+      "contextLength": 65536
+    },
+    {
+      "key": "openrouter:google/gemini-3.1-flash-lite-preview",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.1-flash-lite-preview",
+      "bareModelId": "gemini-3.1-flash-lite-preview",
+      "deprecationDate": "2026-12-28",
+      "daysUntil": 13,
+      "inputPer1M": 0.25,
+      "outputPer1M": 1.5,
+      "contextLength": 1048576
     },
     {
       "key": "openrouter:microsoft/phi-4",
@@ -2262,18 +2310,6 @@
       "contextLength": 65536
     },
     {
-      "key": "openrouter:z-ai/glm-4.7",
-      "source": "openrouter",
-      "provider": "z-ai",
-      "modelId": "z-ai/glm-4.7",
-      "bareModelId": "glm-4.7",
-      "deprecationDate": "2026-12-31",
-      "daysUntil": 16,
-      "inputPer1M": 0.6,
-      "outputPer1M": 2.2,
-      "contextLength": 202752
-    },
-    {
       "key": "litellm:gpt-4o-mini-tts",
       "source": "litellm",
       "provider": "openai",
@@ -2332,6 +2368,18 @@
       "inputPer1M": null,
       "outputPer1M": null,
       "contextLength": null
+    },
+    {
+      "key": "openrouter:anthropic/claude-opus-4.1",
+      "source": "openrouter",
+      "provider": "anthropic",
+      "modelId": "anthropic/claude-opus-4.1",
+      "bareModelId": "claude-opus-4.1",
+      "deprecationDate": "2027-01-08",
+      "daysUntil": 24,
+      "inputPer1M": 15,
+      "outputPer1M": 75,
+      "contextLength": 200000
     },
     {
       "key": "openrouter:inclusionai/lingsante-3.1-air-vl",
@@ -2574,6 +2622,30 @@
       "contextLength": 128000
     },
     {
+      "key": "openrouter:openai/gpt-4.1-mini",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-4.1-mini",
+      "bareModelId": "gpt-4.1-mini",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "inputPer1M": 0.4,
+      "outputPer1M": 1.6,
+      "contextLength": 1047576
+    },
+    {
+      "key": "openrouter:openai/gpt-4.1-mini:batch",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-4.1-mini:batch",
+      "bareModelId": "gpt-4.1-mini:batch",
+      "deprecationDate": "2027-01-14",
+      "daysUntil": 30,
+      "inputPer1M": 0.2,
+      "outputPer1M": 0.8,
+      "contextLength": 1047576
+    },
+    {
       "key": "litellm:azure/gpt-realtime-2",
       "source": "litellm",
       "provider": "azure",
@@ -2742,6 +2814,30 @@
       "contextLength": 128000
     },
     {
+      "key": "openrouter:openai/gpt-audio",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-audio",
+      "bareModelId": "gpt-audio",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "inputPer1M": 2.5,
+      "outputPer1M": 10,
+      "contextLength": 128000
+    },
+    {
+      "key": "openrouter:openai/gpt-audio-mini",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-audio-mini",
+      "bareModelId": "gpt-audio-mini",
+      "deprecationDate": "2027-01-20",
+      "daysUntil": 36,
+      "inputPer1M": 0.6,
+      "outputPer1M": 2.4,
+      "contextLength": 128000
+    },
+    {
       "key": "litellm:bedrock/claude_platform/claude-opus-4-5",
       "source": "litellm",
       "provider": "bedrock",
@@ -2799,6 +2895,54 @@
       "daysUntil": 44,
       "inputPer1M": 0.75,
       "outputPer1M": 3.75,
+      "contextLength": 1048576
+    },
+    {
+      "key": "openrouter:google/gemini-3.6-flash",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.6-flash",
+      "bareModelId": "gemini-3.6-flash",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "inputPer1M": 0.75,
+      "outputPer1M": 3.75,
+      "contextLength": 1048576
+    },
+    {
+      "key": "openrouter:google/gemini-3.6-flash:batch",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.6-flash:batch",
+      "bareModelId": "gemini-3.6-flash:batch",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "inputPer1M": 0.375,
+      "outputPer1M": 1.875,
+      "contextLength": 1048576
+    },
+    {
+      "key": "openrouter:google/gemini-3.7-flash",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.7-flash",
+      "bareModelId": "gemini-3.7-flash",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "inputPer1M": 0.75,
+      "outputPer1M": 3.75,
+      "contextLength": 1048576
+    },
+    {
+      "key": "openrouter:google/gemini-3.7-flash:batch",
+      "source": "openrouter",
+      "provider": "google",
+      "modelId": "google/gemini-3.7-flash:batch",
+      "bareModelId": "gemini-3.7-flash:batch",
+      "deprecationDate": "2027-01-28",
+      "daysUntil": 44,
+      "inputPer1M": 0.375,
+      "outputPer1M": 1.875,
       "contextLength": 1048576
     },
     {
@@ -3016,6 +3160,30 @@
       "inputPer1M": 0.055,
       "outputPer1M": 0.44,
       "contextLength": 272000
+    },
+    {
+      "key": "openrouter:openai/gpt-5",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-5",
+      "bareModelId": "gpt-5",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "inputPer1M": 1.25,
+      "outputPer1M": 10,
+      "contextLength": 400000
+    },
+    {
+      "key": "openrouter:openai/gpt-5-nano",
+      "source": "openrouter",
+      "provider": "openai",
+      "modelId": "openai/gpt-5-nano",
+      "bareModelId": "gpt-5-nano",
+      "deprecationDate": "2027-02-09",
+      "daysUntil": 56,
+      "inputPer1M": 0.05,
+      "outputPer1M": 0.4,
+      "contextLength": 400000
     },
     {
       "key": "litellm:gpt-image-2",
@@ -6419,7 +6587,7 @@
       "contextLength": 200000,
       "inputPer1M": 15,
       "outputPer1M": 75,
-      "expirationDate": null
+      "expirationDate": "2027-01-08"
     },
     {
       "modelId": "anthropic/claude-opus-4.1:batch",
@@ -6428,7 +6596,7 @@
       "contextLength": 200000,
       "inputPer1M": 7.5,
       "outputPer1M": 37.5,
-      "expirationDate": null
+      "expirationDate": "2026-12-28"
     },
     {
       "modelId": "anthropic/claude-opus-4.5",
@@ -6705,8 +6873,8 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "contextLength": 1048576,
-      "inputPer1M": 0.7285,
-      "outputPer1M": 1.5777,
+      "inputPer1M": 0.7032,
+      "outputPer1M": 1.5369,
       "expirationDate": null
     },
     {
@@ -6759,8 +6927,17 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "contextLength": 1048576,
-      "inputPer1M": 0.1,
-      "outputPer1M": 0.4,
+      "inputPer1M": 0.15,
+      "outputPer1M": 0.6,
+      "expirationDate": null
+    },
+    {
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
+      "contextLength": 1048576,
+      "inputPer1M": 0.05,
+      "outputPer1M": 0.2,
       "expirationDate": null
     },
     {
@@ -6797,7 +6974,7 @@
       "contextLength": 1048576,
       "inputPer1M": 1.25,
       "outputPer1M": 10,
-      "expirationDate": null
+      "expirationDate": "2026-12-28"
     },
     {
       "modelId": "google/gemini-3-flash-preview",
@@ -6833,7 +7010,7 @@
       "contextLength": 65536,
       "inputPer1M": 2,
       "outputPer1M": 12,
-      "expirationDate": null
+      "expirationDate": "2026-12-28"
     },
     {
       "modelId": "google/gemini-3.1-flash-image",
@@ -6851,7 +7028,7 @@
       "contextLength": 65536,
       "inputPer1M": 0.5,
       "outputPer1M": 3,
-      "expirationDate": null
+      "expirationDate": "2026-12-28"
     },
     {
       "modelId": "google/gemini-3.1-flash-lite",
@@ -6887,7 +7064,7 @@
       "contextLength": 1048576,
       "inputPer1M": 0.25,
       "outputPer1M": 1.5,
-      "expirationDate": null
+      "expirationDate": "2026-12-28"
     },
     {
       "modelId": "google/gemini-3.1-flash-lite:batch",
@@ -6968,7 +7145,7 @@
       "contextLength": 1048576,
       "inputPer1M": 0.75,
       "outputPer1M": 3.75,
-      "expirationDate": null
+      "expirationDate": "2027-01-28"
     },
     {
       "modelId": "google/gemini-3.6-flash:batch",
@@ -6977,7 +7154,7 @@
       "contextLength": 1048576,
       "inputPer1M": 0.375,
       "outputPer1M": 1.875,
-      "expirationDate": null
+      "expirationDate": "2027-01-28"
     },
     {
       "modelId": "google/gemini-3.7-flash",
@@ -6986,7 +7163,7 @@
       "contextLength": 1048576,
       "inputPer1M": 0.75,
       "outputPer1M": 3.75,
-      "expirationDate": null
+      "expirationDate": "2027-01-28"
     },
     {
       "modelId": "google/gemini-3.7-flash:batch",
@@ -6995,7 +7172,7 @@
       "contextLength": 1048576,
       "inputPer1M": 0.375,
       "outputPer1M": 1.875,
-      "expirationDate": null
+      "expirationDate": "2027-01-28"
     },
     {
       "modelId": "google/gemini-3.8-flash",
@@ -7409,7 +7586,7 @@
       "contextLength": 1047576,
       "inputPer1M": 0.4,
       "outputPer1M": 1.6,
-      "expirationDate": null
+      "expirationDate": "2027-01-14"
     },
     {
       "modelId": "openai/gpt-4.1-mini:batch",
@@ -7418,7 +7595,7 @@
       "contextLength": 1047576,
       "inputPer1M": 0.2,
       "outputPer1M": 0.8,
-      "expirationDate": null
+      "expirationDate": "2027-01-14"
     },
     {
       "modelId": "openai/gpt-4.1-nano",
@@ -7517,7 +7694,7 @@
       "contextLength": 400000,
       "inputPer1M": 1.25,
       "outputPer1M": 10,
-      "expirationDate": null
+      "expirationDate": "2027-02-09"
     },
     {
       "modelId": "openai/gpt-5-mini",
@@ -7535,7 +7712,7 @@
       "contextLength": 400000,
       "inputPer1M": 0.05,
       "outputPer1M": 0.4,
-      "expirationDate": null
+      "expirationDate": "2027-02-09"
     },
     {
       "modelId": "openai/gpt-5.1",
@@ -8156,7 +8333,7 @@
       "contextLength": 128000,
       "inputPer1M": 2.5,
       "outputPer1M": 10,
-      "expirationDate": null
+      "expirationDate": "2027-01-20"
     },
     {
       "modelId": "openai/gpt-audio-mini",
@@ -8165,7 +8342,7 @@
       "contextLength": 128000,
       "inputPer1M": 0.6,
       "outputPer1M": 2.4,
-      "expirationDate": null
+      "expirationDate": "2027-01-20"
     },
     {
       "modelId": "openai/gpt-chat-latest",
@@ -8303,5 +8480,5 @@
       "expirationDate": null
     }
   ],
-  "polledAt": "2026-12-15T00:57:34.916Z"
+  "polledAt": "2026-12-15T21:00:37.181Z"
 }
