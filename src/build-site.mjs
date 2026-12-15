@@ -95,7 +95,38 @@ export function buildSite(options = {}) {
     })
     .join("\n");
 
+  const recentDiffHtml =
+    diffs.length === 0
+      ? ""
+      : `<h2 id="recent-changes">Recent Daily Model Changes</h2>
+    ${diffs
+      .slice(0, 7)
+      .map((d) => {
+        const changes = Array.isArray(d.changes) ? d.changes : [];
+        const visible = changes.slice(0, 12);
+        const rest = changes.slice(12);
+        const renderChange = (c) =>
+          `<li><span class="badge ${String(c.kind || "").includes("PRICE_INCREASE") || String(c.kind || "").includes("NEW_DEPRECATION") ? "badge-warn" : "badge-expired"}">${escapeHtml(c.kind)}</span> <code>${escapeHtml(c.modelId)}</code> — ${escapeHtml(c.detail)}</li>`;
+        const restHtml =
+          rest.length > 0
+            ? `<details class="muted-sm"><summary>Show ${rest.length} more change(s)</summary><ul>${rest.map(renderChange).join("\n")}</ul></details>`
+            : "";
+        return `<article id="diff-${escapeHtml(d.capturedDate)}" class="card" style="margin-bottom:0.85rem;">
+      <strong>${escapeHtml(d.capturedDate)}</strong> <span class="muted-sm">(${changes.length} change(s) detected)</span>
+      <ul>${visible.map(renderChange).join("\n")}</ul>
+      ${restHtml}
+    </article>`;
+      })
+      .join("\n")}`;
+
   const metaDescription = `Daily automated LLM model deprecation, expiration countdown, and pricing tracker across ${totalTracked.toLocaleString("en-US")} model entries from OpenAI, Anthropic, Google Gemini, DeepSeek, and OpenRouter.`;
+  const jsonLd = JSON.stringify({
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "LLM Model Watch",
+    url: `${siteUrl}/`,
+    description: metaDescription
+  });
 
   const html = `<!doctype html>
 <html lang="en">
@@ -105,7 +136,13 @@ export function buildSite(options = {}) {
   <title>LLM Model Watch — Deprecation Countdown &amp; Live Pricing Tracker</title>
   <meta name="description" content="${escapeHtml(metaDescription)}">
   <link rel="canonical" href="${escapeHtml(siteUrl)}/">
+  <meta property="og:title" content="LLM Model Watch — Deprecation Countdown &amp; Live Pricing Tracker">
+  <meta property="og:description" content="${escapeHtml(metaDescription)}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="${escapeHtml(siteUrl)}/">
   <link rel="alternate" type="application/rss+xml" title="LLM Model Watch RSS" href="./rss.xml">
+  <link rel="alternate" type="application/feed+json" title="LLM Model Watch JSON Feed" href="./feed.json">
+  <script type="application/ld+json">${jsonLd}</script>
   <style>
     :root { --bg: #0b1020; --card: #131a2e; --text: #e8ecf4; --muted: #9aa7c2; --accent: #4ea1ff; --border: #24304d; }
     * { box-sizing: border-box; }
@@ -168,6 +205,8 @@ export function buildSite(options = {}) {
 
     <input id="filterInput" class="search-input" type="search" placeholder="Filter by model ID or provider (e.g. openai, anthropic, gemini, gpt-4o, claude)..." aria-label="Filter models">
 
+    ${recentDiffHtml}
+
     <h2>Upcoming &amp; Recent Model Deprecations</h2>
     <div class="table-wrap">
       <table>
@@ -227,6 +266,7 @@ export function buildSite(options = {}) {
           (d.changes || []).slice(0, 15).map((c) => ({
             id: `${d.capturedDate}-${c.kind}-${c.modelId}`,
             title: `[${c.kind}] ${c.modelId}`,
+            url: `${siteUrl}/#diff-${d.capturedDate}`,
             summary: c.detail,
             date: d.detectedAt
           }))
@@ -234,6 +274,7 @@ export function buildSite(options = {}) {
       : urgentDeps.slice(0, 15).map((d) => ({
           id: `${d.key}-${d.deprecationDate}`,
           title: `[SUNSET ${d.deprecationDate}] ${d.modelId}`,
+          url: `${siteUrl}/`,
           summary: cache.items?.[d.key]?.summaryEn || `Deprecation scheduled on ${d.deprecationDate} (${d.daysUntil}d).`,
           date: generatedAt
         }));
@@ -242,7 +283,7 @@ export function buildSite(options = {}) {
     .map(
       (e) => `    <item>
       <title>${escapeHtml(e.title)}</title>
-      <link>${escapeHtml(siteUrl)}/</link>
+      <link>${escapeHtml(e.url)}</link>
       <guid isPermaLink="false">${escapeHtml(e.id)}</guid>
       <pubDate>${new Date(e.date).toUTCString()}</pubDate>
       <description>${escapeHtml(e.summary)}</description>
@@ -271,7 +312,7 @@ ${rssItems}
     items: feedEntries.map((e) => ({
       id: e.id,
       title: e.title,
-      url: `${siteUrl}/`,
+      url: e.url,
       date_published: e.date,
       summary: e.summary
     }))

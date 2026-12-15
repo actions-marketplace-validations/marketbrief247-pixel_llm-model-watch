@@ -132,12 +132,38 @@ describe("LLM Model Watch", () => {
       assert.equal(res.enrichedCount, 1);
       assert.equal(calls, 1);
 
+      fs.mkdirSync(path.join(tmp, "data", "diffs"), { recursive: true });
+      fs.writeFileSync(
+        path.join(tmp, "data", "diffs", "2026-12-15_llm-diff.json"),
+        JSON.stringify({
+          detectedAt: "2026-12-15T21:00:00Z",
+          capturedDate: "2026-12-15",
+          changeCount: 1,
+          changes: [
+            {
+              kind: "NEW_DEPRECATION",
+              modelId: "openai/legacy-chat-01",
+              provider: "openai",
+              detail: "Deprecation scheduled for 2027-01-10 (26d)."
+            }
+          ]
+        }),
+        "utf8"
+      );
+
       const siteOut = buildSite({ rootDir: tmp });
       assert.equal(siteOut.aiBriefCount, 1);
       const html = fs.readFileSync(path.join(tmp, "docs", "index.html"), "utf8");
+      const rss = fs.readFileSync(path.join(tmp, "docs", "rss.xml"), "utf8");
+      const feed = JSON.parse(fs.readFileSync(path.join(tmp, "docs", "feed.json"), "utf8"));
       const statusJson = JSON.parse(fs.readFileSync(path.join(tmp, "docs", "models-status.json"), "utf8"));
       assert.match(html, /legacy-chat-01/);
       assert.match(html, /gpt-6\.2-sol/);
+      assert.match(html, /id="diff-2026-12-15"/);
+      assert.match(html, /property="og:title"/);
+      assert.match(html, /application\/ld\+json/);
+      assert.match(rss, /#diff-2026-12-15/);
+      assert.match(feed.items[0].url, /#diff-2026-12-15/);
       assert.equal(statusJson.deprecations[0].recommendedReplacement, "openai/gpt-6.2-sol");
 
       const scanTarget = path.join(tmp, "app");
