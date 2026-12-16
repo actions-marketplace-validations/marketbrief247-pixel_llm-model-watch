@@ -87,6 +87,7 @@ export function normalizeSources(openRouterModels = [], litellmMap = {}, todayIs
   for (const [id, meta] of Object.entries(litellmMap || {})) {
     if (!meta || typeof meta !== "object" || id === "sample_spec") continue;
     litellmCount += 1;
+    if (/^\d+-x-\d+\//.test(id)) continue;
     const depDate = meta.deprecation_date ? String(meta.deprecation_date).trim() : "";
     const provider = String(meta.litellm_provider || "").trim();
     if (!ISO_DATE_RE.test(depDate)) continue;
@@ -113,7 +114,15 @@ export function normalizeSources(openRouterModels = [], litellmMap = {}, todayIs
     }
   }
 
-  deprecations.sort((a, b) => a.daysUntil - b.daysUntil || a.modelId.localeCompare(b.modelId));
+  deprecations.sort((a, b) => {
+    const aUpcoming = a.daysUntil >= 0 ? 0 : 1;
+    const bUpcoming = b.daysUntil >= 0 ? 0 : 1;
+    if (aUpcoming !== bUpcoming) return aUpcoming - bUpcoming;
+    if (aUpcoming === 0) {
+      return a.daysUntil - b.daysUntil || a.modelId.localeCompare(b.modelId);
+    }
+    return b.daysUntil - a.daysUntil || a.modelId.localeCompare(b.modelId);
+  });
 
   const flagshipModels = [];
   for (const m of openRouterModels) {

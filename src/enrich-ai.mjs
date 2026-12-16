@@ -90,7 +90,7 @@ export async function enrichDeprecationsWithAi(options = {}) {
     .join("\n");
 
   const candidates = (snapshot.deprecations || [])
-    .filter((d) => !cache.items[d.key] && d.daysUntil >= -14)
+    .filter((d) => !cache.items[d.key] && d.daysUntil >= 0)
     .slice(0, maxPerRun);
 
   let enrichedCount = 0;

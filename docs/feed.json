@@ -3,8 +3,85 @@
   "title": "LLM Model Watch — Deprecation & Pricing Feed",
   "home_page_url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
   "feed_url": "https://marketbrief247-pixel.github.io/llm-model-watch/feed.json",
-  "updated_at": "2026-12-15T23:02:17.407Z",
+  "updated_at": "2026-12-16T03:05:19.840Z",
   "items": [
+    {
+      "id": "2026-12-16-NEW_DEPRECATION-meta/muse-ember-1.1:free",
+      "title": "[NEW_DEPRECATION] meta/muse-ember-1.1:free",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Deprecation scheduled for 2026-12-16 (0d)."
+    },
+    {
+      "id": "2026-12-16-DEPRECATION_DATE_CHANGED-azure/tts-1",
+      "title": "[DEPRECATION_DATE_CHANGED] azure/tts-1",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Deprecation date moved 2026-12-15 -> 2027-01-20."
+    },
+    {
+      "id": "2026-12-16-DEPRECATION_DATE_CHANGED-azure/tts-1-hd",
+      "title": "[DEPRECATION_DATE_CHANGED] azure/tts-1-hd",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Deprecation date moved 2026-12-15 -> 2027-01-20."
+    },
+    {
+      "id": "2026-12-16-PRICE_DROP-deepseek/deepseek-chat",
+      "title": "[PRICE_DROP] deepseek/deepseek-chat",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Input price changed $0.32 -> $0.2574 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_INCREASE-deepseek/deepseek-chat",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-chat",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Output price changed $0.89 -> $1.0287 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_DROP-deepseek/deepseek-v4-pro",
+      "title": "[PRICE_DROP] deepseek/deepseek-v4-pro",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Input price changed $0.7032 -> $0.5409 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_INCREASE-deepseek/deepseek-v4-pro-0813",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4-pro-0813",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Input price changed $0.55 -> $1.32 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_INCREASE-deepseek/deepseek-v4-pro-0813",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4-pro-0813",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Output price changed $2 -> $3.96 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Input price changed $0.15 -> $0.3 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Output price changed $0.6 -> $1.2 per 1M tokens."
+    },
+    {
+      "id": "2026-12-16-NEW_FLAGSHIP_MODEL-google/lyria-4",
+      "title": "[NEW_FLAGSHIP_MODEL] google/lyria-4",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-16",
+      "date_published": "2026-12-16T03:04:48.926Z",
+      "summary": "Added at $0/1M in, $0/1M out."
+    },
     {
       "id": "2026-12-15-NEW_DEPRECATION-anthropic/claude-opus-4.1:batch",
       "title": "[NEW_DEPRECATION] anthropic/claude-opus-4.1:batch",

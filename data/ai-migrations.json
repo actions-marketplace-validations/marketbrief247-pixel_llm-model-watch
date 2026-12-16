@@ -143,6 +143,78 @@
       "costDelta": "Not comparable: legacy image pricing unknown",
       "summaryEn": "The deprecation date passed 14 days ago, and none of the listed models can replace high-quality 1024 × 1536 image generation. Use the listed model only for text tasks such as prompt drafting, and verify an active image-generation model before migrating.",
       "summaryJa": "廃止日から14日が経過しており、提示された候補には高品質な1024 × 1536の画像生成を代替できるモデルがありません。記載のモデルはプロンプト作成などのテキスト処理にのみ使用し、移行前に利用可能な画像生成モデルを確認してください。"
+    },
+    "openrouter:meta/muse-ember-1.1:free": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:04:53.725Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Free → $0.10 input / $0.50 output per 1M tokens",
+      "summaryEn": "The current model reaches its deprecation date today; switch immediately to Claude Haiku 5.5, the lowest-cost non-batch option listed. Verify that your existing prompts and response formats work with the new model.",
+      "summaryJa": "現行モデルは本日、廃止日を迎えるため、掲載候補のうちバッチ処理専用版を除いて最も安価な Claude Haiku 5.5 に直ちに切り替えてください。既存のプロンプトと応答形式が新モデルでも問題なく使えることを確認してください。"
+    },
+    "litellm:gemini-2.5-flash-preview-tts": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:04:58.013Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "80% lower input rate and 95% lower output rate at listed prices; not a TTS cost comparison",
+      "summaryEn": "The current model retires on December 18, 2026, and none of the listed models is a drop-in text-to-speech replacement. Use Claude Haiku 5.5 only for text processing, and validate a dedicated TTS service before the cutoff.",
+      "summaryJa": "現行モデルは2026年12月18日に提供終了となり、一覧に音声合成（TTS）の直接の代替となるモデルはありません。Claude Haiku 5.5はテキスト処理にのみ使用し、提供終了前に専用のTTSサービスの動作を確認してください。"
+    },
+    "litellm:gemini/gemini-2.5-flash-preview-tts": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:02.036Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Text-only fallback: 80% lower input and 95% lower output rates at listed prices; TTS costs are not comparable.",
+      "summaryEn": "The model is scheduled for deprecation in two days, on December 18, 2026, and no listed model can replace its speech output. Use the recommended model only for text generation, and verify a dedicated TTS service before switching the audio workflow.",
+      "summaryJa": "現行モデルは2日後の2026年12月18日に廃止予定で、掲載モデルに音声合成を代替できるものはありません。推奨モデルはテキスト生成にのみ使用し、音声出力の切り替え前に専用の音声合成サービスの動作を確認してください。"
+    },
+    "litellm:gemini/gemini-2.5-pro-preview-tts": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:05.848Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "2× input price, 50% lower output price (text only; not comparable to TTS)",
+      "summaryEn": "The model expires on 2026-12-18, and none of the listed options is a drop-in TTS replacement. Use the recommended model only for text generation and test and switch speech output to a dedicated TTS service before the cutoff.",
+      "summaryJa": "現行モデルは2026年12月18日に提供終了となり、候補一覧にそのまま置き換えられる音声合成（TTS）モデルはありません。推奨モデルはテキスト生成のみに使い、音声出力は専用のTTSサービスで動作確認したうえで、提供終了前に切り替えてください。"
+    },
+    "litellm:gemini/gemini-3.1-flash-tts-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:09.429Z",
+      "urgency": "CRITICAL",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Text fallback: 90% cheaper input, 97.5% cheaper output at listed rates; TTS costs are not comparable.",
+      "summaryEn": "The current model retires on December 18, 2026, and the listed catalog has no text-to-speech replacement. Use the recommended model only for text generation, and validate a separate TTS service before the cutoff.",
+      "summaryJa": "現行モデルは2026年12月18日に提供終了となりますが、提示されたカタログには音声合成の代替モデルがありません。推奨モデルはテキスト生成にのみ使用し、提供終了前に別の音声合成サービスの動作を確認してください。"
+    },
+    "openrouter:anthropic/claude-opus-4.1:batch": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:12.862Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.5:batch",
+      "costDelta": "~73% cheaper for both input and output tokens",
+      "summaryEn": "Migrate before December 28, 2026, and validate the replacement on representative batch jobs. Opus 5.5 stays in the Opus family, preserves batch processing, and expands the context window from 200K to 1M tokens.",
+      "summaryJa": "2026年12月28日の提供終了前に、代表的なバッチジョブで動作を検証し、移行を完了してください。Opus 5.5は同じOpusシリーズでバッチ処理に対応し、コンテキストウィンドウは20万トークンから100万トークンに拡大します。"
+    },
+    "openrouter:google/gemini-2.5-pro-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:15.941Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% higher input cost; output cost unchanged",
+      "summaryEn": "Claude Sonnet 5.5 offers a 1M-token context window at the same output token price. Validate prompt behavior and tool calls, then switch traffic before December 28, 2026.",
+      "summaryJa": "Claude Sonnet 5.5は100万トークンのコンテキストに対応し、出力トークン単価は現行と同じです。プロンプトへの応答とツール呼び出しを検証し、2026年12月28日より前に切り替えてください。"
+    },
+    "openrouter:google/gemini-3-pro-image-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T03:05:19.770Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Same input price; ~17% cheaper output tokens",
+      "summaryEn": "Use Claude Sonnet 5.5 for text and image analysis before the December 28 cutoff. None of the listed models is a drop-in replacement for image generation or editing; route those workloads to a dedicated image model outside this catalog.",
+      "summaryJa": "12月28日の提供終了までに、テキスト処理と画像分析をClaude Sonnet 5.5へ移行してください。一覧には画像生成・編集をそのまま引き継げるモデルがないため、これらの処理は一覧外の専用画像モデルに切り替えてください。"
     }
   }
 }
