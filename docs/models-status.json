@@ -1,18 +1,9 @@
 {
-  "generatedAt": "2026-12-16T03:05:19.840Z",
+  "generatedAt": "2026-12-16T21:00:58.839Z",
   "capturedDate": "2026-12-16",
-  "totalTracked": 8016,
+  "totalTracked": 8049,
   "upcomingDeprecationsCount": 367,
   "deprecations": [
-    {
-      "modelId": "meta/muse-ember-1.1:free",
-      "bareModelId": "muse-ember-1.1:free",
-      "provider": "meta",
-      "deprecationDate": "2026-12-16",
-      "daysUntil": 0,
-      "recommendedReplacement": "anthropic/claude-haiku-5.5",
-      "urgency": "CRITICAL"
-    },
     {
       "modelId": "gemini-2.5-flash-preview-tts",
       "bareModelId": "gemini-2.5-flash-preview-tts",
@@ -82,8 +73,8 @@
       "provider": "google",
       "deprecationDate": "2026-12-28",
       "daysUntil": 12,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "google/gemini-3.1-flash-lite-preview",
@@ -91,8 +82,8 @@
       "provider": "google",
       "deprecationDate": "2026-12-28",
       "daysUntil": 12,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "microsoft/phi-4",
@@ -100,8 +91,8 @@
       "provider": "microsoft",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistral/codestral-2508",
@@ -109,8 +100,8 @@
       "provider": "mistral",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistral/codestral-latest",
@@ -118,8 +109,8 @@
       "provider": "mistral",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistral/mistral-code-fim-latest",
@@ -127,8 +118,8 @@
       "provider": "mistral",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistral/mistral-code-latest",
@@ -136,8 +127,8 @@
       "provider": "mistral",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistralai/codestral-2508",
@@ -145,8 +136,8 @@
       "provider": "mistralai",
       "deprecationDate": "2026-12-31",
       "daysUntil": 15,
-      "recommendedReplacement": null,
-      "urgency": null
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "urgency": "HIGH"
     },
     {
       "modelId": "mistralai/codestral-2508:batch",
@@ -1709,6 +1700,15 @@
       "modelId": "gemini-2.5-flash-native-audio-preview-12-2025",
       "bareModelId": "gemini-2.5-flash-native-audio-preview-12-2025",
       "provider": "gemini",
+      "deprecationDate": "2027-03-31",
+      "daysUntil": 105,
+      "recommendedReplacement": null,
+      "urgency": null
+    },
+    {
+      "modelId": "gemini-live-2.5-flash-native-audio",
+      "bareModelId": "gemini-live-2.5-flash-native-audio",
+      "provider": "vertex_ai-language-models",
       "deprecationDate": "2027-03-31",
       "daysUntil": 105,
       "recommendedReplacement": null,
@@ -3322,15 +3322,6 @@
       "provider": "gemini",
       "deprecationDate": "2026-12-15",
       "daysUntil": -1,
-      "recommendedReplacement": null,
-      "urgency": null
-    },
-    {
-      "modelId": "gemini-live-2.5-flash-native-audio",
-      "bareModelId": "gemini-live-2.5-flash-native-audio",
-      "provider": "vertex_ai-language-models",
-      "deprecationDate": "2026-12-13",
-      "daysUntil": -3,
       "recommendedReplacement": null,
       "urgency": null
     },

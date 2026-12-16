@@ -1,22 +1,10 @@
 {
   "capturedDate": "2026-12-16",
   "totalOpenRouterModels": 473,
-  "totalLitellmModels": 7543,
+  "totalLitellmModels": 7576,
   "upcomingDeprecationsCount": 367,
-  "expiredRecentCount": 166,
+  "expiredRecentCount": 165,
   "deprecations": [
-    {
-      "key": "openrouter:meta/muse-ember-1.1:free",
-      "source": "openrouter",
-      "provider": "meta",
-      "modelId": "meta/muse-ember-1.1:free",
-      "bareModelId": "muse-ember-1.1:free",
-      "deprecationDate": "2026-12-16",
-      "daysUntil": 0,
-      "inputPer1M": 0,
-      "outputPer1M": 0,
-      "contextLength": 1048576
-    },
     {
       "key": "litellm:gemini-2.5-flash-preview-tts",
       "source": "litellm",
@@ -2286,6 +2274,18 @@
       "contextLength": 131072
     },
     {
+      "key": "litellm:gemini-live-2.5-flash-native-audio",
+      "source": "litellm",
+      "provider": "vertex_ai-language-models",
+      "modelId": "gemini-live-2.5-flash-native-audio",
+      "bareModelId": "gemini-live-2.5-flash-native-audio",
+      "deprecationDate": "2027-03-31",
+      "daysUntil": 105,
+      "inputPer1M": 0.5,
+      "outputPer1M": 2,
+      "contextLength": 131072
+    },
+    {
       "key": "litellm:gemini/gemini-2.5-flash-native-audio-preview-12-2025",
       "source": "litellm",
       "provider": "gemini",
@@ -4432,18 +4432,6 @@
       "inputPer1M": 0,
       "outputPer1M": 0,
       "contextLength": 1048576
-    },
-    {
-      "key": "litellm:gemini-live-2.5-flash-native-audio",
-      "source": "litellm",
-      "provider": "vertex_ai-language-models",
-      "modelId": "gemini-live-2.5-flash-native-audio",
-      "bareModelId": "gemini-live-2.5-flash-native-audio",
-      "deprecationDate": "2026-12-13",
-      "daysUntil": -3,
-      "inputPer1M": 0.5,
-      "outputPer1M": 2,
-      "contextLength": 131072
     },
     {
       "key": "litellm:vertex_ai/gemini-2.5-flash-native-audio",
@@ -6813,8 +6801,8 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "contextLength": 1048576,
-      "inputPer1M": 0.5409,
-      "outputPer1M": 1.5604,
+      "inputPer1M": 0.715,
+      "outputPer1M": 1.524,
       "expirationDate": null
     },
     {
@@ -6822,8 +6810,8 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "contextLength": 1048576,
-      "inputPer1M": 1.32,
-      "outputPer1M": 3.96,
+      "inputPer1M": 0.66,
+      "outputPer1M": 1.98,
       "expirationDate": null
     },
     {
@@ -6840,8 +6828,8 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "contextLength": 1048576,
-      "inputPer1M": 0.036,
-      "outputPer1M": 0.5,
+      "inputPer1M": 0.045,
+      "outputPer1M": 0.25,
       "expirationDate": null
     },
     {
@@ -6867,8 +6855,8 @@
       "provider": "deepseek",
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214",
       "contextLength": 1048576,
-      "inputPer1M": 0.3,
-      "outputPer1M": 1.2,
+      "inputPer1M": 0.035,
+      "outputPer1M": 0.22,
       "expirationDate": null
     },
     {
@@ -6877,7 +6865,7 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1214 (batch)",
       "contextLength": 1048576,
       "inputPer1M": 0.05,
-      "outputPer1M": 0.2,
+      "outputPer1M": 0.15,
       "expirationDate": null
     },
     {
@@ -8429,5 +8417,5 @@
       "expirationDate": null
     }
   ],
-  "polledAt": "2026-12-16T03:04:48.925Z"
+  "polledAt": "2026-12-16T21:00:27.925Z"
 }

@@ -215,6 +215,78 @@
       "costDelta": "Same input price; ~17% cheaper output tokens",
       "summaryEn": "Use Claude Sonnet 5.5 for text and image analysis before the December 28 cutoff. None of the listed models is a drop-in replacement for image generation or editing; route those workloads to a dedicated image model outside this catalog.",
       "summaryJa": "12月28日の提供終了までに、テキスト処理と画像分析をClaude Sonnet 5.5へ移行してください。一覧には画像生成・編集をそのまま引き継げるモデルがないため、これらの処理は一覧外の専用画像モデルに切り替えてください。"
+    },
+    "openrouter:google/gemini-3.1-flash-image-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:32.309Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "80% cheaper input and ~83% cheaper output at listed token rates",
+      "summaryEn": "Migrate text and image-understanding workloads to Claude Haiku 5.5 before December 28, 2026. No listed option is a drop-in replacement for image generation or editing; route those workloads to a separately verified image model.",
+      "summaryJa": "テキスト処理と画像理解のワークロードは、2026年12月28日までに Claude Haiku 5.5 へ移行してください。画像生成・編集をそのまま置き換えられる候補は一覧にないため、対応を別途確認した画像モデルに切り替えてください。"
+    },
+    "openrouter:google/gemini-3.1-flash-lite-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:36.940Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "60% cheaper input, ~67% cheaper output",
+      "summaryEn": "Migrate to Claude Haiku 5.5 before the December 28, 2026 deprecation. It offers a 1M-token context window at lower input and output rates; verify response quality and API compatibility before switching production traffic.",
+      "summaryJa": "2026年12月28日の提供終了前にClaude Haiku 5.5へ移行してください。100万トークンのコンテキストウィンドウを備え、入出力の単価も下がりますが、本番切り替え前に応答品質とAPI互換性を確認してください。"
+    },
+    "openrouter:microsoft/phi-4": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:40.603Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~43% higher input, ~257% higher output",
+      "summaryEn": "Microsoft Phi-4 deprecates on December 31, 2026, in 15 days. Haiku 5.5 is the lowest-priced non-batch option in the supplied catalog; validate output quality and latency on representative traffic before switching.",
+      "summaryJa": "Microsoft Phi-4は15日後の2026年12月31日に廃止されます。Haiku 5.5は提示されたカタログでバッチ版を除く最安の選択肢です。切り替え前に、実運用を想定したリクエストで出力品質と応答時間を検証してください。"
+    },
+    "litellm:mistral/codestral-2508": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:43.480Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Start testing now and complete the switch before December 31, 2026. Validate code quality, latency, and LiteLLM integration, especially if you rely on Codestral’s fill-in-the-middle completion.",
+      "summaryJa": "今すぐ検証を始め、2026年12月31日より前に移行を完了してください。コード品質、応答速度、LiteLLMとの連携を確認し、Codestralの途中補完を利用している場合は、代替手段も検証してください。"
+    },
+    "litellm:mistral/codestral-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:46.279Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input and ~44% cheaper output",
+      "summaryEn": "Migrate before December 31, 2026. Test code quality, latency, and any fill-in-the-middle workflows through LiteLLM before switching production traffic.",
+      "summaryJa": "2026年12月31日の提供終了前に移行してください。本番トラフィックを切り替える前に、LiteLLM経由でコード生成の品質と応答時間を確認し、コード途中の補完（FIM）を利用している場合はその互換性も検証してください。"
+    },
+    "litellm:mistral/mistral-code-fim-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:51.593Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Migrate before December 31, 2026. This is not a drop-in FIM replacement: pass the prefix and suffix in a prompt, then test insertion accuracy and latency before switching production traffic.",
+      "summaryJa": "2026年12月31日の廃止前に移行してください。FIMの直接互換ではないため、挿入箇所の前後のコードをプロンプトで渡し、補完精度と応答時間を検証してから本番を切り替えてください。"
+    },
+    "litellm:mistral/mistral-code-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:55.444Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Switch to Claude Haiku 5.5 before the December 31, 2026 deprecation. Validate LiteLLM routing and run coding regression tests before cutover.",
+      "summaryJa": "2026年12月31日の提供終了前に、Claude Haiku 5.5へ移行してください。切り替え前にLiteLLMのルーティングを確認し、コーディングタスクの回帰テストを実施してください。"
+    },
+    "openrouter:mistralai/codestral-2508": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-16T21:00:58.743Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Migrate before Codestral retires on December 31, 2026. Haiku 5.5 lowers token costs, but validate code quality, latency, and any fill-in-the-middle dependencies before switching.",
+      "summaryJa": "Codestralの提供が終了する2026年12月31日より前に移行してください。Haiku 5.5はトークン単価を抑えられますが、切り替え前にコード生成の品質と応答時間を確認し、途中補完（FIM）を使っている場合は互換性も検証してください。"
     }
   }
 }
