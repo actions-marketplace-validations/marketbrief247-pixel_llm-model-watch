@@ -287,6 +287,78 @@
       "costDelta": "~67% cheaper input, ~44% cheaper output",
       "summaryEn": "Migrate before Codestral retires on December 31, 2026. Haiku 5.5 lowers token costs, but validate code quality, latency, and any fill-in-the-middle dependencies before switching.",
       "summaryJa": "Codestralの提供が終了する2026年12月31日より前に移行してください。Haiku 5.5はトークン単価を抑えられますが、切り替え前にコード生成の品質と応答時間を確認し、途中補完（FIM）を使っている場合は互換性も検証してください。"
+    },
+    "openrouter:thinkingmachines/inkling-small": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:28.649Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~78% cheaper input, ~58% cheaper output",
+      "summaryEn": "Migrate to Claude Haiku 5.5 before the December 24, 2026 deprecation. Validate output quality and API compatibility on representative requests before switching production traffic.",
+      "summaryJa": "2026年12月24日の廃止前に、Claude Haiku 5.5へ移行してください。本番トラフィックを切り替える前に、代表的なリクエストで出力品質とAPI互換性を確認してください。"
+    },
+    "openrouter:mistralai/codestral-2508:batch": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:32.163Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5:batch",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Claude Haiku 5.5 Batch preserves batch processing at lower token rates. Validate code quality and output formats on representative jobs, then switch before December 31, 2026.",
+      "summaryJa": "Claude Haiku 5.5 Batch なら、バッチ処理を維持しながらトークン単価を下げられます。代表的なジョブでコード品質と出力形式を検証し、2026年12月31日より前に切り替えてください。"
+    },
+    "openrouter:z-ai/glm-4.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:36.313Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "deepseek/deepseek-chat",
+      "costDelta": "~57% cheaper input, ~53% cheaper output",
+      "summaryEn": "Migrate before December 31, 2026. Validate response quality, tool calling, and the 163,840-token context limit on representative workloads before switching production traffic.",
+      "summaryJa": "2026年12月31日の提供終了前に移行してください。本番トラフィックを切り替える前に、代表的なワークロードで応答品質とツール呼び出しを検証し、163,840トークンのコンテキスト上限で十分か確認してください。"
+    },
+    "openrouter:z-ai/glm-4.5v": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:39.738Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~72% cheaper output",
+      "summaryEn": "GLM-4.5V retires on December 31, 2026. Before switching to Haiku 5.5, confirm image input support on OpenRouter and benchmark it on your vision workloads.",
+      "summaryJa": "GLM-4.5Vは2026年12月31日に提供終了します。Haiku 5.5への切り替え前に、OpenRouterでの画像入力対応を確認し、実際の画像処理タスクで性能を検証してください。"
+    },
+    "litellm:gpt-4o-mini-tts": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:43.487Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Text only: ~83% cheaper input; TTS cost not comparable",
+      "summaryEn": "No listed model is a drop-in text-to-speech replacement; the recommended model can only prepare text for a separate TTS service. Select and test that service before January 6, 2027.",
+      "summaryJa": "一覧に音声合成の直接の代替モデルはありません。推奨モデルは読み上げ原稿の生成にのみ使用し、別途選定した音声合成サービスの動作検証を2027年1月6日までに完了してください。"
+    },
+    "litellm:gpt-4o-mini-tts-2025-03-20": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:47.300Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "$0.10/$0.50 per 1M text input/output tokens; not comparable to TTS pricing",
+      "summaryEn": "No listed model can replace text-to-speech; the recommended model is only for text generation. Verify a TTS model outside this catalog and test it through LiteLLM before January 6, 2027.",
+      "summaryJa": "一覧に音声合成の代替モデルはなく、推奨モデルはテキスト生成専用です。2027年1月6日までに、一覧外の音声合成モデルを選定し、LiteLLM経由で動作を確認してください。"
+    },
+    "litellm:gpt-4o-mini-tts-2025-12-15": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:51.722Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Text only: $0.10/$0.50 per 1M input/output tokens; total TTS cost unknown",
+      "summaryEn": "None of the listed models directly replaces the expiring TTS model; Claude Haiku 5.5 is an option only for text preparation. Select an active TTS model outside this catalog and validate it through LiteLLM before January 6, 2027.",
+      "summaryJa": "一覧には廃止予定の音声合成モデルを直接置き換えられるモデルがなく、Claude Haiku 5.5は読み上げ用テキストの整形にのみ使えます。2027年1月6日までに、一覧外で提供中の音声合成モデルを選び、LiteLLM経由で動作を確認してください。"
+    },
+    "litellm:tts-1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-17T21:01:56.455Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "",
+      "costDelta": "Unknown; current pricing is unavailable.",
+      "summaryEn": "No model in the supplied catalog can replace tts-1 for speech synthesis. Verify gpt-4o-mini-tts availability and LiteLLM compatibility before the January 6, 2027 deprecation.",
+      "summaryJa": "提示されたカタログには、tts-1の音声合成を代替できるモデルがありません。2027年1月6日の廃止前に、gpt-4o-mini-ttsの利用可否とLiteLLMでの動作を確認してください。"
     }
   }
 }
