@@ -1,0 +1,317 @@
+const vscode = require("vscode");
+const fs = require("node:fs");
+const path = require("node:path");
+const { buildMatcherIndex, scanText } = require("./src/scanner");
+const { renderDashboardHtml } = require("./src/webview");
+
+const LIVE_FEED_URL = "https://marketbrief247-pixel.github.io/llm-model-watch/models-status.json";
+const SUPPORTED_EXTENSIONS = new Set([".js", ".mjs", ".cjs", ".ts", ".tsx", ".py", ".json", ".yaml", ".yml", ".env"]);
+const SKIP_DIRS = new Set(["node_modules", ".git", "dist", "build", "out", ".next"]);
+
+let catalogData = { deprecations: [] };
+let catalogSource = "bundled";
+let matcherIndex = [];
+let diagnosticCollection;
+let statusBarItem;
+let dashboardPanel;
+let lastWorkspaceFindings = [];
+
+function isSupportedDocument(doc) {
+  if (!doc || doc.uri.scheme !== "file") return false;
+  const base = path.basename(doc.fileName);
+  if (base === ".env" || base === ".env.example") return true;
+  return SUPPORTED_EXTENSIONS.has(path.extname(doc.fileName).toLowerCase());
+}
+
+function getSettings() {
+  const cfg = vscode.workspace.getConfiguration("llmModelWatch");
+  return {
+    maxDaysUntil: cfg.get("maxDaysUntil", 180),
+    autoRefreshFeed: cfg.get("autoRefreshFeed", true)
+  };
+}
+
+function rebuildMatchers() {
+  const { maxDaysUntil } = getSettings();
+  matcherIndex = buildMatcherIndex(catalogData, maxDaysUntil);
+}
+
+function loadBundledCatalog(extensionPath) {
+  const bundledPath = path.join(extensionPath, "data", "models-status.json");
+  catalogData = JSON.parse(fs.readFileSync(bundledPath, "utf8"));
+  catalogSource = "bundled";
+  rebuildMatchers();
+}
+
+async function refreshLiveCatalog() {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 10000);
+  try {
+    const res = await fetch(LIVE_FEED_URL, {
+      headers: { "User-Agent": "llm-model-watch-vscode/0.1.0" },
+      signal: controller.signal
+    });
+    if (!res.ok) return false;
+    const json = await res.json();
+    if (json && Array.isArray(json.deprecations)) {
+      catalogData = json;
+      catalogSource = "live";
+      rebuildMatchers();
+      return true;
+    }
+    return false;
+  } catch {
+    return false;
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+function scanDocumentToDiagnostics(doc) {
+  if (!diagnosticCollection || !isSupportedDocument(doc)) return [];
+  const findings = scanText(doc.getText(), matcherIndex);
+  const diags = findings.map((f) => {
+    const range = new vscode.Range(f.line, f.startCol, f.line, f.endCol);
+    const daysMsg = typeof f.daysUntil === "number"
+      ? (f.daysUntil < 0 ? `expired ${Math.abs(f.daysUntil)}d ago` : `in ${f.daysUntil}d`)
+      : "scheduled";
+    const repMsg = f.recommendedReplacement ? ` Suggested replacement: ${f.recommendedReplacement}.` : "";
+    const msg = `LLM Model Watch: '${f.modelId}' sunset ${f.deprecationDate || "unknown"} (${daysMsg}).${repMsg}`;
+    const severity = typeof f.daysUntil === "number" && f.daysUntil <= 14
+      ? vscode.DiagnosticSeverity.Error
+      : vscode.DiagnosticSeverity.Warning;
+    const diag = new vscode.Diagnostic(range, msg, severity);
+    diag.source = "LLM Model Watch";
+    diag.code = f.modelId;
+    return diag;
+  });
+  diagnosticCollection.set(doc.uri, diags);
+  return findings;
+}
+
+function collectWorkspaceFiles(rootDir, out = []) {
+  let entries;
+  try {
+    entries = fs.readdirSync(rootDir, { withFileTypes: true });
+  } catch {
+    return out;
+  }
+  for (const entry of entries) {
+    if (SKIP_DIRS.has(entry.name)) continue;
+    const full = path.join(rootDir, entry.name);
+    if (entry.isDirectory()) {
+      collectWorkspaceFiles(full, out);
+    } else if (entry.isFile()) {
+      const ext = path.extname(entry.name).toLowerCase();
+      if (SUPPORTED_EXTENSIONS.has(ext) || entry.name === ".env" || entry.name === ".env.example") {
+        out.push(full);
+      }
+    }
+  }
+  return out;
+}
+
+function runWorkspaceScan() {
+  const folders = vscode.workspace.workspaceFolders || [];
+  const allFindings = [];
+  for (const folder of folders) {
+    const root = folder.uri.fsPath;
+    const files = collectWorkspaceFiles(root);
+    for (const file of files) {
+      let text;
+      try {
+        text = fs.readFileSync(file, "utf8");
+      } catch {
+        continue;
+      }
+      const hits = scanText(text, matcherIndex);
+      for (const hit of hits) {
+        allFindings.push({
+          ...hit,
+          file,
+          relPath: path.relative(root, file)
+        });
+      }
+    }
+  }
+  lastWorkspaceFindings = allFindings;
+  updateStatusBar();
+  updateDashboard();
+  return allFindings;
+}
+
+function updateStatusBar() {
+  if (!statusBarItem) return;
+  const count = lastWorkspaceFindings.length;
+  if (count > 0) {
+    statusBarItem.text = `$(warning) LLM Watch: ${count}`;
+    statusBarItem.tooltip = `${count} deprecated or expiring LLM model ID(s) found. Click to open dashboard.`;
+  } else {
+    statusBarItem.text = "$(shield) LLM Watch";
+    statusBarItem.tooltip = "No deprecated LLM model IDs detected. Click to open dashboard.";
+  }
+  statusBarItem.show();
+}
+
+function updateDashboard() {
+  if (!dashboardPanel) return;
+  dashboardPanel.webview.html = renderDashboardHtml({
+    findings: lastWorkspaceFindings,
+    catalog: catalogData,
+    catalogSource
+  });
+}
+
+function activate(context) {
+  loadBundledCatalog(context.extensionPath);
+
+  diagnosticCollection = vscode.languages.createDiagnosticCollection("llm-model-watch");
+  statusBarItem = vscode.window.createStatusBarItem(vscode.StatusBarAlignment.Right, 95);
+  statusBarItem.command = "llmModelWatch.openDashboard";
+
+  const openDashboardCmd = vscode.commands.registerCommand("llmModelWatch.openDashboard", () => {
+    if (!dashboardPanel) {
+      dashboardPanel = vscode.window.createWebviewPanel(
+        "llmModelWatchDashboard",
+        "LLM Model Watch Dashboard",
+        vscode.ViewColumn.One,
+        { enableScripts: true }
+      );
+      dashboardPanel.webview.onDidReceiveMessage(async (msg) => {
+        if (msg.command === "scanWorkspace") {
+          const hits = runWorkspaceScan();
+          vscode.window.showInformationMessage(`LLM Model Watch: Found ${hits.length} deprecated/expiring model reference(s).`);
+        } else if (msg.command === "refreshCatalog") {
+          const ok = await refreshLiveCatalog();
+          vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+          runWorkspaceScan();
+          vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live feed updated." : "LLM Model Watch: Offline, using bundled catalog.");
+        } else if (msg.command === "openExternal" && msg.url) {
+          vscode.env.openExternal(vscode.Uri.parse(msg.url));
+        } else if (msg.command === "openLocation" && msg.file) {
+          const doc = await vscode.workspace.openTextDocument(vscode.Uri.file(msg.file));
+          const editor = await vscode.window.showTextDocument(doc);
+          const pos = new vscode.Position(Number(msg.line) || 0, 0);
+          editor.selection = new vscode.Selection(pos, pos);
+          editor.revealRange(new vscode.Range(pos, pos));
+        }
+      });
+      dashboardPanel.onDidDispose(() => {
+        dashboardPanel = undefined;
+      });
+    }
+    runWorkspaceScan();
+    dashboardPanel.reveal(vscode.ViewColumn.One);
+  });
+
+  const scanWorkspaceCmd = vscode.commands.registerCommand("llmModelWatch.scanWorkspace", () => {
+    vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+    const hits = runWorkspaceScan();
+    vscode.window.showInformationMessage(`LLM Model Watch: Found ${hits.length} deprecated/expiring model reference(s).`);
+  });
+
+  const refreshCatalogCmd = vscode.commands.registerCommand("llmModelWatch.refreshCatalog", async () => {
+    const ok = await refreshLiveCatalog();
+    vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+    runWorkspaceScan();
+    vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live catalog refreshed." : "LLM Model Watch: Failed to reach live feed, using bundled catalog.");
+  });
+
+  const hoverProvider = vscode.languages.registerHoverProvider({ scheme: "file" }, {
+    provideHover(document, position) {
+      if (!isSupportedDocument(document)) return null;
+      const lineText = document.lineAt(position.line).text;
+      const hits = scanText(lineText, matcherIndex);
+      const hit = hits.find((h) => position.character >= h.startCol && position.character <= h.endCol);
+      if (!hit) return null;
+      const md = new vscode.MarkdownString();
+      md.appendMarkdown(`**LLM Model Watch** (\`${hit.modelId}\`)\n\n`);
+      md.appendMarkdown(`- **Provider**: ${hit.provider}\n`);
+      md.appendMarkdown(`- **Sunset Date**: ${hit.deprecationDate || "Unknown"} (${typeof hit.daysUntil === "number" ? `${hit.daysUntil}d` : "scheduled"})\n`);
+      if (hit.recommendedReplacement) {
+        md.appendMarkdown(`- **Suggested Replacement**: \`${hit.recommendedReplacement}\`\n`);
+      }
+      md.appendMarkdown(`\n[Open Live Tracker](https://marketbrief247-pixel.github.io/llm-model-watch/)`);
+      return new vscode.Hover(md);
+    }
+  });
+
+  const codeActionProvider = vscode.languages.registerCodeActionsProvider({ scheme: "file" }, {
+    provideCodeActions(document, range) {
+      if (!isSupportedDocument(document)) return [];
+      const lineText = document.lineAt(range.start.line).text;
+      const hits = scanText(lineText, matcherIndex);
+      const actions = [];
+      for (const hit of hits) {
+        const hitRange = new vscode.Range(range.start.line, hit.startCol, range.start.line, hit.endCol);
+        if (!hitRange.intersection(range)) continue;
+
+        if (hit.safeQuickFix && hit.recommendedReplacement) {
+          const fix = new vscode.CodeAction(
+            `Replace with '${hit.recommendedReplacement}'`,
+            vscode.CodeActionKind.QuickFix
+          );
+          fix.edit = new vscode.WorkspaceEdit();
+          fix.edit.replace(document.uri, hitRange, hit.recommendedReplacement);
+          fix.isPreferred = true;
+          actions.push(fix);
+        }
+
+        const openDash = new vscode.CodeAction("LLM Model Watch: Open Dashboard", vscode.CodeActionKind.QuickFix);
+        openDash.command = { command: "llmModelWatch.openDashboard", title: "Open Dashboard" };
+        actions.push(openDash);
+      }
+      return actions;
+    }
+  });
+
+  let debounceTimer;
+  const scheduleDocScan = (doc) => {
+    clearTimeout(debounceTimer);
+    debounceTimer = setTimeout(() => {
+      scanDocumentToDiagnostics(doc);
+    }, 300);
+  };
+
+  vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+  runWorkspaceScan();
+
+  if (getSettings().autoRefreshFeed) {
+    refreshLiveCatalog().then((ok) => {
+      if (ok) {
+        vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+        runWorkspaceScan();
+      }
+    });
+  }
+
+  context.subscriptions.push(
+    diagnosticCollection,
+    statusBarItem,
+    openDashboardCmd,
+    scanWorkspaceCmd,
+    refreshCatalogCmd,
+    hoverProvider,
+    codeActionProvider,
+    vscode.workspace.onDidOpenTextDocument(scanDocumentToDiagnostics),
+    vscode.workspace.onDidSaveTextDocument((doc) => {
+      scanDocumentToDiagnostics(doc);
+      runWorkspaceScan();
+    }),
+    vscode.workspace.onDidChangeTextDocument((e) => scheduleDocScan(e.document)),
+    vscode.workspace.onDidChangeConfiguration((e) => {
+      if (e.affectsConfiguration("llmModelWatch")) {
+        rebuildMatchers();
+        vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
+        runWorkspaceScan();
+      }
+    })
+  );
+}
+
+function deactivate() {}
+
+module.exports = {
+  activate,
+  deactivate
+};

@@ -14,6 +14,6 @@
     "poll": "node src/poll.mjs",
     "enrich": "node src/enrich-ai.mjs",
     "build-site": "node src/build-site.mjs",
-    "test": "node --test test/watch.test.mjs"
+    "test": "node --test test/watch.test.mjs test/action.test.mjs"
   }
 }

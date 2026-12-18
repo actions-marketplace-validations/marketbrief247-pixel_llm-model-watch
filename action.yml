@@ -1,0 +1,33 @@
+name: 'LLM Model Watch — Deprecated Model Guard'
+description: 'Catch hardcoded deprecated or expiring LLM model IDs (OpenAI, Anthropic, Google, OpenRouter) in PRs and CI before production fails.'
+author: 'marketbrief247-pixel'
+branding:
+  icon: 'alert-triangle'
+  color: 'orange'
+inputs:
+  target-dir:
+    description: 'Directory to scan relative to the workspace.'
+    required: false
+    default: '.'
+  fail-on-deprecated:
+    description: 'Fail the workflow (exit code 1) when deprecated or expiring model IDs are found.'
+    required: false
+    default: 'true'
+  max-days-until:
+    description: 'Alert when a model is already deprecated or scheduled for deprecation within this many days.'
+    required: false
+    default: '180'
+  use-live-feed:
+    description: 'Fetch latest daily models-status.json feed (falls back to bundled feed on network failure).'
+    required: false
+    default: 'true'
+outputs:
+  findings_count:
+    description: 'Number of matching deprecated or expiring LLM model ID references.'
+  scanned_files:
+    description: 'Total source and config files scanned.'
+  feed_date:
+    description: 'Captured date of the deprecation feed used for scanning.'
+runs:
+  using: 'node20'
+  main: 'src/action.mjs'

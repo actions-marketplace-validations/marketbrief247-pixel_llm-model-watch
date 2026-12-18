@@ -1,0 +1,71 @@
+{
+  "name": "llm-model-watch",
+  "displayName": "LLM Model Watch — Deprecated Model & Cost Guard",
+  "publisher": "marketbrief247-pixel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/marketbrief247-pixel/llm-model-watch.git"
+  },
+  "homepage": "https://marketbrief247-pixel.github.io/llm-model-watch/",
+  "description": "Detect hardcoded deprecated or expiring LLM model IDs (OpenAI, Anthropic, Google Gemini, OpenRouter) inline in VS Code & Cursor before production breaks.",
+  "version": "0.1.0",
+  "icon": "icon.png",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.90.0",
+    "node": ">=20.0.0"
+  },
+  "categories": [
+    "Linters",
+    "Other",
+    "Programming Languages"
+  ],
+  "keywords": [
+    "llm",
+    "openai",
+    "anthropic",
+    "claude",
+    "gemini",
+    "deprecation",
+    "ai",
+    "cost"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "test": "node --test test/scanner.test.js"
+  },
+  "contributes": {
+    "commands": [
+      {
+        "command": "llmModelWatch.openDashboard",
+        "title": "LLM Model Watch: Open Deprecation Dashboard"
+      },
+      {
+        "command": "llmModelWatch.scanWorkspace",
+        "title": "LLM Model Watch: Scan Workspace for Deprecated Models"
+      },
+      {
+        "command": "llmModelWatch.refreshCatalog",
+        "title": "LLM Model Watch: Refresh Live Model Deprecation Feed"
+      }
+    ],
+    "configuration": {
+      "title": "LLM Model Watch",
+      "properties": {
+        "llmModelWatch.maxDaysUntil": {
+          "type": "number",
+          "default": 180,
+          "description": "Warn on models already deprecated or scheduled for deprecation within this many days."
+        },
+        "llmModelWatch.autoRefreshFeed": {
+          "type": "boolean",
+          "default": true,
+          "description": "Automatically refresh the daily public models-status.json catalog in the background."
+        }
+      }
+    }
+  }
+}

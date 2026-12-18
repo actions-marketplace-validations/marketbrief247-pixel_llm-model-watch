@@ -6,6 +6,20 @@ Daily automated tracker for **LLM model deprecation deadlines**, **expiration co
 - **Machine-Readable Status (`models-status.json`)**: https://marketbrief247-pixel.github.io/llm-model-watch/models-status.json
 - **RSS / JSON Feeds**: https://marketbrief247-pixel.github.io/llm-model-watch/rss.xml · https://marketbrief247-pixel.github.io/llm-model-watch/feed.json
 
+## GitHub Action (CI)
+Fail Pull Requests when hardcoded deprecated or soon-to-expire LLM model IDs are detected:
+
+```yaml
+- uses: marketbrief247-pixel/llm-model-watch@v1
+  with:
+    target-dir: .
+    fail-on-deprecated: 'true'
+    max-days-until: '180'
+```
+
+## VS Code / Cursor Extension
+Inline warnings, hover sunset countdowns, and modality-safe Quick Fixes directly inside VS Code & Cursor ([`vscode-extension/`](./vscode-extension/)).
+
 ## Quick CI / Local Scan
 
 Detect hardcoded deprecated or soon-to-expire model IDs in your codebase:
