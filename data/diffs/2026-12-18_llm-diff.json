@@ -1,0 +1,127 @@
+{
+  "detectedAt": "2026-12-18T21:00:38.348Z",
+  "capturedDate": "2026-12-18",
+  "changeCount": 20,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "z-ai/glm-4.7",
+      "provider": "z-ai",
+      "detail": "Deprecation scheduled for 2026-12-31 (13d)."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "gemini-2.5-flash-preview-tts",
+      "provider": "gemini",
+      "detail": "Deprecation date moved 2026-12-18 -> 2027-01-30."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "gemini/gemini-2.5-flash-preview-tts",
+      "provider": "gemini",
+      "detail": "Deprecation date moved 2026-12-18 -> 2027-01-30."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "gemini/gemini-2.5-pro-preview-tts",
+      "provider": "gemini",
+      "detail": "Deprecation date moved 2026-12-18 -> 2027-01-30."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "gemini/gemini-3.1-flash-tts-preview",
+      "provider": "gemini",
+      "detail": "Deprecation date moved 2026-12-18 -> 2027-01-30."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "azure/gpt-live-1.1",
+      "provider": "azure",
+      "detail": "Deprecation scheduled for 2027-02-19 (63d)."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.46 -> $0.6 per 1M tokens."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "provider": "deepseek",
+      "detail": "Added at $0.55/1M in, $1.4/1M out."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "google/gemini-helium",
+      "provider": "google",
+      "detail": "Added at $1.5/1M in, $7.5/1M out."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "google/gemini-helium:batch",
+      "provider": "google",
+      "detail": "Added at $0.75/1M in, $3.75/1M out."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.0765 -> $0.0329 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.2295 -> $0.1206 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it:tee",
+      "provider": "google",
+      "detail": "Input price changed $0.032 -> $0.04 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it:tee",
+      "provider": "google",
+      "detail": "Output price changed $0.117 -> $0.146 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-31b-it:tee",
+      "provider": "google",
+      "detail": "Input price changed $0.096 -> $0.12 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-31b-it:tee",
+      "provider": "google",
+      "detail": "Output price changed $0.296 -> $0.37 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "mistralai/mistral-5-flash",
+      "provider": "mistralai",
+      "detail": "Input price changed $0.105 -> $0.084 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "mistralai/mistral-5-flash",
+      "provider": "mistralai",
+      "detail": "Output price changed $0.3 -> $0.24 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "mistralai/mistral-5-nano",
+      "provider": "mistralai",
+      "detail": "Input price changed $0.0525 -> $0.042 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "mistralai/mistral-5-nano",
+      "provider": "mistralai",
+      "detail": "Output price changed $0.15 -> $0.12 per 1M tokens."
+    }
+  ]
+}

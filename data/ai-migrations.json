@@ -359,6 +359,78 @@
       "costDelta": "Unknown; current pricing is unavailable.",
       "summaryEn": "No model in the supplied catalog can replace tts-1 for speech synthesis. Verify gpt-4o-mini-tts availability and LiteLLM compatibility before the January 6, 2027 deprecation.",
       "summaryJa": "提示されたカタログには、tts-1の音声合成を代替できるモデルがありません。2027年1月6日の廃止前に、gpt-4o-mini-ttsの利用可否とLiteLLMでの動作を確認してください。"
+    },
+    "openrouter:z-ai/glm-4.7": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:00:43.563Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~77% cheaper output",
+      "summaryEn": "Migrate before z-ai/glm-4.7 is retired on December 31, 2026. Claude Haiku 5.5 offers a 1M-token context window at lower rates; validate response quality and tool calling on representative workloads before switching.",
+      "summaryJa": "z-ai/glm-4.7は2026年12月31日に提供終了となるため、それまでに移行してください。Claude Haiku 5.5は100万トークンのコンテキストに対応し、入出力ともに低価格ですが、切り替え前に代表的なワークロードで応答品質とツール呼び出しを検証してください。"
+    },
+    "litellm:tts-1-hd": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:00:48.425Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "",
+      "costDelta": "Unknown; current TTS pricing is missing and the listed text-model rates are not comparable.",
+      "summaryEn": "tts-1-hd is scheduled for deprecation on January 6, 2027, and none of the listed models can replace its speech synthesis function. Verify that gpt-4o-mini-tts is available through your LiteLLM deployment and test its audio output before the cutoff.",
+      "summaryJa": "tts-1-hd は2027年1月6日に廃止予定ですが、提示されたモデルに音声合成の代替はありません。期限前に、利用中の LiteLLM 環境で gpt-4o-mini-tts が使えるか確認し、音声出力を検証してください。"
+    },
+    "openrouter:anthropic/claude-opus-4.1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:00:51.836Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.5",
+      "costDelta": "~73% cheaper for both input and output",
+      "summaryEn": "Migrate to Claude Opus 5.5 before January 8, 2027. It stays in the Opus family and expands the context window from 200,000 to 1 million tokens; run regression tests before switching production traffic.",
+      "summaryJa": "2027年1月8日までに Claude Opus 5.5 への移行を完了してください。同じ Opus 系列で、コンテキストウィンドウは20万トークンから100万トークンに拡大します。本番トラフィックの切り替え前に回帰テストを実施してください。"
+    },
+    "openrouter:inclusionai/lingsante-3.1-air-vl": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:00:55.998Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~17% cheaper input, ~39% more expensive output",
+      "summaryEn": "Switch to Claude Haiku 5.5 before January 10, 2027 (23 days away). Before switching production traffic, verify image input support on OpenRouter and test representative vision workloads.",
+      "summaryJa": "廃止日まで残り23日です。2027年1月10日より前にClaude Haiku 5.5へ移行し、本番切り替え前にOpenRouterでの画像入力対応と代表的な画像処理タスクでの精度を確認してください。"
+    },
+    "openrouter:openai/gpt-4o-2024-05-13": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:00:59.173Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% cheaper input and ~33% cheaper output",
+      "summaryEn": "GPT-4o is scheduled for deprecation on January 13, 2027, in 26 days. Start testing Claude Sonnet 5.5 now and verify tool calls, structured outputs, and any multimodal workflows you rely on before switching production traffic.",
+      "summaryJa": "GPT-4oは26日後の2027年1月13日に提供終了予定です。Claude Sonnet 5.5の検証を今すぐ始め、本番切り替え前にツール呼び出し、構造化出力、利用中のマルチモーダル処理の互換性を確認してください。"
+    },
+    "litellm:azure/eu/gpt-4o-2024-05-13": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:01:02.463Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~64% cheaper input, ~39% cheaper output",
+      "summaryEn": "The Azure model retires in 27 days, on January 14, 2027; start migration testing now. Before switching providers, confirm EU data residency and validate LiteLLM behavior on your workloads.",
+      "summaryJa": "Azure の現行モデルは27日後の2027年1月14日に廃止されるため、今すぐ移行テストを始めてください。プロバイダーを切り替える前に、EU域内のデータ所在地要件を満たすことを確認し、実際のワークロードで LiteLLM の動作を検証してください。"
+    },
+    "litellm:azure/gpt-4o-2024-05-13": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:01:05.709Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% cheaper input, ~33% cheaper output",
+      "summaryEn": "Migrate to Claude Sonnet 5.5 before January 14, 2027. This switches providers from Azure to Anthropic, so verify credentials, tool calls, and structured outputs through LiteLLM before cutover.",
+      "summaryJa": "2027年1月14日までにClaude Sonnet 5.5へ移行してください。AzureからAnthropicへの変更を伴うため、切り替え前にLiteLLM経由で認証、ツール呼び出し、構造化出力の動作を確認してください。"
+    },
+    "litellm:azure/us-gov/gpt-4o-2024-05-13": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-18T21:01:09.315Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "68% cheaper input, ~47% cheaper output at listed rates",
+      "summaryEn": "Azure Government GPT-4o retires on January 14, 2027, in 27 days. The catalog lists no Azure Government replacement; verify that the new endpoint meets government hosting and data-handling requirements before sending production traffic.",
+      "summaryJa": "Azure Government の GPT-4o は27日後の2027年1月14日に提供終了します。提示されたカタログには Azure Government 向けの代替モデルがないため、本番トラフィックを切り替える前に、新しいエンドポイントが政府向けのホスティング要件とデータ取り扱い要件を満たすことを確認してください。"
     }
   }
 }
