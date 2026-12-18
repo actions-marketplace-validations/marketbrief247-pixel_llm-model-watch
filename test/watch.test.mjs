@@ -162,6 +162,7 @@ describe("LLM Model Watch", () => {
       assert.match(html, /id="diff-2026-12-15"/);
       assert.match(html, /property="og:title"/);
       assert.match(html, /application\/ld\+json/);
+      assert.match(html, /id="copyRssBtn"/);
       assert.match(rss, /#diff-2026-12-15/);
       assert.match(feed.items[0].url, /#diff-2026-12-15/);
       assert.equal(statusJson.deprecations[0].recommendedReplacement, "openai/gpt-6.2-sol");

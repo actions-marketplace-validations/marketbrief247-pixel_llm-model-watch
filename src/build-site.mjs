@@ -154,6 +154,8 @@ export function buildSite(options = {}) {
     .sub { color: var(--muted); }
     .muted-sm { color: var(--muted); font-size: 0.82rem; margin-top: 0.2rem; }
     .feed-bar { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; }
+    .copy-btn { background: transparent; border: 1px solid var(--border); color: var(--text); border-radius: 6px; padding: 0.25rem 0.6rem; cursor: pointer; font-size: 0.85rem; }
+    .copy-btn:hover { border-color: var(--accent); }
     .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 0.85rem; margin: 1.25rem 0; }
     .kpi, .card, .table-wrap { background: var(--card); border: 1px solid var(--border); border-radius: 10px; padding: 0.95rem 1.1rem; }
     .kpi .label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
@@ -181,6 +183,7 @@ export function buildSite(options = {}) {
       <a href="./feed.json">JSON Feed</a> ·
       <a href="./models-status.json">models-status.json</a> ·
       <a href="https://github.com/marketbrief247-pixel/llm-model-watch" rel="noopener noreferrer">GitHub &amp; CI Scanner</a>
+      <button id="copyRssBtn" class="copy-btn" type="button">Copy RSS URL</button>
     </div>
 
     <section class="kpi-grid" aria-label="Registry summary">
@@ -226,15 +229,26 @@ export function buildSite(options = {}) {
   <script>
     (function () {
       var input = document.getElementById("filterInput");
-      if (!input) return;
-      input.addEventListener("input", function () {
-        var q = input.value.trim().toLowerCase();
-        var rows = document.querySelectorAll(".filter-row");
-        for (var i = 0; i < rows.length; i++) {
-          var hay = rows[i].getAttribute("data-search") || "";
-          rows[i].classList.toggle("hidden", q !== "" && hay.indexOf(q) === -1);
-        }
-      });
+      if (input) {
+        input.addEventListener("input", function () {
+          var q = input.value.trim().toLowerCase();
+          var rows = document.querySelectorAll(".filter-row");
+          for (var i = 0; i < rows.length; i++) {
+            var hay = rows[i].getAttribute("data-search") || "";
+            rows[i].classList.toggle("hidden", q !== "" && hay.indexOf(q) === -1);
+          }
+        });
+      }
+      var copyBtn = document.getElementById("copyRssBtn");
+      if (copyBtn && navigator.clipboard) {
+        copyBtn.addEventListener("click", function () {
+          var rssUrl = new URL("./rss.xml", window.location.href).href;
+          navigator.clipboard.writeText(rssUrl).then(function () {
+            copyBtn.textContent = "Copied!";
+            setTimeout(function () { copyBtn.textContent = "Copy RSS URL"; }, 1800);
+          });
+        });
+      }
     })();
   </script>
 </body>
