@@ -105,10 +105,10 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
 
   <div class="cta-box">
     <div>
-      <strong>Pro Slack/Discord Deprecation Alerts ($15/mo)</strong>
-      <div class="muted">Monitor your team's pinned model IDs &amp; silent pricing shifts automatically in Slack, Discord, and CI.</div>
+      <strong>${findings.length > 0 ? `Found ${findings.length} expiring model reference(s) — Automate Protection with Pro ($15/mo)` : "LLM Model Watch Pro ($15/mo) — Automated Team Alerts"}</strong>
+      <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and Pro license key (<code>LMW-*</code>, 5 devices).</div>
     </div>
-    <button id="btnPro">Request Pro Alerts ($15/mo)</button>
+    <button id="btnPro">Upgrade to Pro ($15/mo)</button>
   </div>
 
   <h2>Workspace Findings</h2>
@@ -130,7 +130,7 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
     document.getElementById("btnRefresh").addEventListener("click", () => vscode.postMessage({ command: "refreshCatalog" }));
     document.getElementById("btnCi").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://github.com/marketbrief247-pixel/llm-model-watch#github-action-ci" }));
     document.getElementById("btnTracker").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://marketbrief247-pixel.github.io/llm-model-watch/" }));
-    document.getElementById("btnPro").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?labels=pro-waitlist&title=Pro+Deprecation+Alerts+Request" }));
+    document.getElementById("btnPro").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2" }));
     document.querySelectorAll(".open-loc").forEach((btn) => {
       btn.addEventListener("click", () => {
         vscode.postMessage({ command: "openLocation", file: btn.dataset.file, line: Number(btn.dataset.line) });

@@ -53,7 +53,7 @@ describe("LLM Model Watch GitHub Action", () => {
 
       const summaryTxt = fs.readFileSync(summaryFile, "utf8");
       assert.match(summaryTxt, new RegExp(targetModelId.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")));
-      assert.match(summaryTxt, /Pro Slack\/Discord Deprecation Alerts \(\$15\/mo\)/);
+      assert.match(summaryTxt, /buy\.polar\.sh\/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2/);
 
       const resWarn = await runAction({
         cwd: appDir,

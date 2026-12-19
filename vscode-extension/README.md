@@ -15,8 +15,8 @@ Catch hardcoded deprecated or soon-to-expire LLM model IDs (`OpenAI`, `Anthropic
 - `LLM Model Watch: Refresh Live Model Deprecation Feed`
 
 ## Pro Team Alerts ($15/mo)
-Track your team's pinned model IDs across Slack, Discord, and CI webhooks with automated pricing-shift alerts:
-- [Request Pro Alerts ($15/mo)](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?labels=pro-waitlist&title=Pro+Deprecation+Alerts+Request)
+Track your team's pinned model IDs across Slack, Discord, and CI webhooks with automated silent pricing-shift alerts and a Pro license key (`LMW-*`, 5 devices):
+- **[Upgrade to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)**
 
 ## License
 MIT — see [LICENSE](./LICENSE).

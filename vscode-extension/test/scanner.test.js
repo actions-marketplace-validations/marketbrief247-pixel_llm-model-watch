@@ -91,6 +91,7 @@ describe("LLM Model Watch VS Code Extension Scanner", () => {
     });
     assert.match(html, /Content-Security-Policy/);
     assert.match(html, /legacy-chat-01/);
-    assert.match(html, /Request Pro Alerts \(\$15\/mo\)/);
+    assert.match(html, /Upgrade to Pro \(\$15\/mo\)/);
+    assert.match(html, /buy\.polar\.sh\/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2/);
   });
 });

@@ -195,10 +195,18 @@ export function buildSite(options = {}) {
 
     <section class="cta">
       <div>
-        <strong>Catch Hardcoded Deprecated Models Before Production Fails</strong>
-        <div class="sub">Run our zero-dep CLI in CI, or get Pro ($15/mo) Slack/Discord alerts for the exact models your team uses.</div>
+        <strong>LLM Model Watch Pro ($15/mo) — Protect Production From Silent Model Sunsets</strong>
+        <ul class="sub" style="margin:6px 0 0 18px;padding:0;">
+          <li>Custom Slack / Discord / Webhook alerts for your team's pinned model IDs</li>
+          <li>Instant notifications on upcoming deprecation deadlines &amp; silent pricing spikes</li>
+          <li>AI-generated migration briefs &amp; recommended same-modality replacements</li>
+          <li>Includes Pro license key (<code>LMW-*</code>, 5 devices) for CI &amp; IDE workflows</li>
+        </ul>
       </div>
-      <a class="cta-btn" href="https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request" rel="noopener noreferrer">Request Pro Alerts ($15/mo)</a>
+      <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end;">
+        <a class="cta-btn" href="https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2" rel="noopener noreferrer">Subscribe to Pro ($15/mo)</a>
+        <a class="sub" href="https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request" rel="noopener noreferrer" style="text-decoration:underline;">Need custom onboarding?</a>
+      </div>
     </section>
 
     <section class="card">

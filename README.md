@@ -29,8 +29,9 @@ npx llm-model-watch .
 ```
 
 ## Pro Team Alerts ($15/mo)
-Track custom model IDs in Slack, Discord, or CI webhooks before deprecations break production:
-https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request
+Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated silent pricing-shift alerts and a Pro license key (`LMW-*`, 5 devices):
+- **[Subscribe to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)**
+- Custom setup request: https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request
 
 ## Running Locally
 
