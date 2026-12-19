@@ -1,5 +1,5 @@
 name: 'LLM Model Watch — Deprecated Model Guard'
-description: 'Catch hardcoded deprecated or expiring LLM model IDs (OpenAI, Anthropic, Google, OpenRouter) in PRs and CI before production fails.'
+description: 'Catch hardcoded deprecated or expiring LLM model IDs (OpenAI, Anthropic, Gemini) in PRs and CI.'
 author: 'marketbrief247-pixel'
 branding:
   icon: 'alert-triangle'
