@@ -431,6 +431,78 @@
       "costDelta": "68% cheaper input, ~47% cheaper output at listed rates",
       "summaryEn": "Azure Government GPT-4o retires on January 14, 2027, in 27 days. The catalog lists no Azure Government replacement; verify that the new endpoint meets government hosting and data-handling requirements before sending production traffic.",
       "summaryJa": "Azure Government の GPT-4o は27日後の2027年1月14日に提供終了します。提示されたカタログには Azure Government 向けの代替モデルがないため、本番トラフィックを切り替える前に、新しいエンドポイントが政府向けのホスティング要件とデータ取り扱い要件を満たすことを確認してください。"
+    },
+    "litellm:azure/us/gpt-4o-2024-05-13": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:19.256Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~64% cheaper input, ~39% cheaper output",
+      "summaryEn": "The Azure GPT-4o deployment retires on January 14, 2027. Pilot Claude Sonnet 5.5 now and verify LiteLLM integration, workload compatibility, and data residency before switching providers.",
+      "summaryJa": "Azure GPT-4oのデプロイは2027年1月14日に提供終了となります。Claude Sonnet 5.5の試験導入を今すぐ始め、プロバイダーの切り替え前にLiteLLMとの連携、既存ワークロードとの互換性、データ所在地の要件を確認してください。"
+    },
+    "litellm:ft:gpt-4.1-2025-04-14": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:23.183Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% cheaper input, ~17% cheaper output",
+      "summaryEn": "Migrate before January 14, 2027. The existing fine-tuned weights do not transfer across providers, so validate Claude Sonnet 5.5 against production examples and adjust prompts as needed before switching traffic.",
+      "summaryJa": "2027年1月14日までに移行してください。既存のファインチューニング済みの重みは別プロバイダーに引き継げないため、本番の入出力例でClaude Sonnet 5.5を評価し、必要に応じてプロンプトを調整してから切り替えてください。"
+    },
+    "litellm:ft:gpt-4.1-mini-2025-04-14": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:26.075Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~88% cheaper input, ~84% cheaper output",
+      "summaryEn": "The fine-tuned model retires on January 14, 2027, in 26 days. The replacement won’t inherit your fine-tuning, so verify task quality and output formats on representative examples before switching.",
+      "summaryJa": "ファインチューニング済みモデルは26日後の2027年1月14日に提供終了となります。調整内容は移行先に引き継がれないため、切り替え前に代表的な入力でタスクの精度と出力形式を確認してください。"
+    },
+    "litellm:ft:gpt-4o-2024-08-06": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:29.216Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~47% cheaper input, ~33% cheaper output",
+      "summaryEn": "Migrate before January 14, 2027. Sonnet 5.5 lowers token costs, but it won't inherit the GPT-4o fine-tune, so validate task quality and LiteLLM integration before switching production traffic.",
+      "summaryJa": "2027年1月14日の廃止前に移行してください。Sonnet 5.5はトークン単価を抑えられますが、GPT-4oのファインチューニングは引き継がれないため、本番切り替え前にタスクの品質とLiteLLM連携を検証してください。"
+    },
+    "litellm:ft:gpt-4o-2024-11-20": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:32.750Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~47% cheaper input, ~33% cheaper output",
+      "summaryEn": "Migrate before January 14, 2027. The OpenAI fine-tune does not transfer, so validate Sonnet 5.5 on representative production cases and adjust prompts or examples before switching traffic.",
+      "summaryJa": "2027年1月14日の廃止前に移行してください。OpenAIのファインチューニングは引き継げないため、本番の代表的なケースでSonnet 5.5を評価し、必要に応じてプロンプトや例示を調整してから切り替えてください。"
+    },
+    "litellm:ft:gpt-4o-mini-2024-07-18": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:35.940Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~58% cheaper output",
+      "summaryEn": "Start migration now to cut over before January 14, 2027. The OpenAI fine-tune does not transfer, so test the replacement on representative production cases and verify output quality, formatting, and any tool calls before switching.",
+      "summaryJa": "2027年1月14日の提供終了に間に合うよう、今すぐ移行を開始してください。OpenAIでのファインチューニングは引き継げないため、切り替え前に本番の代表的なケースで出力品質、出力形式、ツール呼び出しを検証してください。"
+    },
+    "litellm:gpt-4.1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:40.611Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Same input price; 25% higher output price",
+      "summaryEn": "Start migrating to Claude Sonnet 5.5 now to complete the cutover before January 14, 2027. It offers a 1M-token context window; validate tool calls and structured outputs in LiteLLM before switching production traffic.",
+      "summaryJa": "2027年1月14日の廃止前に切り替えを完了できるよう、Claude Sonnet 5.5 への移行を今すぐ開始してください。コンテキスト長は100万トークンで、本番切り替え前に LiteLLM 経由のツール呼び出しと構造化出力を検証してください。"
+    },
+    "litellm:gpt-4.1-2025-04-14": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-19T21:00:43.743Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Same input price; 25% higher output price",
+      "summaryEn": "Start the migration now to meet the January 14, 2027 deprecation deadline. Claude Sonnet 5.5 offers a 1M-token context window; validate tool calls and structured outputs through LiteLLM before switching production traffic.",
+      "summaryJa": "2027年1月14日の廃止期限に間に合うよう、今すぐ移行を開始してください。Claude Sonnet 5.5は100万トークンのコンテキストに対応しており、本番切り替え前にLiteLLM経由でツール呼び出しと構造化出力を検証してください。"
     }
   }
 }
