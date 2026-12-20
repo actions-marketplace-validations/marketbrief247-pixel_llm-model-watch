@@ -225,13 +225,14 @@ function activate(context) {
       const hit = hits.find((h) => position.character >= h.startCol && position.character <= h.endCol);
       if (!hit) return null;
       const md = new vscode.MarkdownString();
+      md.isTrusted = true;
       md.appendMarkdown(`**LLM Model Watch** (\`${hit.modelId}\`)\n\n`);
       md.appendMarkdown(`- **Provider**: ${hit.provider}\n`);
       md.appendMarkdown(`- **Sunset Date**: ${hit.deprecationDate || "Unknown"} (${typeof hit.daysUntil === "number" ? `${hit.daysUntil}d` : "scheduled"})\n`);
       if (hit.recommendedReplacement) {
         md.appendMarkdown(`- **Suggested Replacement**: \`${hit.recommendedReplacement}\`\n`);
       }
-      md.appendMarkdown(`\n[Open Live Tracker](https://marketbrief247-pixel.github.io/llm-model-watch/)`);
+      md.appendMarkdown(`\n[Open Dashboard](command:llmModelWatch.openDashboard) · [Live Tracker](https://marketbrief247-pixel.github.io/llm-model-watch/) · [Pro Team Alerts ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)`);
       return new vscode.Hover(md);
     }
   });

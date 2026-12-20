@@ -182,7 +182,10 @@ export function buildSite(options = {}) {
       <a href="./rss.xml">RSS Feed</a> ·
       <a href="./feed.json">JSON Feed</a> ·
       <a href="./models-status.json">models-status.json</a> ·
-      <a href="https://github.com/marketbrief247-pixel/llm-model-watch" rel="noopener noreferrer">GitHub &amp; CI Scanner</a>
+      <a href="https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.llm-model-watch" rel="noopener noreferrer">VS Code Extension</a> ·
+      <a href="https://open-vsx.org/extension/marketbrief247-pixel/llm-model-watch" rel="noopener noreferrer">Open VSX (Cursor)</a> ·
+      <a href="https://github.com/marketplace/actions/llm-model-watch-deprecated-model-guard" rel="noopener noreferrer">GitHub Action</a> ·
+      <a href="https://github.com/marketbrief247-pixel/llm-model-watch" rel="noopener noreferrer">GitHub</a>
       <button id="copyRssBtn" class="copy-btn" type="button">Copy RSS URL</button>
     </div>
 
