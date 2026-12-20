@@ -1,8 +1,14 @@
 # LLM Model Watch
 
+[![VS Code Marketplace](https://img.shields.io/visual-studio-marketplace/v/marketbrief247-pixel.llm-model-watch?label=VS%20Code%20Marketplace)](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.llm-model-watch)
+[![Open VSX Version](https://img.shields.io/open-vsx/v/marketbrief247-pixel/llm-model-watch?label=Open%20VSX)](https://open-vsx.org/extension/marketbrief247-pixel/llm-model-watch)
+[![GitHub Marketplace](https://img.shields.io/badge/GitHub%20Marketplace-Action%20v1.0.0-blue)](https://github.com/marketplace/actions/llm-model-watch-deprecated-model-guard)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](./LICENSE)
+
 Daily automated tracker for **LLM model deprecation deadlines**, **expiration countdowns**, and **silent pricing shifts** across OpenAI, Anthropic, Google Gemini, DeepSeek, xAI, and OpenRouter.
 
 - **Live Dashboard**: https://marketbrief247-pixel.github.io/llm-model-watch/
+- **IDE Extension**: [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=marketbrief247-pixel.llm-model-watch) · [Open VSX (Cursor / Windsurf)](https://open-vsx.org/extension/marketbrief247-pixel/llm-model-watch)
 - **Machine-Readable Status (`models-status.json`)**: https://marketbrief247-pixel.github.io/llm-model-watch/models-status.json
 - **RSS / JSON Feeds**: https://marketbrief247-pixel.github.io/llm-model-watch/rss.xml · https://marketbrief247-pixel.github.io/llm-model-watch/feed.json
 
