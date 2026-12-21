@@ -3,8 +3,50 @@
   "title": "LLM Model Watch — Deprecation & Pricing Feed",
   "home_page_url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
   "feed_url": "https://marketbrief247-pixel.github.io/llm-model-watch/feed.json",
-  "updated_at": "2026-12-20T01:02:36.365Z",
+  "updated_at": "2026-12-20T21:00:45.259Z",
   "items": [
+    {
+      "id": "2026-12-20-PRICE_DROP-deepseek/deepseek-v4.1-flash-1017",
+      "title": "[PRICE_DROP] deepseek/deepseek-v4.1-flash-1017",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Output price changed $0.4 -> $0.294 per 1M tokens."
+    },
+    {
+      "id": "2026-12-20-PRICE_DROP-deepseek/deepseek-v4.1-flash-1214:batch",
+      "title": "[PRICE_DROP] deepseek/deepseek-v4.1-flash-1214:batch",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Input price changed $0.05 -> $0.045 per 1M tokens."
+    },
+    {
+      "id": "2026-12-20-PRICE_DROP-deepseek/deepseek-v4.1-flash-1214:batch",
+      "title": "[PRICE_DROP] deepseek/deepseek-v4.1-flash-1214:batch",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Output price changed $0.15 -> $0.1 per 1M tokens."
+    },
+    {
+      "id": "2026-12-20-PRICE_INCREASE-google/gemma-3-27b-it",
+      "title": "[PRICE_INCREASE] google/gemma-3-27b-it",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Output price changed $0.16 -> $0.45 per 1M tokens."
+    },
+    {
+      "id": "2026-12-20-PRICE_DROP-google/gemma-3-4b-it",
+      "title": "[PRICE_DROP] google/gemma-3-4b-it",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Input price changed $0.05 -> $0.04 per 1M tokens."
+    },
+    {
+      "id": "2026-12-20-PRICE_DROP-google/gemma-3-4b-it",
+      "title": "[PRICE_DROP] google/gemma-3-4b-it",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-20",
+      "date_published": "2026-12-20T21:00:16.875Z",
+      "summary": "Output price changed $0.1 -> $0.05 per 1M tokens."
+    },
     {
       "id": "2026-12-19-PRICE_INCREASE-google/gemma-4-26b-a4b-it",
       "title": "[PRICE_INCREASE] google/gemma-4-26b-a4b-it",

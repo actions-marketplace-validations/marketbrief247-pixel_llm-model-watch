@@ -503,6 +503,78 @@
       "costDelta": "Same input price; 25% higher output price",
       "summaryEn": "Start the migration now to meet the January 14, 2027 deprecation deadline. Claude Sonnet 5.5 offers a 1M-token context window; validate tool calls and structured outputs through LiteLLM before switching production traffic.",
       "summaryJa": "2027年1月14日の廃止期限に間に合うよう、今すぐ移行を開始してください。Claude Sonnet 5.5は100万トークンのコンテキストに対応しており、本番切り替え前にLiteLLM経由でツール呼び出しと構造化出力を検証してください。"
+    },
+    "litellm:gpt-4.1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:21.453Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "75% cheaper input, ~69% cheaper output",
+      "summaryEn": "Migrate to Claude Haiku 5.5 before January 14, 2027 to lower token costs while retaining a 1M-token context window. Validate tool calls, structured outputs, and prompt behavior through LiteLLM before switching providers.",
+      "summaryJa": "2027年1月14日までにClaude Haiku 5.5へ移行すれば、100万トークンのコンテキストウィンドウを維持しながら、トークン費用を削減できます。プロバイダーを切り替える前に、LiteLLM経由でツール呼び出し、構造化出力、既存プロンプトの動作を検証してください。"
+    },
+    "litellm:gpt-4.1-mini-2025-04-14": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:25.052Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "75% cheaper input, ~69% cheaper output",
+      "summaryEn": "Migrate before January 14, 2027 (25 days away). Before switching production traffic, validate output quality, structured outputs, and tool calls through LiteLLM.",
+      "summaryJa": "廃止予定日の2027年1月14日まで、残り25日です。本番環境を切り替える前に、LiteLLM経由で出力品質、構造化出力、ツール呼び出しの動作を確認してください。"
+    },
+    "litellm:gpt-4o": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:28.372Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input; same output price",
+      "summaryEn": "Start migrating to Claude Sonnet 5.5 now, with 25 days until GPT-4o’s January 14, 2027 deprecation. Before switching production traffic, verify Anthropic credentials and test tool calls, structured outputs, and any multimodal inputs your LiteLLM workloads rely on.",
+      "summaryJa": "GPT-4oの廃止予定日（2027年1月14日）まで残り25日のため、Claude Sonnet 5.5への移行を今すぐ開始してください。本番切り替え前にAnthropicの認証情報を確認し、LiteLLM経由で利用しているツール呼び出し、構造化出力、マルチモーダル入力の動作を検証してください。"
+    },
+    "litellm:gpt-4o-2024-08-06": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:31.479Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input; same output price",
+      "summaryEn": "Migrate to Claude Sonnet 5.5 before January 14, 2027. This is a cross-provider change, so verify LiteLLM routing, tool calls, and structured outputs before switching production traffic.",
+      "summaryJa": "2027年1月14日までにClaude Sonnet 5.5へ移行してください。プロバイダーが変わるため、本番トラフィックの切り替え前にLiteLLMのルーティング、ツール呼び出し、構造化出力の動作を確認してください。"
+    },
+    "litellm:gpt-4o-2024-11-20": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:35.982Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input, same output price",
+      "summaryEn": "Switch to Claude Sonnet 5.5 before January 14, 2027. Since this changes providers, test tool calls, structured outputs, and any image inputs through LiteLLM before cutover.",
+      "summaryJa": "2027年1月14日までに Claude Sonnet 5.5 へ移行してください。プロバイダーが変わるため、切り替え前に LiteLLM 経由でツール呼び出し、構造化出力、および使用している場合は画像入力の動作を確認してください。"
+    },
+    "litellm:gpt-4o-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:39.328Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~33% cheaper input, ~17% cheaper output",
+      "summaryEn": "Migrate before January 14, 2027. Since this switches providers, validate LiteLLM routing, credentials, and response compatibility before cutover.",
+      "summaryJa": "2027年1月14日の廃止前に移行してください。プロバイダーが変わるため、切り替え前にLiteLLMのルーティング、認証情報、レスポンスの互換性を確認してください。"
+    },
+    "litellm:gpt-4o-mini-2024-07-18": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:42.510Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~33% lower input cost, ~17% lower output cost",
+      "summaryEn": "Switch to Claude Haiku 5.5 before the January 14, 2027 deprecation date. Test representative prompts and any tool calls or structured outputs you rely on through LiteLLM before switching production traffic.",
+      "summaryJa": "2027年1月14日の廃止前に、Claude Haiku 5.5へ移行してください。本番の切り替え前に、LiteLLM経由で代表的なプロンプトをテストし、利用しているツール呼び出しや構造化出力の互換性も確認してください。"
+    },
+    "openrouter:openai/gpt-4.1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-20T21:00:45.193Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "75% cheaper input, ~69% cheaper output",
+      "summaryEn": "Migrate to Claude Haiku 5.5 before January 14, 2027. Before switching production traffic, validate tool calls, structured outputs, and response quality on representative workloads.",
+      "summaryJa": "2027年1月14日の廃止前にClaude Haiku 5.5へ移行してください。本番切り替え前に、代表的なワークロードでツール呼び出し、構造化出力、応答品質を検証してください。"
     }
   }
 }
