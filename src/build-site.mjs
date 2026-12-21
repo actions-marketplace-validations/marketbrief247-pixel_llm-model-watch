@@ -214,7 +214,7 @@ export function buildSite(options = {}) {
 
     <section class="card">
       <strong>Local / CI Repo Scan:</strong>
-      <code>npx llm-model-watch .</code> (checks <code>.js/.ts/.py/.json/.yaml</code> against live <code>models-status.json</code>)
+      <code>npx github:marketbrief247-pixel/llm-model-watch .</code> (checks <code>.js/.ts/.py/.json/.yaml</code> against live <code>models-status.json</code>)
     </section>
 
     <input id="filterInput" class="search-input" type="search" placeholder="Filter by model ID or provider (e.g. openai, anthropic, gemini, gpt-4o, claude)..." aria-label="Filter models">

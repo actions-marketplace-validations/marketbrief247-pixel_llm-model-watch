@@ -31,7 +31,7 @@ Inline warnings, hover sunset countdowns, and modality-safe Quick Fixes directly
 Detect hardcoded deprecated or soon-to-expire model IDs in your codebase:
 
 ```bash
-npx llm-model-watch .
+npx github:marketbrief247-pixel/llm-model-watch .
 ```
 
 ## Pro Team Alerts ($15/mo)
