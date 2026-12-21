@@ -106,7 +106,8 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
   <div class="cta-box">
     <div>
       <strong>${findings.length > 0 ? `Found ${findings.length} expiring model reference(s) — Automate Protection with Pro ($15/mo)` : "LLM Model Watch Pro ($15/mo) — Automated Team Alerts"}</strong>
-      <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and Pro license key (<code>LMW-*</code>, 5 devices).</div>
+      <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and instant Pro license key (<code>LMW-*</code>, 5 devices).</div>
+      <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send pinned model IDs + webhook · 3) Alerts live within 24h.</div>
     </div>
     <button id="btnPro">Upgrade to Pro ($15/mo)</button>
   </div>
