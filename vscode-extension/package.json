@@ -8,7 +8,7 @@
   },
   "homepage": "https://marketbrief247-pixel.github.io/llm-model-watch/",
   "description": "Detect hardcoded deprecated or expiring LLM model IDs (OpenAI, Anthropic, Google Gemini, OpenRouter) inline in VS Code & Cursor before production breaks.",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "icon": "icon.png",
   "license": "MIT",
   "engines": {

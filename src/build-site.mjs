@@ -203,18 +203,19 @@ export function buildSite(options = {}) {
           <li>Custom Slack / Discord / Webhook alerts for your team's pinned model IDs</li>
           <li>Instant notifications on upcoming deprecation deadlines &amp; silent pricing spikes</li>
           <li>AI-generated migration briefs &amp; recommended same-modality replacements</li>
-          <li>Includes Pro license key (<code>LMW-*</code>, 5 devices) for CI &amp; IDE workflows</li>
+          <li>Includes Pro license key (<code>LMW-*</code>, 5 devices) issued immediately on checkout</li>
         </ul>
+        <div class="sub" style="margin-top:8px;"><strong>After checkout (2-min setup):</strong> 1) Get instant <code>LMW-*</code> key on Polar.sh · 2) Submit pinned model IDs &amp; Slack/Discord webhook · 3) Automated alerts live within 24h (cancel anytime).</div>
       </div>
       <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end;">
         <a class="cta-btn" href="https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2" rel="noopener noreferrer">Subscribe to Pro ($15/mo)</a>
-        <a class="sub" href="https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request" rel="noopener noreferrer" style="text-decoration:underline;">Need custom onboarding?</a>
+        <a class="sub" href="https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request" rel="noopener noreferrer" style="text-decoration:underline;">2-Min Onboarding Form</a>
       </div>
     </section>
 
     <section class="card">
       <strong>Local / CI Repo Scan:</strong>
-      <code>npx llm-model-watch .</code> (checks <code>.js/.ts/.py/.json/.yaml</code> against live <code>models-status.json</code>)
+      <code>npx github:marketbrief247-pixel/llm-model-watch .</code> (checks <code>.js/.ts/.py/.json/.yaml</code> against live <code>models-status.json</code>)
     </section>
 
     <input id="filterInput" class="search-input" type="search" placeholder="Filter by model ID or provider (e.g. openai, anthropic, gemini, gpt-4o, claude)..." aria-label="Filter models">

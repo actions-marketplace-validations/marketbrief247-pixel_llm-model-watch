@@ -31,13 +31,13 @@ Inline warnings, hover sunset countdowns, and modality-safe Quick Fixes directly
 Detect hardcoded deprecated or soon-to-expire model IDs in your codebase:
 
 ```bash
-npx llm-model-watch .
+npx github:marketbrief247-pixel/llm-model-watch .
 ```
 
 ## Pro Team Alerts ($15/mo)
-Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated silent pricing-shift alerts and a Pro license key (`LMW-*`, 5 devices):
-- **[Subscribe to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)**
-- Custom setup request: https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request
+Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated silent pricing-shift alerts and an instant Pro license key (`LMW-*`, 5 devices):
+- **[Subscribe to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)** (cancel anytime)
+- **2-min setup after checkout**: receive your `LMW-*` key immediately on Polar.sh, submit your pinned model IDs + Slack/Discord webhook via [Pro Model Watch Alert Request](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request), and automated alerts go live within 24h.
 
 ## Running Locally
 

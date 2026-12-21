@@ -1,0 +1,85 @@
+{
+  "detectedAt": "2026-12-21T21:00:15.574Z",
+  "capturedDate": "2026-12-21",
+  "changeCount": 13,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "moonshotai/kimi-k2.5",
+      "provider": "moonshotai",
+      "detail": "Deprecation scheduled for 2027-01-26 (36d)."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "anthropic/claude-opus-5.6",
+      "provider": "anthropic",
+      "detail": "Added at $4/1M in, $20/1M out."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "anthropic/claude-sonnet-5.6",
+      "provider": "anthropic",
+      "detail": "Added at $2/1M in, $10/1M out."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.8812 -> $0.7758 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "detail": "Output price changed $1.5082 -> $1.5863 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.05 -> $0.13 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.48 -> $0.59 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.1 -> $0.196 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-3-27b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.45 -> $0.16 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.04 -> $0.05 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.05 -> $0.1 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.0562 -> $0.0638 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.1688 -> $0.1913 per 1M tokens."
+    }
+  ]
+}
