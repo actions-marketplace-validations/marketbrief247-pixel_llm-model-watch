@@ -1,0 +1,163 @@
+{
+  "detectedAt": "2026-12-22T21:00:25.927Z",
+  "capturedDate": "2026-12-22",
+  "changeCount": 26,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "~z-ai/glm-latest:free",
+      "provider": "~z-ai",
+      "detail": "Deprecation scheduled for 2027-01-07 (16d)."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "z-ai/glm-5.3:free",
+      "provider": "z-ai",
+      "detail": "Deprecation scheduled for 2027-01-07 (16d)."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/gpt-image-1.5",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-06-16 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/gpt-image-1.5-2025-12-16",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-06-16 -> 2027-03-01."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "azure/gpt-image-2",
+      "provider": "azure",
+      "detail": "Deprecation scheduled for 2027-03-01 (69d)."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "azure/gpt-image-2-2026-04-21",
+      "provider": "azure",
+      "detail": "Deprecation scheduled for 2027-03-01 (69d)."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/high/1024-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/high/1024-x-1536/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/high/1536-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/low/1024-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/low/1024-x-1536/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/low/1536-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/medium/1024-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/medium/1024-x-1536/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "DEPRECATION_DATE_CHANGED",
+      "modelId": "azure/medium/1536-x-1024/gpt-image-1-mini",
+      "provider": "azure",
+      "detail": "Deprecation date moved 2027-04-07 -> 2027-03-01."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "anthropic/claude-opus-5.6:batch",
+      "provider": "anthropic",
+      "detail": "Added at $2/1M in, $10/1M out."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "anthropic/claude-sonnet-5.6:batch",
+      "provider": "anthropic",
+      "detail": "Added at $1/1M in, $5/1M out."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.7758 -> $0.7336 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.034 -> $0.15 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.196 -> $0.174 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.05 -> $0.04 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.1 -> $0.05 per 1M tokens."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "openai/gpt-6.2-cyber",
+      "provider": "openai",
+      "detail": "Added at $40/1M in, $200/1M out."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "openai/gpt-oss-120b",
+      "provider": "openai",
+      "detail": "Input price changed $0.037 -> $0.09 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "openai/gpt-oss-120b",
+      "provider": "openai",
+      "detail": "Output price changed $0.17 -> $0.36 per 1M tokens."
+    }
+  ]
+}

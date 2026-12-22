@@ -647,6 +647,78 @@
       "costDelta": "~83% cheaper input, ~79% cheaper output at listed rates; audio pipeline costs excluded",
       "summaryEn": "With 30 days until deprecation, test Haiku 5.5 as a text-only fallback; no listed model is a drop-in replacement for OpenAI Realtime. If live audio is required, validate a supported realtime audio model or a separate speech-to-text and text-to-speech pipeline before January 20, 2027.",
       "summaryJa": "廃止まで30日のため、Haiku 5.5をテキスト処理の代替候補として検証してください。候補一覧にOpenAI Realtimeをそのまま置き換えられるモデルはないため、リアルタイム音声が必要なら、2027年1月20日までに対応モデル、または音声認識と音声合成を組み合わせた構成を検証してください。"
+    },
+    "openrouter:~z-ai/glm-latest:free": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:30.696Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "From free to $0.10 input / $0.50 output per 1M tokens",
+      "summaryEn": "Switch before January 7, 2027. Claude Haiku 5.5 is the lowest-cost non-batch option in the supplied catalog; validate it on representative requests and set a spending limit before rollout.",
+      "summaryJa": "2027年1月7日までに移行してください。提示された候補のうち、バッチ処理を除くと Claude Haiku 5.5 が最安です。本番切り替え前に代表的なリクエストで動作を確認し、利用料金の上限を設定してください。"
+    },
+    "openrouter:z-ai/glm-5.3:free": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:34.117Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Free → $0.10 input / $0.50 output per 1M tokens",
+      "summaryEn": "Migrate before January 7, 2027, to the lowest-cost non-batch option in the supplied catalog. Validate output quality and API compatibility on representative workloads before switching production traffic.",
+      "summaryJa": "2027年1月7日より前に、提示されたカタログで最も低価格の非バッチモデルへ移行してください。本番環境を切り替える前に、代表的なワークロードで出力品質とAPI互換性を確認してください。"
+    },
+    "litellm:gpt-4o-mini-transcribe-2025-03-20": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:37.631Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "92% lower input and 90% lower output token rates for text processing only; transcription costs are separate",
+      "summaryEn": "None of the listed models is a drop-in replacement for audio transcription; use Claude Haiku 5.5 only for transcript post-processing. Verify and migrate to a supported speech-to-text model before January 20, 2027.",
+      "summaryJa": "一覧に音声文字起こしの直接の代替モデルはありません。Claude Haiku 5.5は文字起こし後のテキスト処理にのみ使用し、2027年1月20日までにサポート対象の音声認識モデルの動作を確認して移行してください。"
+    },
+    "litellm:gpt-audio": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:40.946Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Text tokens: 20% cheaper input, same output; audio processing extra",
+      "summaryEn": "No listed model is a drop-in replacement for gpt-audio. Use Sonnet 5.5 for text processing with separate speech-to-text and, if needed, text-to-speech; test the full pipeline before January 20, 2027.",
+      "summaryJa": "掲載モデルに gpt-audio をそのまま置き換えられるものはありません。テキスト処理には Sonnet 5.5 を使い、音声認識と必要に応じた音声合成を別途組み合わせ、2027年1月20日までに一連の動作を検証してください。"
+    },
+    "litellm:gpt-audio-2025-08-28": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:44.382Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input; same output rate (listed token prices only, excluding speech services)",
+      "summaryEn": "Migrate before January 20, 2027. Use Claude Sonnet 5.5 for text processing only; the supplied catalog has no confirmed drop-in audio replacement, so validate separate speech-to-text and text-to-speech services as needed.",
+      "summaryJa": "2027年1月20日までに移行してください。Claude Sonnet 5.5はテキスト処理のみに使用し、提示されたカタログには音声機能をそのまま置き換えられると確認済みのモデルがないため、必要に応じて別途、音声認識・音声合成サービスを検証してください。"
+    },
+    "litellm:gpt-audio-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:47.526Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~79% cheaper output at listed token rates; excludes audio processing",
+      "summaryEn": "Migrate before January 20, 2027. Use Claude Haiku 5.5 for text processing only: the catalog lists no drop-in audio replacement, so validate separate speech-to-text and text-to-speech components as needed before cutover.",
+      "summaryJa": "2027年1月20日までに移行してください。カタログには音声機能をそのまま置き換えられるモデルがないため、Claude Haiku 5.5はテキスト処理に使い、必要に応じて別途用意する音声認識・音声合成機能を切り替え前に検証してください。"
+    },
+    "litellm:gpt-audio-mini-2025-12-15": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:51.868Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~79% cheaper output at listed rates; excludes speech processing",
+      "summaryEn": "Migrate before January 20, 2027. No listed option is confirmed as a drop-in audio replacement; use Haiku 5.5 for the text step and validate separate transcription and speech synthesis where needed.",
+      "summaryJa": "2027年1月20日までに移行してください。候補一覧には音声モデルをそのまま置き換えられると確認できるものがないため、テキスト処理には Haiku 5.5 を使い、必要に応じて別途導入する音声認識・音声合成を検証してください。"
+    },
+    "litellm:gpt-realtime": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-22T21:00:55.079Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "50% cheaper input, 37.5% cheaper output at listed token rates; audio costs excluded",
+      "summaryEn": "With 29 days remaining, migrate text workloads to Claude Sonnet 5.5. The catalog has no drop-in replacement for realtime audio, so select and test a separate voice solution before January 20, 2027.",
+      "summaryJa": "提供終了まで残り29日です。テキスト処理はClaude Sonnet 5.5に移行し、リアルタイム音声はカタログ内にそのまま置き換えられるモデルがないため、2027年1月20日までに別の音声ソリューションを選定・検証してください。"
     }
   }
 }
