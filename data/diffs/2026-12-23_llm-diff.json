@@ -1,0 +1,97 @@
+{
+  "detectedAt": "2026-12-23T21:00:20.105Z",
+  "capturedDate": "2026-12-23",
+  "changeCount": 15,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "fireworks/ember-1",
+      "provider": "fireworks",
+      "detail": "Deprecation scheduled for 2027-01-19 (27d)."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "qwen/qwen3.8-2.4t-a95b",
+      "provider": "qwen",
+      "detail": "Deprecation scheduled for 2027-01-19 (27d)."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.3 -> $0.21 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "provider": "deepseek",
+      "detail": "Output price changed $1.2 -> $1.1 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.15 -> $0.02 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.6 -> $0.1 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.045 -> $0.024 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.174 -> $0.088 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.55 -> $0.21 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:tee",
+      "provider": "deepseek",
+      "detail": "Output price changed $1.4 -> $1.1 per 1M tokens."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "google/gemini-nano-banana-3:batch",
+      "provider": "google",
+      "detail": "Added at $0.75/1M in, $3.75/1M out."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.04 -> $0.05 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-3-4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.05 -> $0.1 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "detail": "Input price changed $5 -> $5.5 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "openai/gpt-5.6-sol",
+      "provider": "openai",
+      "detail": "Output price changed $30 -> $33 per 1M tokens."
+    }
+  ]
+}

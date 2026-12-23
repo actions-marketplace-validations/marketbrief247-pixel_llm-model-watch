@@ -719,6 +719,78 @@
       "costDelta": "50% cheaper input, 37.5% cheaper output at listed token rates; audio costs excluded",
       "summaryEn": "With 29 days remaining, migrate text workloads to Claude Sonnet 5.5. The catalog has no drop-in replacement for realtime audio, so select and test a separate voice solution before January 20, 2027.",
       "summaryJa": "提供終了まで残り29日です。テキスト処理はClaude Sonnet 5.5に移行し、リアルタイム音声はカタログ内にそのまま置き換えられるモデルがないため、2027年1月20日までに別の音声ソリューションを選定・検証してください。"
+    },
+    "openrouter:fireworks/ember-1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:24.697Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~33% cheaper for both input and output",
+      "summaryEn": "Fireworks Ember 1 retires on January 19, 2027, in 27 days. Validate Claude Sonnet 5.5 on representative OpenRouter workloads and complete the cutover before retirement.",
+      "summaryJa": "Fireworks Ember 1は27日後の2027年1月19日に提供終了します。OpenRouterで代表的なワークロードを使ってClaude Sonnet 5.5を検証し、提供終了前に移行を完了してください。"
+    },
+    "openrouter:qwen/qwen3.8-2.4t-a95b": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:28.248Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "same input price; ~67% higher output price",
+      "summaryEn": "Validate Claude Sonnet 5.5 on representative workloads and switch before January 19, 2027. It offers a 1M-token context window and keeps input pricing unchanged at $2 per million tokens.",
+      "summaryJa": "代表的なワークロードで Claude Sonnet 5.5 を検証し、2027年1月19日までに移行してください。コンテキスト長は100万トークンで、入力料金は100万トークンあたり2ドルのままです。"
+    },
+    "litellm:gpt-realtime-2025-08-28": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:32.512Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "50% cheaper input and 37.5% cheaper output at listed token rates; audio costs excluded",
+      "summaryEn": "Use Claude Sonnet 5.5 for text workloads before the January 20, 2027 deprecation. The supplied catalog lists no drop-in replacement for OpenAI Realtime audio, so plan a separate voice migration if needed.",
+      "summaryJa": "2027年1月20日の廃止までに、テキスト処理をClaude Sonnet 5.5へ移行してください。提示されたカタログにはOpenAI Realtimeの音声機能をそのまま置き換えられるモデルがないため、音声を利用している場合は別途移行を計画してください。"
+    },
+    "litellm:gpt-realtime-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:35.952Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~79% cheaper output at listed token rates",
+      "summaryEn": "Use Claude Haiku 5.5 for text-only workloads; the supplied catalog has no drop-in replacement for the OpenAI Realtime API. If you rely on live audio, validate a separate realtime audio solution before January 20, 2027.",
+      "summaryJa": "テキスト処理には Claude Haiku 5.5 を推奨しますが、提示された候補には OpenAI Realtime API をそのまま置き換えられるモデルはありません。リアルタイム音声を利用している場合は、2027年1月20日までに別の音声ソリューションを検証してください。"
+    },
+    "litellm:gpt-realtime-mini-2025-12-15": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:40.361Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~79% cheaper output at listed token rates",
+      "summaryEn": "Use Claude Haiku 5.5 for text-only workloads; it is not a drop-in replacement for the OpenAI Realtime API. If you rely on live audio or Realtime sessions, validate a compatible model outside this catalog before January 20, 2027.",
+      "summaryJa": "テキスト専用の処理には Claude Haiku 5.5 を推奨しますが、OpenAI Realtime API の直接の代替にはなりません。リアルタイム音声や Realtime API のセッションを利用している場合は、2027年1月20日までにカタログ外の互換モデルを検証してください。"
+    },
+    "openrouter:openai/gpt-audio": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:44.310Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input, same output rate; speech costs excluded",
+      "summaryEn": "Use Sonnet 5.5 for text processing; the listed catalog does not identify a drop-in replacement for audio input and output. Before January 20, 2027, test a pipeline with speech-to-text for audio input and text-to-speech for audio output as needed.",
+      "summaryJa": "テキスト処理には Sonnet 5.5 を推奨しますが、提示されたカタログには音声入出力をそのまま置き換えられるモデルが明示されていません。2027年1月20日までに、必要に応じて音声認識と音声合成を組み合わせた構成を検証してください。"
+    },
+    "openrouter:openai/gpt-audio-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:48.726Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper input, ~79% cheaper output at listed token rates; speech services excluded",
+      "summaryEn": "Migrate before January 20, 2027: use Haiku 5.5 for the text stage, not as a drop-in audio replacement. No native audio replacement is confirmed in the supplied catalog, so validate separate speech-to-text and text-to-speech components as needed.",
+      "summaryJa": "2027年1月20日までに移行し、Haiku 5.5は音声モデルの直接の代替ではなく、テキスト処理に使用してください。提示されたカタログには音声を直接扱える代替モデルが確認できないため、必要に応じて音声認識と音声合成を別途検証してください。"
+    },
+    "litellm:bedrock/claude_platform/claude-opus-4-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-23T21:00:52.784Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.6",
+      "costDelta": "20% cheaper input and output ($4/$20 vs. $5/$25 per 1M tokens)",
+      "summaryEn": "Migrate to Claude Opus 5.6 before January 22, 2027 to stay in the Opus family and gain a 1M-token context window. This catalog entry routes through Anthropic rather than Bedrock, so verify LiteLLM routing, credentials, and workload compatibility before switching.",
+      "summaryJa": "2027年1月22日の提供終了前に、同じOpusシリーズで100万トークンのコンテキストに対応するClaude Opus 5.6へ移行してください。接続先がBedrockからAnthropicに変わるため、切り替え前にLiteLLMのルーティング、認証情報、既存ワークロードとの互換性を確認してください。"
     }
   }
 }
