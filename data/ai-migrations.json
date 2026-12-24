@@ -791,6 +791,78 @@
       "costDelta": "20% cheaper input and output ($4/$20 vs. $5/$25 per 1M tokens)",
       "summaryEn": "Migrate to Claude Opus 5.6 before January 22, 2027 to stay in the Opus family and gain a 1M-token context window. This catalog entry routes through Anthropic rather than Bedrock, so verify LiteLLM routing, credentials, and workload compatibility before switching.",
       "summaryJa": "2027年1月22日の提供終了前に、同じOpusシリーズで100万トークンのコンテキストに対応するClaude Opus 5.6へ移行してください。接続先がBedrockからAnthropicに変わるため、切り替え前にLiteLLMのルーティング、認証情報、既存ワークロードとの互換性を確認してください。"
+    },
+    "litellm:claude-opus-4-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:20.060Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.6",
+      "costDelta": "20% cheaper input and output ($4/$20 per 1M tokens)",
+      "summaryEn": "Migrate to Claude Opus 5.6 before January 22, 2027 to stay in the Opus family and gain a 1M-token context window. Run regression tests through LiteLLM before switching production traffic.",
+      "summaryJa": "2027年1月22日までに Claude Opus 5.6 へ移行すれば、Opus シリーズを継続しつつ、100万トークンのコンテキストウィンドウを利用できます。本番トラフィックを切り替える前に、LiteLLM 経由で回帰テストを実施してください。"
+    },
+    "litellm:claude-opus-4-5-20251101": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:23.184Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.6",
+      "costDelta": "20% cheaper for both input and output",
+      "summaryEn": "Move to Claude Opus 5.6 to stay in the Opus family and gain a 1M-token context window. Validate it in LiteLLM and complete the migration before January 22, 2027.",
+      "summaryJa": "Claude Opus 5.6なら、Opusシリーズを維持しながら100万トークンのコンテキストウィンドウを利用できます。LiteLLMで動作を検証し、2027年1月22日より前に移行を完了してください。"
+    },
+    "openrouter:moonshotai/kimi-k2.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:26.877Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~83% cheaper for both input and output tokens",
+      "summaryEn": "Start migration testing now and switch before January 26, 2027. Claude Haiku 5.5 offers a 1M-token context window at lower cost; verify output quality and any required features on representative workloads before switching.",
+      "summaryJa": "今すぐ移行テストを始め、2027年1月26日までに切り替えてください。Claude Haiku 5.5は低コストで100万トークンのコンテキストに対応しますが、切り替え前に代表的なワークロードで出力品質と必要な機能を確認してください。"
+    },
+    "litellm:gemini-3.6-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:30.023Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% cheaper for both input and output tokens",
+      "summaryEn": "Start the migration now to meet the January 28, 2027 deprecation date. Claude Haiku 5.5 offers a 1M-token context window at lower rates; validate LiteLLM routing, latency, and response quality before switching production traffic.",
+      "summaryJa": "2027年1月28日の廃止に間に合うよう、今すぐ移行を開始してください。Claude Haiku 5.5は100万トークンのコンテキストをより低い単価で利用できますが、本番切り替え前にLiteLLMのルーティング、応答時間、出力品質を検証してください。"
+    },
+    "litellm:gemini-3.7-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:34.153Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% cheaper for both input and output tokens",
+      "summaryEn": "Start migration now: gemini-3.7-flash is scheduled for deprecation on January 28, 2027, in 35 days. Claude Haiku 5.5 offers a 1M-token context window at lower per-token rates; verify LiteLLM routing, feature compatibility, and workload quality before switching.",
+      "summaryJa": "gemini-3.7-flash は35日後の2027年1月28日に廃止予定のため、今すぐ移行に着手してください。Claude Haiku 5.5 は100万トークンのコンテキストに対応し、入出力単価も低いため、切り替え前に LiteLLM のルーティング、機能の互換性、実際のワークロードでの品質を確認してください。"
+    },
+    "openrouter:google/gemini-3.6-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:37.246Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% cheaper per input and output token",
+      "summaryEn": "Migrate to Claude Haiku 5.5 before January 28, 2027. It offers a 1M-token context window; verify output quality and compatibility with any Gemini-specific features you rely on before switching production traffic.",
+      "summaryJa": "2027年1月28日までにClaude Haiku 5.5へ移行してください。100万トークンのコンテキストに対応していますが、本番切り替え前に出力品質と、利用中のGemini固有機能との互換性を確認してください。"
+    },
+    "openrouter:google/gemini-3.6-flash:batch": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:40.000Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5:batch",
+      "costDelta": "~87% cheaper for both input and output tokens",
+      "summaryEn": "Claude Haiku 5.5 preserves batch processing and offers a 1M-token context window. Validate output quality and batch integration before switching providers ahead of the January 28, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5はバッチ処理に対応し、100万トークンのコンテキストウィンドウを備えています。出力品質とバッチ連携を検証し、2027年1月28日の廃止前に移行してください。"
+    },
+    "openrouter:google/gemini-3.7-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-24T21:00:43.456Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% cheaper per input and output token",
+      "summaryEn": "Claude Haiku 5.5 offers a 1M-token context window at lower token prices. Validate output quality, latency, and any required API features on OpenRouter before switching ahead of the January 28, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5は100万トークンのコンテキストウィンドウを備え、入出力ともにトークン単価が下がります。OpenRouterで出力品質、応答速度、必要なAPI機能を検証し、2027年1月28日の廃止前に切り替えてください。"
     }
   }
 }

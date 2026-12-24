@@ -3,8 +3,36 @@
   "title": "LLM Model Watch — Deprecation & Pricing Feed",
   "home_page_url": "https://marketbrief247-pixel.github.io/llm-model-watch/",
   "feed_url": "https://marketbrief247-pixel.github.io/llm-model-watch/feed.json",
-  "updated_at": "2026-12-23T21:00:52.850Z",
+  "updated_at": "2026-12-24T21:00:43.520Z",
   "items": [
+    {
+      "id": "2026-12-24-PRICE_INCREASE-deepseek/deepseek-v4-pro",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4-pro",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-24",
+      "date_published": "2026-12-24T21:00:15.456Z",
+      "summary": "Input price changed $0.715 -> $0.8789 per 1M tokens."
+    },
+    {
+      "id": "2026-12-24-PRICE_DROP-deepseek/deepseek-v4.1-flash-1214",
+      "title": "[PRICE_DROP] deepseek/deepseek-v4.1-flash-1214",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-24",
+      "date_published": "2026-12-24T21:00:15.456Z",
+      "summary": "Input price changed $0.02 -> $0.015 per 1M tokens."
+    },
+    {
+      "id": "2026-12-24-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-24",
+      "date_published": "2026-12-24T21:00:15.456Z",
+      "summary": "Output price changed $0.1 -> $0.11 per 1M tokens."
+    },
+    {
+      "id": "2026-12-24-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214:batch",
+      "title": "[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214:batch",
+      "url": "https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-24",
+      "date_published": "2026-12-24T21:00:15.456Z",
+      "summary": "Output price changed $0.088 -> $0.15 per 1M tokens."
+    },
     {
       "id": "2026-12-23-NEW_DEPRECATION-fireworks/ember-1",
       "title": "[NEW_DEPRECATION] fireworks/ember-1",
