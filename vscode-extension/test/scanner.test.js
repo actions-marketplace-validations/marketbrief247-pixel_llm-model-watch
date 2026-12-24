@@ -1,7 +1,11 @@
+const fs = require("node:fs");
+const os = require("node:os");
+const path = require("node:path");
 const { describe, it } = require("node:test");
 const assert = require("node:assert/strict");
 const { isSafeQuickFix, buildMatcherIndex, scanText } = require("../src/scanner");
 const { renderDashboardHtml } = require("../src/webview");
+const { validatePolarLicenseKey, saveLicenseState, loadSavedLicense } = require("../src/license");
 
 describe("LLM Model Watch VS Code Extension Scanner", () => {
   it("guards against cross-modality Quick Fixes (e.g. TTS -> text chat)", () => {
@@ -92,6 +96,50 @@ describe("LLM Model Watch VS Code Extension Scanner", () => {
     assert.match(html, /Content-Security-Policy/);
     assert.match(html, /legacy-chat-01/);
     assert.match(html, /Upgrade to Pro \(\$15\/mo\)/);
+    assert.match(html, /Enter License Key/);
+    assert.match(html, /2-Min Onboarding Form/);
     assert.match(html, /buy\.polar\.sh\/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2/);
+
+    const proHtml = renderDashboardHtml({
+      findings: [{ ...hits[1], file: "/tmp/app.js", relPath: "app.js" }],
+      catalog: statusData,
+      catalogSource: "bundled",
+      isPro: true
+    });
+    assert.match(proHtml, /PRO ACTIVE/);
+    assert.doesNotMatch(proHtml, /Enter License Key/);
+  });
+
+  it("validates Polar.sh Pro license keys (LMW-*) and persists activation state", async () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), "lmw-pro-"));
+    try {
+      const emptyRes = await validatePolarLicenseKey("   ");
+      assert.equal(emptyRes.valid, false);
+      assert.equal(emptyRes.reason, "EMPTY_KEY");
+
+      const okRes = await validatePolarLicenseKey("LMW-TEST-123", {
+        organizationId: "org_test",
+        fetchFn: async (url, init) => {
+          assert.match(url, /api\.polar\.sh/);
+          const body = JSON.parse(init.body);
+          assert.equal(body.key, "LMW-TEST-123");
+          assert.equal(body.organization_id, "org_test");
+          return { ok: true, status: 200, json: async () => ({ status: "granted", expires_at: null }) };
+        }
+      });
+      assert.equal(okRes.valid, true);
+
+      saveLicenseState(tmp, { active: true, status: "granted" });
+      const loaded = loadSavedLicense(tmp);
+      assert.equal(loaded.active, true);
+
+      const badRes = await validatePolarLicenseKey("INVALID-KEY", {
+        organizationId: "org_test",
+        fetchFn: async () => ({ ok: false, status: 404 })
+      });
+      assert.equal(badRes.valid, false);
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true });
+    }
   });
 });

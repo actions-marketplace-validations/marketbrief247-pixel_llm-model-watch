@@ -3,6 +3,7 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { buildMatcherIndex, scanText } = require("./src/scanner");
 const { renderDashboardHtml } = require("./src/webview");
+const { loadSavedLicense, saveLicenseState, validatePolarLicenseKey } = require("./src/license");
 
 const LIVE_FEED_URL = "https://marketbrief247-pixel.github.io/llm-model-watch/models-status.json";
 const SUPPORTED_EXTENSIONS = new Set([".js", ".mjs", ".cjs", ".ts", ".tsx", ".py", ".json", ".yaml", ".yml", ".env"]);
@@ -48,7 +49,7 @@ async function refreshLiveCatalog() {
   const timer = setTimeout(() => controller.abort(), 10000);
   try {
     const res = await fetch(LIVE_FEED_URL, {
-      headers: { "User-Agent": "llm-model-watch-vscode/0.1.0" },
+      headers: { "User-Agent": "llm-model-watch-vscode/0.1.3" },
       signal: controller.signal
     });
     if (!res.ok) return false;
@@ -153,12 +154,19 @@ function updateStatusBar() {
   statusBarItem.show();
 }
 
+function getWorkspaceRoot() {
+  const folders = vscode.workspace.workspaceFolders;
+  return folders && folders.length > 0 ? folders[0].uri.fsPath : null;
+}
+
 function updateDashboard() {
   if (!dashboardPanel) return;
+  const saved = loadSavedLicense(getWorkspaceRoot());
   dashboardPanel.webview.html = renderDashboardHtml({
     findings: lastWorkspaceFindings,
     catalog: catalogData,
-    catalogSource
+    catalogSource,
+    isPro: Boolean(saved && saved.active)
   });
 }
 
@@ -186,6 +194,8 @@ function activate(context) {
           vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
           runWorkspaceScan();
           vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live feed updated." : "LLM Model Watch: Offline, using bundled catalog.");
+        } else if (msg.command === "activatePro") {
+          await vscode.commands.executeCommand("llmModelWatch.activatePro");
         } else if (msg.command === "openExternal" && msg.url) {
           vscode.env.openExternal(vscode.Uri.parse(msg.url));
         } else if (msg.command === "openLocation" && msg.file) {
@@ -215,6 +225,28 @@ function activate(context) {
     vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
     runWorkspaceScan();
     vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live catalog refreshed." : "LLM Model Watch: Failed to reach live feed, using bundled catalog.");
+  });
+
+  const activateProCmd = vscode.commands.registerCommand("llmModelWatch.activatePro", async () => {
+    const root = getWorkspaceRoot();
+    if (!root) {
+      vscode.window.showInformationMessage("Open a workspace folder to save your LLM Model Watch Pro license state.");
+      return;
+    }
+    const key = await vscode.window.showInputBox({
+      prompt: "Enter your Polar.sh LLM Model Watch Pro license key (LMW-*)",
+      password: true,
+      ignoreFocusOut: true
+    });
+    if (!key) return;
+    const res = await validatePolarLicenseKey(key);
+    if (res.valid) {
+      saveLicenseState(root, { active: true, status: res.status, activatedAt: new Date().toISOString() });
+      updateDashboard();
+      vscode.window.showInformationMessage("LLM Model Watch Pro license activated!");
+    } else {
+      vscode.window.showErrorMessage(`License activation failed (${res.reason}).`);
+    }
   });
 
   const hoverProvider = vscode.languages.registerHoverProvider({ scheme: "file" }, {
@@ -292,6 +324,7 @@ function activate(context) {
     openDashboardCmd,
     scanWorkspaceCmd,
     refreshCatalogCmd,
+    activateProCmd,
     hoverProvider,
     codeActionProvider,
     vscode.workspace.onDidOpenTextDocument(scanDocumentToDiagnostics),

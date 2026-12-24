@@ -50,6 +50,10 @@
       {
         "command": "llmModelWatch.refreshCatalog",
         "title": "LLM Model Watch: Refresh Live Model Deprecation Feed"
+      },
+      {
+        "command": "llmModelWatch.activatePro",
+        "title": "LLM Model Watch Pro: Activate License Key"
       }
     ],
     "configuration": {
