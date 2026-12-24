@@ -1,0 +1,31 @@
+{
+  "detectedAt": "2026-12-24T21:00:15.456Z",
+  "capturedDate": "2026-12-24",
+  "changeCount": 4,
+  "changes": [
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4-pro",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.715 -> $0.8789 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.02 -> $0.015 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.1 -> $0.11 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.088 -> $0.15 per 1M tokens."
+    }
+  ]
+}
