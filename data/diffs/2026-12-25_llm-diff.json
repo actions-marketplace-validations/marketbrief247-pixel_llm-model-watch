@@ -1,0 +1,97 @@
+{
+  "detectedAt": "2026-12-25T21:00:13.821Z",
+  "capturedDate": "2026-12-25",
+  "changeCount": 15,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "azure/eu/gpt-live-1.2",
+      "provider": "azure",
+      "detail": "Deprecation scheduled for 2027-06-22 (179d)."
+    },
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "azure/gpt-live-1.2",
+      "provider": "azure",
+      "detail": "Deprecation scheduled for 2027-06-22 (179d)."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.66 -> $1.32 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4-pro-0813",
+      "provider": "deepseek",
+      "detail": "Output price changed $1.98 -> $3.96 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.13 -> $0.05 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.59 -> $0.24 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.098 -> $0.04 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.015 -> $0.02 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.11 -> $0.1 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.025 -> $0.03 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.15 -> $0.176 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.0638 -> $0.0562 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.1913 -> $0.1688 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.2 -> $0.089 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.4 -> $0.148 per 1M tokens."
+    }
+  ]
+}
