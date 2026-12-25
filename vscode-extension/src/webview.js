@@ -1,3 +1,5 @@
+const { DEFAULT_CHECKOUT_URL, DEFAULT_ONBOARDING_URL } = require("./license");
+
 function escapeHtml(str) {
   return String(str ?? "")
     .replace(/&/g, "&amp;")
@@ -7,7 +9,7 @@ function escapeHtml(str) {
     .replace(/'/g, "&#39;");
 }
 
-function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bundled" } = {}) {
+function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bundled", isPro = false } = {}) {
   const deprecations = Array.isArray(catalog?.deprecations) ? catalog.deprecations : [];
   const urgentCount = deprecations.filter((d) => typeof d.daysUntil === "number" && d.daysUntil <= 30).length;
 
@@ -77,6 +79,8 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
     .badge { padding: 2px 6px; border-radius: 4px; font-size: 11px; font-weight: 600; margin-left: 4px; }
     .badge-crit { background: #991b1b; color: #fecaca; }
     .badge-warn { background: #92400e; color: #fde68a; }
+    .badge-pro { background: #1e8e5a; color: #ffffff; }
+    .badge-free { background: rgba(148, 163, 184, 0.22); color: var(--fg); }
     .muted { color: var(--muted); }
     .empty { color: var(--muted); text-align: center; padding: 14px; }
     input[type="search"] { width: 100%; max-width: 380px; padding: 7px 10px; background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 5px; margin-bottom: 8px; }
@@ -85,7 +89,7 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
 <body>
   <div class="header">
     <div>
-      <h1>LLM Model Watch</h1>
+      <h1>LLM Model Watch <span class="badge ${isPro ? "badge-pro" : "badge-free"}">${isPro ? "PRO" : "FREE"}</span></h1>
       <div class="muted">Feed: ${escapeHtml(catalogSource)} · Captured ${escapeHtml(catalog?.capturedDate || "unknown")} · 100% local workspace scan</div>
     </div>
     <div class="actions">
@@ -103,14 +107,28 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
     <div class="card"><div class="kpi-label">Urgent (&lt;= 30d)</div><div class="kpi-val">${urgentCount}</div></div>
   </div>
 
-  <div class="cta-box">
-    <div>
-      <strong>${findings.length > 0 ? `Found ${findings.length} expiring model reference(s) — Automate Protection with Pro ($15/mo)` : "LLM Model Watch Pro ($15/mo) — Automated Team Alerts"}</strong>
-      <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and instant Pro license key (<code>LMW-*</code>, 5 devices).</div>
-      <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send pinned model IDs + webhook · 3) Alerts live within 24h.</div>
-    </div>
-    <button id="btnPro">Upgrade to Pro ($15/mo)</button>
-  </div>
+  ${isPro
+    ? `<div class="cta-box" style="border-color:#1e8e5a;">
+        <div>
+          <strong><span class="badge badge-pro" style="margin-left:0;">PRO ACTIVE</span> Automated Team Alerts Unlocked</strong>
+          <div class="muted">Submit or update your pinned model IDs and Slack/Discord webhook anytime via the 2-min onboarding form.</div>
+        </div>
+        <div class="actions">
+          <button id="btnOnboard">2-Min Onboarding Form</button>
+        </div>
+      </div>`
+    : `<div class="cta-box">
+        <div>
+          <strong>${findings.length > 0 ? `Found ${findings.length} expiring model reference(s) — Automate Protection with Pro ($15/mo)` : "LLM Model Watch Pro ($15/mo) — Automated Team Alerts"}</strong>
+          <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and instant Pro license key (<code>LMW-*</code>, 5 devices).</div>
+          <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Activate key or send pinned model IDs + webhook · 3) Alerts live within 24h.</div>
+        </div>
+        <div class="actions">
+          <button id="btnPro">Upgrade to Pro ($15/mo)</button>
+          <button id="btnActivate" class="secondary">Enter License Key</button>
+          <button id="btnOnboard" class="secondary">2-Min Onboarding Form</button>
+        </div>
+      </div>`}
 
   <h2>Workspace Findings</h2>
   <table>
@@ -131,7 +149,12 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
     document.getElementById("btnRefresh").addEventListener("click", () => vscode.postMessage({ command: "refreshCatalog" }));
     document.getElementById("btnCi").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://github.com/marketbrief247-pixel/llm-model-watch#github-action-ci" }));
     document.getElementById("btnTracker").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://marketbrief247-pixel.github.io/llm-model-watch/" }));
-    document.getElementById("btnPro").addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2" }));
+    const btnPro = document.getElementById("btnPro");
+    if (btnPro) btnPro.addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${DEFAULT_CHECKOUT_URL}" }));
+    const btnActivate = document.getElementById("btnActivate");
+    if (btnActivate) btnActivate.addEventListener("click", () => vscode.postMessage({ command: "activatePro" }));
+    const btnOnboard = document.getElementById("btnOnboard");
+    if (btnOnboard) btnOnboard.addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${DEFAULT_ONBOARDING_URL}" }));
     document.querySelectorAll(".open-loc").forEach((btn) => {
       btn.addEventListener("click", () => {
         vscode.postMessage({ command: "openLocation", file: btn.dataset.file, line: Number(btn.dataset.line) });
