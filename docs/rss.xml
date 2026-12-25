@@ -3,8 +3,113 @@
   <channel>
     <title>LLM Model Watch — Deprecation &amp; Pricing Feed</title>
     <link>https://marketbrief247-pixel.github.io/llm-model-watch/</link>
-    <description>Daily automated LLM model deprecation, expiration countdown, and pricing tracker across 8,264 model entries from OpenAI, Anthropic, Google Gemini, DeepSeek, and OpenRouter.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 21:00:43 GMT</lastBuildDate>
+    <description>Daily automated LLM model deprecation, expiration countdown, and pricing tracker across 8,406 model entries from OpenAI, Anthropic, Google Gemini, DeepSeek, and OpenRouter.</description>
+    <lastBuildDate>Fri, 25 Dec 2026 21:00:42 GMT</lastBuildDate>
+    <item>
+      <title>[NEW_DEPRECATION] azure/eu/gpt-live-1.2</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-NEW_DEPRECATION-azure/eu/gpt-live-1.2</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Deprecation scheduled for 2027-06-22 (179d).</description>
+    </item>
+    <item>
+      <title>[NEW_DEPRECATION] azure/gpt-live-1.2</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-NEW_DEPRECATION-azure/gpt-live-1.2</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Deprecation scheduled for 2027-06-22 (179d).</description>
+    </item>
+    <item>
+      <title>[PRICE_INCREASE] deepseek/deepseek-v4-pro-0813</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_INCREASE-deepseek/deepseek-v4-pro-0813</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.66 -&gt; $1.32 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_INCREASE] deepseek/deepseek-v4-pro-0813</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_INCREASE-deepseek/deepseek-v4-pro-0813</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $1.98 -&gt; $3.96 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] deepseek/deepseek-v4.1-flash</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-deepseek/deepseek-v4.1-flash</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.13 -&gt; $0.05 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] deepseek/deepseek-v4.1-flash</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-deepseek/deepseek-v4.1-flash</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $0.59 -&gt; $0.24 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] deepseek/deepseek-v4.1-flash-1017</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-deepseek/deepseek-v4.1-flash-1017</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.098 -&gt; $0.04 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.015 -&gt; $0.02 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] deepseek/deepseek-v4.1-flash-1214</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-deepseek/deepseek-v4.1-flash-1214</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $0.11 -&gt; $0.1 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214:batch</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214:batch</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.025 -&gt; $0.03 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_INCREASE] deepseek/deepseek-v4.1-flash-1214:batch</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_INCREASE-deepseek/deepseek-v4.1-flash-1214:batch</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $0.15 -&gt; $0.176 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] google/gemma-4-26b-a4b-it</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-google/gemma-4-26b-a4b-it</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.0638 -&gt; $0.0562 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] google/gemma-4-26b-a4b-it</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-google/gemma-4-26b-a4b-it</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $0.1913 -&gt; $0.1688 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] google/gemma-4-31b-it</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-google/gemma-4-31b-it</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Input price changed $0.2 -&gt; $0.089 per 1M tokens.</description>
+    </item>
+    <item>
+      <title>[PRICE_DROP] google/gemma-4-31b-it</title>
+      <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-25</link>
+      <guid isPermaLink="false">2026-12-25-PRICE_DROP-google/gemma-4-31b-it</guid>
+      <pubDate>Fri, 25 Dec 2026 21:00:13 GMT</pubDate>
+      <description>Output price changed $0.4 -&gt; $0.148 per 1M tokens.</description>
+    </item>
     <item>
       <title>[PRICE_INCREASE] deepseek/deepseek-v4-pro</title>
       <link>https://marketbrief247-pixel.github.io/llm-model-watch/#diff-2026-12-24</link>

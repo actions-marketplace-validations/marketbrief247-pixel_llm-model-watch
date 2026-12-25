@@ -863,6 +863,78 @@
       "costDelta": "~87% cheaper per input and output token",
       "summaryEn": "Claude Haiku 5.5 offers a 1M-token context window at lower token prices. Validate output quality, latency, and any required API features on OpenRouter before switching ahead of the January 28, 2027 deprecation.",
       "summaryJa": "Claude Haiku 5.5は100万トークンのコンテキストウィンドウを備え、入出力ともにトークン単価が下がります。OpenRouterで出力品質、応答速度、必要なAPI機能を検証し、2027年1月28日の廃止前に切り替えてください。"
+    },
+    "openrouter:google/gemini-3.7-flash:batch": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:17.949Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5:batch",
+      "costDelta": "~87% cheaper per input and output token",
+      "summaryEn": "Claude Haiku 5.5 preserves batch processing and offers a 1M-token context window. Validate output quality and batch integration with the new provider before switching ahead of the January 28, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5ならバッチ処理を継続でき、100万トークンのコンテキストウィンドウを利用できます。出力品質と移行先プロバイダーでのバッチ連携を検証し、2027年1月28日の提供終了前に切り替えてください。"
+    },
+    "litellm:vertex_ai/gemini-3.6-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:21.960Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% lower input and output token prices",
+      "summaryEn": "Start migrating to Claude Haiku 5.5 before the January 28, 2027 deprecation. Since this changes providers, verify LiteLLM routing and test latency, output quality, and any required features before switching production traffic.",
+      "summaryJa": "2027年1月28日の廃止に備え、Claude Haiku 5.5への移行を今から進めてください。プロバイダーが変わるため、本番切り替え前にLiteLLMのルーティング、応答速度、出力品質、必要な機能の互換性を確認してください。"
+    },
+    "litellm:vertex_ai/gemini-3.7-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:25.579Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~87% cheaper for both input and output",
+      "summaryEn": "With 34 days until deprecation on January 28, 2027, start testing Claude Haiku 5.5 now. Before switching providers, verify LiteLLM routing, response quality, and latency on representative workloads.",
+      "summaryJa": "2027年1月28日の提供終了まで残り34日のため、Claude Haiku 5.5の検証を今すぐ開始してください。プロバイダーを切り替える前に、代表的なワークロードでLiteLLMのルーティング、応答品質、レイテンシーを確認してください。"
+    },
+    "litellm:gpt-5.5-cyber-preview": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:28.733Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.6",
+      "costDelta": "68% cheaper input; ~73% cheaper output",
+      "summaryEn": "Migrate defensive security workloads to Claude Opus 5.6 before February 1, 2027. Validate LiteLLM routing, tool calls, and structured outputs before switching production traffic.",
+      "summaryJa": "2027年2月1日の廃止前に、防御目的のセキュリティ処理をClaude Opus 5.6へ移行してください。本番トラフィックを切り替える前に、LiteLLMのルーティング、ツール呼び出し、構造化出力を検証してください。"
+    },
+    "litellm:azure/chat-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:32.056Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-opus-5.6",
+      "costDelta": "20% cheaper input, ~33% cheaper output",
+      "summaryEn": "Start migration testing now and switch before February 2, 2027. This replacement changes providers from Azure to Anthropic, so verify LiteLLM routing, tool calling, and streaming before cutover.",
+      "summaryJa": "今すぐ移行テストを開始し、2027年2月2日より前に切り替えてください。プロバイダーがAzureからAnthropicに変わるため、切り替え前にLiteLLMのルーティング、ツール呼び出し、ストリーミングの動作を確認してください。"
+    },
+    "litellm:azure/gpt-chat-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:35.639Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% cheaper input, ~67% cheaper output",
+      "summaryEn": "With 39 days until deprecation on February 2, 2027, start testing Claude Sonnet 5.5 now. This is a provider switch, so verify LiteLLM routing, streaming, and tool calls before cutting over.",
+      "summaryJa": "2027年2月2日の廃止まで39日なので、Claude Sonnet 5.5の検証を今すぐ開始してください。プロバイダーが変わるため、切り替え前にLiteLLMのルーティング、ストリーミング、ツール呼び出しの動作を確認してください。"
+    },
+    "litellm:azure/us/gpt-chat-latest": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:38.767Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~64% cheaper input, ~70% cheaper output",
+      "summaryEn": "With 39 days until deprecation on February 2, 2027, start testing Claude Sonnet 5.5 as the interactive chat replacement. No Azure option is listed, so verify Anthropic routing in LiteLLM and test prompt, streaming, and tool-calling compatibility before switching.",
+      "summaryJa": "2027年2月2日の廃止まで残り39日です。カタログにAzureの代替候補がないため、Claude Sonnet 5.5への切り替え前に、LiteLLMからAnthropicへの接続と、プロンプト・ストリーミング・ツール呼び出しの互換性を確認してください。"
+    },
+    "litellm:azure/eu/gpt-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-25T21:00:41.963Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% higher input cost, ~9% lower output cost",
+      "summaryEn": "Migrate before February 9, 2027. Claude Sonnet 5.5 offers a 1M-token context window, but verify EU data residency and LiteLLM compatibility before switching providers.",
+      "summaryJa": "2027年2月9日の廃止前に移行してください。Claude Sonnet 5.5は100万トークンのコンテキストに対応しますが、プロバイダーの切り替え前にEU域内のデータ保管・処理要件を満たすか、LiteLLMで互換性があるかを確認してください。"
     }
   }
 }
