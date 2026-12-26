@@ -935,6 +935,78 @@
       "costDelta": "~45% higher input cost, ~9% lower output cost",
       "summaryEn": "Migrate before February 9, 2027. Claude Sonnet 5.5 offers a 1M-token context window, but verify EU data residency and LiteLLM compatibility before switching providers.",
       "summaryJa": "2027年2月9日の廃止前に移行してください。Claude Sonnet 5.5は100万トークンのコンテキストに対応しますが、プロバイダーの切り替え前にEU域内のデータ保管・処理要件を満たすか、LiteLLMで互換性があるかを確認してください。"
+    },
+    "litellm:azure/eu/gpt-5-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:23.403Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% higher input, ~9% lower output per token",
+      "summaryEn": "With 45 days until deprecation on February 9, 2027, start testing Claude Sonnet 5.5 now. Before moving production traffic, validate workload quality, LiteLLM compatibility, and EU data residency because the migration changes providers.",
+      "summaryJa": "2027年2月9日の廃止まで残り45日のため、Claude Sonnet 5.5の検証を今すぐ開始してください。プロバイダーが変わるため、本番切り替え前に実ワークロードでの品質、LiteLLMとの互換性、EU域内でのデータ保管・処理要件への適合を確認してください。"
+    },
+    "litellm:azure/eu/gpt-5-nano": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:28.405Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~82% higher input, ~14% higher output",
+      "summaryEn": "Claude Haiku 5.5 is the lowest-cost non-batch option in the catalog. Before switching from Azure, verify that the new deployment meets EU data residency requirements and test LiteLLM compatibility ahead of the February 9, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5は、カタログ内でバッチ処理を必要としない選択肢のうち最も低コストです。2027年2月9日の廃止に備え、Azureからの切り替え前に、移行先がEU域内のデータ保管要件を満たすか確認し、LiteLLMとの互換性をテストしてください。"
+    },
+    "litellm:azure/eu/gpt-5-nano-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:32.490Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~82% higher input, ~14% higher output",
+      "summaryEn": "Claude Haiku 5.5 is the lowest-cost non-batch option in the catalog. With 45 days until retirement, validate LiteLLM compatibility and confirm that the new deployment meets your EU data residency requirements before switching.",
+      "summaryJa": "Claude Haiku 5.5は、カタログ掲載の非バッチモデルの中で最も低コストです。提供終了まで残り45日のため、切り替え前にLiteLLMでの互換性と、移行先がEU域内のデータ保管要件を満たすかを確認してください。"
+    },
+    "litellm:azure/gpt-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:35.275Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% higher input cost; same output cost",
+      "summaryEn": "Start migrating to Claude Sonnet 5.5 before the February 9, 2027 deprecation. This is a provider switch, so verify LiteLLM routing, tool calls, and structured outputs before cutting over.",
+      "summaryJa": "2027年2月9日の廃止に備え、Claude Sonnet 5.5への移行を開始してください。プロバイダーが変わるため、本番切り替え前にLiteLLMのルーティング、ツール呼び出し、構造化出力を検証してください。"
+    },
+    "litellm:azure/gpt-5-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:38.421Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% higher input cost; output cost unchanged",
+      "summaryEn": "With 45 days until Azure GPT-5 deprecation, start validating Claude Sonnet 5.5 now. Test tool calls, structured outputs, and response quality through LiteLLM before switching providers.",
+      "summaryJa": "Azure GPT-5の提供終了まで45日のため、Claude Sonnet 5.5の検証を今すぐ始めてください。プロバイダーの切り替え前に、LiteLLM経由でツール呼び出し、構造化出力、応答品質を確認してください。"
+    },
+    "litellm:azure/gpt-5-nano": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:41.074Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "2× input cost, 25% higher output cost per token",
+      "summaryEn": "Claude Haiku 5.5 is the lowest-cost non-batch option in the supplied catalog. Validate LiteLLM routing and response compatibility before the February 9, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5は、提示されたカタログでバッチ版を除くと最も低コストな選択肢です。2027年2月9日の廃止前に、LiteLLMのルーティングと応答の互換性を確認してください。"
+    },
+    "litellm:azure/gpt-5-nano-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:44.237Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "2× input cost, 25% higher output cost",
+      "summaryEn": "With 45 days until deprecation, start migrating to Claude Haiku 5.5, the lowest-priced non-batch option in the catalog. Validate LiteLLM routing, response quality, and latency before switching production traffic.",
+      "summaryJa": "廃止まで残り45日のため、カタログ内でバッチ処理専用モデルを除いて最も安価な Claude Haiku 5.5 への移行を開始してください。本番トラフィックの切り替え前に、LiteLLM のルーティング、応答品質、レイテンシーを検証してください。"
+    },
+    "litellm:azure/us/gpt-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-26T21:00:47.118Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% more expensive input, ~9% cheaper output",
+      "summaryEn": "Migrate to Claude Sonnet 5.5 before February 9, 2027. Before switching production traffic, verify output quality, tool calls, and structured outputs through LiteLLM on the new provider.",
+      "summaryJa": "2027年2月9日までにClaude Sonnet 5.5へ移行してください。本番トラフィックを切り替える前に、新しいプロバイダーでの出力品質、ツール呼び出し、構造化出力をLiteLLM経由で検証してください。"
     }
   }
 }
