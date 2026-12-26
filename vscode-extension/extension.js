@@ -49,7 +49,7 @@ async function refreshLiveCatalog() {
   const timer = setTimeout(() => controller.abort(), 10000);
   try {
     const res = await fetch(LIVE_FEED_URL, {
-      headers: { "User-Agent": "llm-model-watch-vscode/0.1.3" },
+      headers: { "User-Agent": "llm-model-watch-vscode/0.1.4" },
       signal: controller.signal
     });
     if (!res.ok) return false;
