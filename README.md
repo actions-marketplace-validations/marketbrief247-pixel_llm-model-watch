@@ -34,9 +34,11 @@ Detect hardcoded deprecated or soon-to-expire model IDs in your codebase:
 npx github:marketbrief247-pixel/llm-model-watch .
 ```
 
-## Pro Team Alerts ($15/mo)
-Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated silent pricing-shift alerts and an instant Pro license key (`LMW-*`, 5 devices):
-- **[Subscribe to LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)** (cancel anytime)
+## Pro Margin & Budget Alerts ($15/mo)
+*For founders, CTOs, and finance leads who answer for the monthly AI bill — catch silent `>=5%` pricing shifts and model sunsets before unit economics break.*
+
+Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated pricing-shift alerts, migration briefs, and an instant Pro license key (`LMW-*`, 5 devices):
+- **[Protect Your AI Margin — LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)** (cancel anytime — one caught spike pays for a year)
 - **2-min setup after checkout**: receive your `LMW-*` key immediately on Polar.sh, activate it in the VS Code/Cursor extension (`LLM Model Watch Pro: Activate License Key`), submit your pinned model IDs + Slack/Discord webhook via [Pro Model Watch Alert Request](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request), and automated alerts go live within 24h.
 
 ## Running Locally
