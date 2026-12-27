@@ -1007,6 +1007,78 @@
       "costDelta": "~45% more expensive input, ~9% cheaper output",
       "summaryEn": "Migrate to Claude Sonnet 5.5 before February 9, 2027. Before switching production traffic, verify output quality, tool calls, and structured outputs through LiteLLM on the new provider.",
       "summaryJa": "2027年2月9日までにClaude Sonnet 5.5へ移行してください。本番トラフィックを切り替える前に、新しいプロバイダーでの出力品質、ツール呼び出し、構造化出力をLiteLLM経由で検証してください。"
+    },
+    "litellm:azure/us/gpt-5-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:22.687Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "~45% higher input, ~9% lower output",
+      "summaryEn": "Migrate before February 9, 2027 (44 days away). No Azure replacement is listed, so validate Claude Sonnet 5.5 through LiteLLM against your production workloads before switching providers.",
+      "summaryJa": "廃止日まで44日なので、2027年2月9日より前に移行してください。提示されたカタログにAzureの後継候補はないため、プロバイダーを切り替える前に、LiteLLM経由でClaude Sonnet 5.5を本番ワークロードに照らして検証してください。"
+    },
+    "litellm:azure/us/gpt-5-nano": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:26.970Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~82% higher input, ~14% higher output",
+      "summaryEn": "With 44 days until deprecation on February 9, 2027, start testing Claude Haiku 5.5, the lowest-priced non-batch option in the catalog. Verify LiteLLM compatibility and US data residency requirements before switching providers.",
+      "summaryJa": "2027年2月9日の廃止まで44日です。カタログ内でバッチ処理を除く最安のClaude Haiku 5.5の検証を始め、プロバイダー切り替え前にLiteLLMとの互換性と米国内でのデータ保管・処理要件を確認してください。"
+    },
+    "litellm:azure/us/gpt-5-nano-2025-08-07": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:30.134Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~82% higher input, ~14% higher output",
+      "summaryEn": "With 44 days until deprecation on February 9, 2027, migrate to the lowest-priced non-batch option in the supplied catalog. This switches providers from Azure to Anthropic, so verify LiteLLM routing, credentials, and response compatibility before cutover.",
+      "summaryJa": "2027年2月9日の廃止まで残り44日です。提示されたカタログでバッチ処理以外では最も安価なモデルに移行し、AzureからAnthropicへの切り替え前に、LiteLLMのルーティング、認証情報、レスポンスの互換性を確認してください。"
+    },
+    "openrouter:openai/gpt-5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:33.765Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% higher input cost; same output cost",
+      "summaryEn": "With 44 days until deprecation on February 9, 2027, start testing Claude Sonnet 5.5 now. Verify tool calls and structured outputs before switching production traffic.",
+      "summaryJa": "2027年2月9日の提供終了まで残り44日です。今からClaude Sonnet 5.5の検証を始め、ツール呼び出しと構造化出力の互換性を確認してから本番環境を切り替えてください。"
+    },
+    "openrouter:openai/gpt-5-nano": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:37.177Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "2× input cost, 25% higher output cost",
+      "summaryEn": "Claude Haiku 5.5 is the lowest-priced non-batch option in the catalog. Validate output quality, latency, and any tool calling or structured output requirements before switching providers ahead of the February 9, 2027 deprecation.",
+      "summaryJa": "Claude Haiku 5.5は、カタログ内の非バッチモデルで最も低価格です。2027年2月9日の廃止前に、出力品質と応答時間を検証し、ツール呼び出しや構造化出力を利用している場合は互換性も確認したうえで切り替えてください。"
+    },
+    "litellm:gpt-image-2": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:40.392Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% lower listed input rate for text-only use; image costs not comparable",
+      "summaryEn": "With 45 days remaining, prioritize finding a replacement that supports image generation and editing: none of the listed models is a drop-in replacement. Use the recommended model only for text tasks such as prompt drafting.",
+      "summaryJa": "廃止まで45日のため、画像生成・編集に対応する移行先の確保を優先してください。カタログ内に直接の代替はなく、推奨モデルはプロンプト作成などのテキスト処理にのみ使用してください。"
+    },
+    "litellm:gpt-image-2-2026-04-21": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:43.360Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% lower listed input rate; output comparison unavailable",
+      "summaryEn": "No listed model is a drop-in replacement for image generation or editing; Claude Sonnet 5.5 is a fallback for text-only steps. Select and validate an image-capable replacement outside this catalog before February 10, 2027.",
+      "summaryJa": "一覧には画像生成・編集をそのまま引き継げるモデルがなく、Claude Sonnet 5.5はテキスト処理に限った代替候補です。2027年2月10日までに、画像生成・編集に対応するモデルをカタログ外から選定し、動作を検証してください。"
+    },
+    "litellm:cohere/parse-v5.0": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-27T21:00:46.563Z",
+      "urgency": "MEDIUM",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Baseline unknown; replacement costs $2 input / $10 output per 1M tokens",
+      "summaryEn": "Pilot Sonnet 5.5 before the February 15, 2027 deprecation. It is not a drop-in replacement: test extraction accuracy and schema conformance on representative documents, and verify whether scanned PDFs need a separate OCR step.",
+      "summaryJa": "2027年2月15日の提供終了に向け、Sonnet 5.5の試験導入を開始してください。そのまま置き換えられるわけではないため、代表的な文書で抽出精度とスキーマ準拠を検証し、スキャンPDFに別途OCRが必要か確認してください。"
     }
   }
 }
