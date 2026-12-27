@@ -3,7 +3,8 @@ const fs = require("node:fs");
 const path = require("node:path");
 const { buildMatcherIndex, scanText } = require("./src/scanner");
 const { renderDashboardHtml } = require("./src/webview");
-const { loadSavedLicense, saveLicenseState, validatePolarLicenseKey } = require("./src/license");
+const { DEFAULT_CHECKOUT_URL, loadSavedLicense, saveLicenseState, validatePolarLicenseKey } = require("./src/license");
+const { formatAuditReportMarkdown, generateCiGuardWorkflowYaml } = require("./src/pro-actions");
 
 const LIVE_FEED_URL = "https://marketbrief247-pixel.github.io/llm-model-watch/models-status.json";
 const SUPPORTED_EXTENSIONS = new Set([".js", ".mjs", ".cjs", ".ts", ".tsx", ".py", ".json", ".yaml", ".yml", ".env"]);
@@ -16,6 +17,7 @@ let diagnosticCollection;
 let statusBarItem;
 let dashboardPanel;
 let lastWorkspaceFindings = [];
+let nudgedThisSession = false;
 
 function isSupportedDocument(doc) {
   if (!doc || doc.uri.scheme !== "file") return false;
@@ -196,6 +198,10 @@ function activate(context) {
           vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live feed updated." : "LLM Model Watch: Offline, using bundled catalog.");
         } else if (msg.command === "activatePro") {
           await vscode.commands.executeCommand("llmModelWatch.activatePro");
+        } else if (msg.command === "exportAuditReport") {
+          await vscode.commands.executeCommand("llmModelWatch.exportAuditReport");
+        } else if (msg.command === "generateCiWorkflow") {
+          await vscode.commands.executeCommand("llmModelWatch.generateCiWorkflow");
         } else if (msg.command === "openExternal" && msg.url) {
           vscode.env.openExternal(vscode.Uri.parse(msg.url));
         } else if (msg.command === "openLocation" && msg.file) {
@@ -226,6 +232,79 @@ function activate(context) {
     runWorkspaceScan();
     vscode.window.showInformationMessage(ok ? "LLM Model Watch: Live catalog refreshed." : "LLM Model Watch: Failed to reach live feed, using bundled catalog.");
   });
+
+  async function ensureProActive(root) {
+    const saved = loadSavedLicense(root);
+    if (saved && saved.active) return true;
+    const action = await vscode.window.showInformationMessage(
+      "This workspace governance tool requires an LLM Model Watch Pro license key ($15/mo).",
+      "Enter License Key",
+      "Upgrade to Pro ($15/mo)"
+    );
+    if (action === "Upgrade to Pro ($15/mo)") {
+      vscode.env.openExternal(vscode.Uri.parse(DEFAULT_CHECKOUT_URL));
+      return false;
+    }
+    if (action === "Enter License Key") {
+      await vscode.commands.executeCommand("llmModelWatch.activatePro");
+      const recheck = loadSavedLicense(root);
+      return Boolean(recheck && recheck.active);
+    }
+    return false;
+  }
+
+  const exportAuditCmd = vscode.commands.registerCommand("llmModelWatch.exportAuditReport", async () => {
+    const root = getWorkspaceRoot();
+    if (!root) {
+      vscode.window.showInformationMessage("Open a workspace folder to export an audit report.");
+      return;
+    }
+    if (!(await ensureProActive(root))) return;
+    const findings = runWorkspaceScan();
+    const outPath = path.join(root, "llm-model-watch-audit.md");
+    fs.writeFileSync(outPath, formatAuditReportMarkdown(findings, catalogData), "utf8");
+    const doc = await vscode.workspace.openTextDocument(vscode.Uri.file(outPath));
+    await vscode.window.showTextDocument(doc);
+    vscode.window.showInformationMessage(`Exported audit report to ${outPath}`);
+  });
+
+  const generateCiCmd = vscode.commands.registerCommand("llmModelWatch.generateCiWorkflow", async () => {
+    const root = getWorkspaceRoot();
+    if (!root) {
+      vscode.window.showInformationMessage("Open a workspace folder to generate a CI workflow.");
+      return;
+    }
+    if (!(await ensureProActive(root))) return;
+    const outPath = path.join(root, ".github", "workflows", "llm-model-watch.yml");
+    fs.mkdirSync(path.dirname(outPath), { recursive: true });
+    fs.writeFileSync(outPath, generateCiGuardWorkflowYaml(getSettings().maxDaysUntil), "utf8");
+    const doc = await vscode.workspace.openTextDocument(vscode.Uri.file(outPath));
+    await vscode.window.showTextDocument(doc);
+    vscode.window.showInformationMessage(`Created CI guard workflow at ${outPath}`);
+  });
+
+  function maybeNudgeUrgentFindings(findings) {
+    if (nudgedThisSession || !Array.isArray(findings) || findings.length === 0) return;
+    const root = getWorkspaceRoot();
+    const saved = loadSavedLicense(root);
+    if (saved && saved.active) return;
+    const urgent = findings.filter((f) => typeof f.daysUntil === "number" && f.daysUntil <= 30);
+    if (urgent.length === 0) return;
+    nudgedThisSession = true;
+    vscode.window
+      .showWarningMessage(
+        `LLM Model Watch: Found ${urgent.length} expired or <=30d sunsetting model reference(s) in this workspace.`,
+        "Open Dashboard",
+        "Pro Team Alerts ($15/mo)"
+      )
+      .then((choice) => {
+        if (choice === "Open Dashboard") {
+          vscode.commands.executeCommand("llmModelWatch.openDashboard");
+        } else if (choice === "Pro Team Alerts ($15/mo)") {
+          vscode.env.openExternal(vscode.Uri.parse(DEFAULT_CHECKOUT_URL));
+        }
+      });
+  }
 
   const activateProCmd = vscode.commands.registerCommand("llmModelWatch.activatePro", async () => {
     const root = getWorkspaceRoot();
@@ -307,13 +386,14 @@ function activate(context) {
   };
 
   vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
-  runWorkspaceScan();
+  const initialFindings = runWorkspaceScan();
+  maybeNudgeUrgentFindings(initialFindings);
 
   if (getSettings().autoRefreshFeed) {
     refreshLiveCatalog().then((ok) => {
       if (ok) {
         vscode.workspace.textDocuments.forEach(scanDocumentToDiagnostics);
-        runWorkspaceScan();
+        maybeNudgeUrgentFindings(runWorkspaceScan());
       }
     });
   }
@@ -325,6 +405,8 @@ function activate(context) {
     scanWorkspaceCmd,
     refreshCatalogCmd,
     activateProCmd,
+    exportAuditCmd,
+    generateCiCmd,
     hoverProvider,
     codeActionProvider,
     vscode.workspace.onDidOpenTextDocument(scanDocumentToDiagnostics),

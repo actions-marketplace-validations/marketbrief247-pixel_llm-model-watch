@@ -1,4 +1,4 @@
-const { DEFAULT_CHECKOUT_URL, DEFAULT_ONBOARDING_URL } = require("./license");
+const { DEFAULT_CHECKOUT_URL, DEFAULT_ONBOARDING_URL, DEFAULT_PRIVATE_ONBOARDING_MAILTO } = require("./license");
 
 function escapeHtml(str) {
   return String(str ?? "")
@@ -110,25 +110,37 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
   ${isPro
     ? `<div class="cta-box" style="border-color:#1e8e5a;">
         <div>
-          <strong><span class="badge badge-pro" style="margin-left:0;">PRO ACTIVE</span> Automated Team Alerts Unlocked</strong>
-          <div class="muted">Submit or update your pinned model IDs and Slack/Discord webhook anytime via the 2-min onboarding form.</div>
+          <strong><span class="badge badge-pro" style="margin-left:0;">PRO ACTIVE</span> Automated Team Alerts &amp; CI Export Unlocked</strong>
+          <div class="muted">Export workspace audit reports, generate CI PR guards, or update your pinned model IDs and Slack/Discord webhook privately via email.</div>
         </div>
         <div class="actions">
-          <button id="btnOnboard">2-Min Onboarding Form</button>
+          <button id="btnExportAudit">Export Audit Report</button>
+          <button id="btnGenCi" class="secondary">Generate CI Workflow</button>
+          <button id="btnPrivateOnboard" class="secondary">Private Email Setup</button>
+          <button id="btnOnboard" class="secondary">GitHub Form</button>
         </div>
       </div>`
     : `<div class="cta-box">
         <div>
           <strong>${findings.length > 0 ? `Found ${findings.length} expiring model reference(s) — Automate Protection with Pro ($15/mo)` : "LLM Model Watch Pro ($15/mo) — Automated Team Alerts"}</strong>
-          <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, and instant Pro license key (<code>LMW-*</code>, 5 devices).</div>
-          <div class="muted" style="margin-top:4px;"><strong>2-min setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Activate key or send pinned model IDs + webhook · 3) Alerts live within 24h.</div>
+          <div class="muted">Custom pinned-model Slack/Discord sunset &amp; silent pricing-spike alerts, AI migration briefs, Markdown audit export, CI workflow generator, and instant Pro key (<code>LMW-*</code>, 5 devices).</div>
+          <div class="muted" style="margin-top:4px;"><strong>2-min private setup after checkout:</strong> 1) Pay on Polar.sh (cancel anytime) · 2) Send pinned model IDs + webhook via private email (never post webhooks in public issues) · 3) Alerts live within 24h.</div>
         </div>
         <div class="actions">
           <button id="btnPro">Upgrade to Pro ($15/mo)</button>
           <button id="btnActivate" class="secondary">Enter License Key</button>
+          <button id="btnPrivateOnboard" class="secondary">Private Email Setup</button>
           <button id="btnOnboard" class="secondary">2-Min Onboarding Form</button>
         </div>
       </div>`}
+
+  <div class="card" style="margin-bottom:18px;">
+    <strong>Pro Workspace Tools</strong> <span class="muted">(Free inline warnings &amp; Quick Fixes work anytime; audit export &amp; CI guard generator require Pro)</span>
+    <div class="actions" style="margin-top:8px;">
+      <button id="btnExportAuditTool" class="secondary">Export Audit Report (Pro)</button>
+      <button id="btnGenCiTool" class="secondary">Generate CI Guard Workflow (Pro)</button>
+    </div>
+  </div>
 
   <h2>Workspace Findings</h2>
   <table>
@@ -155,6 +167,16 @@ function renderDashboardHtml({ findings = [], catalog = {}, catalogSource = "bun
     if (btnActivate) btnActivate.addEventListener("click", () => vscode.postMessage({ command: "activatePro" }));
     const btnOnboard = document.getElementById("btnOnboard");
     if (btnOnboard) btnOnboard.addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${DEFAULT_ONBOARDING_URL}" }));
+    const btnPrivateOnboard = document.getElementById("btnPrivateOnboard");
+    if (btnPrivateOnboard) btnPrivateOnboard.addEventListener("click", () => vscode.postMessage({ command: "openExternal", url: "${DEFAULT_PRIVATE_ONBOARDING_MAILTO}" }));
+    ["btnExportAudit", "btnExportAuditTool"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("click", () => vscode.postMessage({ command: "exportAuditReport" }));
+    });
+    ["btnGenCi", "btnGenCiTool"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.addEventListener("click", () => vscode.postMessage({ command: "generateCiWorkflow" }));
+    });
     document.querySelectorAll(".open-loc").forEach((btn) => {
       btn.addEventListener("click", () => {
         vscode.postMessage({ command: "openLocation", file: btn.dataset.file, line: Number(btn.dataset.line) });
