@@ -54,6 +54,14 @@
       {
         "command": "llmModelWatch.activatePro",
         "title": "LLM Model Watch Pro: Activate License Key"
+      },
+      {
+        "command": "llmModelWatch.exportAuditReport",
+        "title": "LLM Model Watch Pro: Export Deprecation Audit Report"
+      },
+      {
+        "command": "llmModelWatch.generateCiWorkflow",
+        "title": "LLM Model Watch Pro: Generate CI Guard Workflow"
       }
     ],
     "configuration": {

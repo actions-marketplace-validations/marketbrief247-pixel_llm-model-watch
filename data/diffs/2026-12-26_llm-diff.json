@@ -1,0 +1,49 @@
+{
+  "detectedAt": "2026-12-26T21:00:18.400Z",
+  "capturedDate": "2026-12-26",
+  "changeCount": 7,
+  "changes": [
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.04 -> $0.045 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1017",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.3 -> $0.25 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Input price changed $0.03 -> $0.026 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "deepseek/deepseek-v4.1-flash-1214:batch",
+      "provider": "deepseek",
+      "detail": "Output price changed $0.176 -> $0.151 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.089 -> $0.069 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_DROP",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.148 -> $0.116 per 1M tokens."
+    },
+    {
+      "kind": "NEW_FLAGSHIP_MODEL",
+      "modelId": "mistralai/mistral-nemo:tee",
+      "provider": "mistralai",
+      "detail": "Added at $0.03/1M in, $0.03/1M out."
+    }
+  ]
+}

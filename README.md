@@ -39,7 +39,7 @@ npx github:marketbrief247-pixel/llm-model-watch .
 
 Track your team's pinned model IDs in Slack, Discord, or CI webhooks with automated pricing-shift alerts, migration briefs, and an instant Pro license key (`LMW-*`, 5 devices):
 - **[Protect Your AI Margin — LLM Model Watch Pro ($15/mo)](https://buy.polar.sh/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2)** (cancel anytime — one caught spike pays for a year)
-- **2-min setup after checkout**: receive your `LMW-*` key immediately on Polar.sh, activate it in the VS Code/Cursor extension (`LLM Model Watch Pro: Activate License Key`), submit your pinned model IDs + Slack/Discord webhook via [Pro Model Watch Alert Request](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request), and automated alerts go live within 24h.
+- **2-min private setup after checkout**: receive your `LMW-*` key immediately on Polar.sh, activate it in the VS Code/Cursor extension (`LLM Model Watch Pro: Activate License Key`), and send your pinned model IDs + Slack/Discord webhook privately via [email (`marketbrief247@gmail.com`)](mailto:marketbrief247@gmail.com?subject=LLM%20Model%20Watch%20Pro%20Onboarding) (or use the [public GitHub request form](https://github.com/marketbrief247-pixel/llm-model-watch/issues/new?title=Pro+Model+Watch+Alert+Request) for non-secret requests) — automated alerts go live within 24h.
 
 ## Running Locally
 

@@ -6,6 +6,7 @@ const assert = require("node:assert/strict");
 const { isSafeQuickFix, buildMatcherIndex, scanText } = require("../src/scanner");
 const { renderDashboardHtml } = require("../src/webview");
 const { validatePolarLicenseKey, saveLicenseState, loadSavedLicense } = require("../src/license");
+const { formatAuditReportMarkdown, generateCiGuardWorkflowYaml } = require("../src/pro-actions");
 
 describe("LLM Model Watch VS Code Extension Scanner", () => {
   it("guards against cross-modality Quick Fixes (e.g. TTS -> text chat)", () => {
@@ -98,6 +99,8 @@ describe("LLM Model Watch VS Code Extension Scanner", () => {
     assert.match(html, /Upgrade to Pro \(\$15\/mo\)/);
     assert.match(html, /Enter License Key/);
     assert.match(html, /2-Min Onboarding Form/);
+    assert.match(html, /Private Email Setup/);
+    assert.match(html, /mailto:marketbrief247@gmail\.com/);
     assert.match(html, /buy\.polar\.sh\/polar_cl_hiyYl2dHMwvxogZpW8ST7fxsvfcjI6dDbVj7g4Cr4b2/);
 
     const proHtml = renderDashboardHtml({
@@ -108,6 +111,13 @@ describe("LLM Model Watch VS Code Extension Scanner", () => {
     });
     assert.match(proHtml, /PRO ACTIVE/);
     assert.doesNotMatch(proHtml, /Enter License Key/);
+
+    const auditMd = formatAuditReportMarkdown([{ ...hits[1], relPath: "app.js" }], statusData);
+    assert.match(auditMd, /Deprecation Audit Report/);
+    assert.match(auditMd, /legacy-chat-01/);
+    const ciYaml = generateCiGuardWorkflowYaml(90);
+    assert.match(ciYaml, /marketbrief247-pixel\/llm-model-watch@v1/);
+    assert.match(ciYaml, /max-days-until: "90"/);
   });
 
   it("validates Polar.sh Pro license keys (LMW-*) and persists activation state", async () => {
