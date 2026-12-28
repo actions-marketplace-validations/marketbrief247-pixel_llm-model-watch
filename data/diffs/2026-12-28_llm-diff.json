@@ -1,0 +1,67 @@
+{
+  "detectedAt": "2026-12-28T21:00:18.527Z",
+  "capturedDate": "2026-12-28",
+  "changeCount": 10,
+  "changes": [
+    {
+      "kind": "NEW_DEPRECATION",
+      "modelId": "inclusionai/ling-3.2-flash",
+      "provider": "inclusionai",
+      "detail": "Deprecation scheduled for 2027-01-04 (7d)."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.0562 -> $0.0638 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-26b-a4b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.1688 -> $0.1913 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Input price changed $0.069 -> $0.2 per 1M tokens."
+    },
+    {
+      "kind": "PRICE_INCREASE",
+      "modelId": "google/gemma-4-31b-it",
+      "provider": "google",
+      "detail": "Output price changed $0.116 -> $0.4 per 1M tokens."
+    },
+    {
+      "kind": "MODEL_REMOVED",
+      "modelId": "anthropic/claude-opus-4.1:batch",
+      "provider": "anthropic",
+      "detail": "Removed from active OpenRouter flagship catalog."
+    },
+    {
+      "kind": "MODEL_REMOVED",
+      "modelId": "google/gemini-2.5-pro-preview",
+      "provider": "google",
+      "detail": "Removed from active OpenRouter flagship catalog."
+    },
+    {
+      "kind": "MODEL_REMOVED",
+      "modelId": "google/gemini-3-pro-image-preview",
+      "provider": "google",
+      "detail": "Removed from active OpenRouter flagship catalog."
+    },
+    {
+      "kind": "MODEL_REMOVED",
+      "modelId": "google/gemini-3.1-flash-image-preview",
+      "provider": "google",
+      "detail": "Removed from active OpenRouter flagship catalog."
+    },
+    {
+      "kind": "MODEL_REMOVED",
+      "modelId": "google/gemini-3.1-flash-lite-preview",
+      "provider": "google",
+      "detail": "Removed from active OpenRouter flagship catalog."
+    }
+  ]
+}

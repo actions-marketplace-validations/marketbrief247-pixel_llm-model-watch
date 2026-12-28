@@ -1079,6 +1079,78 @@
       "costDelta": "Baseline unknown; replacement costs $2 input / $10 output per 1M tokens",
       "summaryEn": "Pilot Sonnet 5.5 before the February 15, 2027 deprecation. It is not a drop-in replacement: test extraction accuracy and schema conformance on representative documents, and verify whether scanned PDFs need a separate OCR step.",
       "summaryJa": "2027年2月15日の提供終了に向け、Sonnet 5.5の試験導入を開始してください。そのまま置き換えられるわけではないため、代表的な文書で抽出精度とスキーマ準拠を検証し、スキャンPDFに別途OCRが必要か確認してください。"
+    },
+    "openrouter:inclusionai/ling-3.2-flash": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:23.853Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "~67% cheaper input, ~44% cheaper output",
+      "summaryEn": "Switch to Claude Haiku 5.5 before January 4, 2027. Test response quality, latency, and API compatibility on representative workloads before changing production traffic.",
+      "summaryJa": "2027年1月4日の提供終了前に、Claude Haiku 5.5へ移行してください。本番トラフィックを切り替える前に、代表的なワークロードで応答品質、レイテンシ、API互換性を確認してください。"
+    },
+    "litellm:azure/gpt-live-1.1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:28.235Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Unknown; Azure pricing unavailable. Replacement: $2 input / $10 output per 1M tokens.",
+      "summaryEn": "Use Claude Sonnet 5.5 for text workloads and complete the migration before February 19, 2027. If you rely on live audio or bidirectional sessions, validate a separate realtime replacement; the catalog does not establish a drop-in equivalent.",
+      "summaryJa": "テキスト処理にはClaude Sonnet 5.5を採用し、2027年2月19日までに移行を完了してください。リアルタイム音声や双方向セッションを利用している場合は、カタログに互換性が確認できる候補がないため、別途リアルタイム対応の移行先を検証してください。"
+    },
+    "litellm:azure/gpt-4o-transcribe": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:31.704Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Listed rates: 20% cheaper input, same output; transcription cost not comparable",
+      "summaryEn": "With 60 days until retirement, prioritize migrating audio transcription to a dedicated speech-to-text service. The listed Claude model is a candidate for downstream text processing only, not a drop-in replacement.",
+      "summaryJa": "提供終了まで60日なので、音声文字起こしは専用の音声認識サービスへの移行を優先してください。推奨のClaudeモデルは文字起こし後のテキスト処理向けの候補であり、直接の代替ではありません。"
+    },
+    "litellm:azure/whisper": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:34.921Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: Whisper pricing unknown; Haiku is $0.10 input / $0.50 output per 1M tokens.",
+      "summaryEn": "No listed model is a drop-in replacement for Azure Whisper; the recommended Haiku ID is for optional transcript post-processing only. Select and validate a speech-to-text service before February 26, 2027.",
+      "summaryJa": "一覧に Azure Whisper をそのまま置き換えられるモデルはなく、推奨欄の Haiku は文字起こし結果の後処理にのみ使用できます。2027年2月26日までに代替の音声認識サービスを選定し、動作を検証してください。"
+    },
+    "litellm:azure/whisper-1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:39.306Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not comparable: Whisper pricing is unknown, and the listed model is priced per text token.",
+      "summaryEn": "No listed model replaces Whisper’s speech-to-text capability; the selected model is suitable only for processing transcripts. Before February 26, 2027, verify regional availability and test a supported Azure speech-to-text alternative.",
+      "summaryJa": "一覧にWhisperの音声認識を代替できるモデルはなく、選定モデルは文字起こし後のテキスト処理専用です。2027年2月26日までに、対象リージョンで利用可能なAzureの音声認識サービスを確認し、移行テストを行ってください。"
+    },
+    "litellm:gpt-4o-mini-transcribe": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:43.247Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "92% cheaper input and 90% cheaper output at listed token rates; excludes speech-to-text costs",
+      "summaryEn": "No listed model is a drop-in speech-to-text replacement. Before February 26, 2027, validate a dedicated transcription service and use the listed Haiku model only if transcript post-processing is needed.",
+      "summaryJa": "一覧に、音声文字起こしをそのまま置き換えられるモデルはありません。2027年2月26日までに専用の文字起こしサービスを検証し、Haikuは文字起こし結果の後処理が必要な場合にのみ使用してください。"
+    },
+    "litellm:gpt-4o-mini-transcribe-2025-12-15": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:47.633Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Listed token rates: 92% lower input, 90% lower output; transcription costs not comparable.",
+      "summaryEn": "No listed model is confirmed as a drop-in audio transcription replacement; the recommended model is for transcript processing only. Verify a dedicated speech-to-text replacement in LiteLLM before February 26, 2027.",
+      "summaryJa": "一覧には音声文字起こしをそのまま置き換えられると確認済みのモデルはなく、推奨モデルは文字起こし後のテキスト処理専用です。2027年2月26日までに、LiteLLMで利用できる専用の音声認識モデルを検証してください。"
+    },
+    "litellm:gpt-4o-transcribe": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-28T21:00:51.013Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input, same output rate at listed token prices; transcription costs are not comparable",
+      "summaryEn": "No listed model is a verified drop-in replacement for audio transcription; Claude Sonnet 5.5 is an option only for processing transcript text. Validate a dedicated speech-to-text model outside this catalog with LiteLLM before February 26, 2027.",
+      "summaryJa": "掲載モデルに音声文字起こしの互換性が確認された代替はなく、Claude Sonnet 5.5は文字起こし後のテキスト処理に限った候補です。2027年2月26日までに、カタログ外の音声認識専用モデルがLiteLLMで動作することを検証してください。"
     }
   }
 }
