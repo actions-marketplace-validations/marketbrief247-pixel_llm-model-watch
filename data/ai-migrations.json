@@ -1151,6 +1151,78 @@
       "costDelta": "20% cheaper input, same output rate at listed token prices; transcription costs are not comparable",
       "summaryEn": "No listed model is a verified drop-in replacement for audio transcription; Claude Sonnet 5.5 is an option only for processing transcript text. Validate a dedicated speech-to-text model outside this catalog with LiteLLM before February 26, 2027.",
       "summaryJa": "掲載モデルに音声文字起こしの互換性が確認された代替はなく、Claude Sonnet 5.5は文字起こし後のテキスト処理に限った候補です。2027年2月26日までに、カタログ外の音声認識専用モデルがLiteLLMで動作することを検証してください。"
+    },
+    "litellm:gpt-4o-transcribe-diarize": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:25.525Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "20% cheaper input, same output at listed rates; excludes transcription and diarization",
+      "summaryEn": "Use this catalog model only for downstream transcript processing; no listed option is a verified drop-in replacement for audio transcription with speaker diarization. Select and test a dedicated replacement before the February 26, 2027 deprecation.",
+      "summaryJa": "このモデルは文字起こし後のテキスト処理にのみ使用してください。カタログ内には、話者分離付きの音声文字起こしをそのまま置き換えられると確認済みのモデルがないため、2027年2月26日の廃止前に専用の代替サービスを選定し、動作を検証してください。"
+    },
+    "litellm:whisper-1": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:28.869Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Not directly comparable: audio minutes vs. text tokens",
+      "summaryEn": "No listed model is a drop-in replacement for whisper-1; the selected Claude model is only an option for processing transcripts. Validate a dedicated speech-to-text model through LiteLLM before February 26, 2027.",
+      "summaryJa": "一覧に whisper-1 をそのまま置き換えられるモデルはなく、選定した Claude モデルは文字起こし後のテキスト処理にのみ利用できます。2027年2月26日までに、LiteLLM 経由で音声認識専用モデルの動作を検証してください。"
+    },
+    "litellm:azure/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:31.919Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Same listed input rate ($2/1M tokens); output costs not comparable",
+      "summaryEn": "None of the listed models can replace Azure GPT Image 1 Mini for image generation; Claude Sonnet 5.5 is an option only for text tasks. Identify and test an Azure image-generation replacement before March 1, 2027.",
+      "summaryJa": "一覧にあるモデルはいずれも Azure GPT Image 1 Mini の画像生成機能を代替できず、Claude Sonnet 5.5 はテキスト処理に限った候補です。2027年3月1日までに、Azure の代替画像生成モデルを選定し、動作を検証してください。"
+    },
+    "litellm:azure/gpt-image-1.5": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:35.961Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% cheaper input; same output rate for text only",
+      "summaryEn": "None of the listed models can replace Azure GPT Image 1.5 for image generation or editing; Claude Sonnet 5.5 is an option only for text tasks such as prompt preparation. Identify and test a dedicated image model before March 1, 2027.",
+      "summaryJa": "一覧のモデルでは Azure GPT Image 1.5 の画像生成・編集機能を代替できません。Claude Sonnet 5.5 はプロンプト作成などのテキスト処理にのみ利用し、2027年3月1日までに画像生成・編集に対応する専用モデルを選定して検証してください。"
+    },
+    "litellm:azure/gpt-image-1.5-2025-12-16": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:39.075Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "Text fallback: 60% cheaper input, same listed output rate; image costs not comparable",
+      "summaryEn": "No listed model can replace Azure GPT Image for image generation or editing; Claude Sonnet 5.5 is a fallback for text-only steps. Verify an active Azure image model and test the integration before March 1, 2027.",
+      "summaryJa": "一覧に画像生成・編集の代替モデルはなく、Claude Sonnet 5.5はテキスト処理にのみ利用できます。2027年3月1日までに、利用可能なAzureの画像モデルを確認し、連携をテストしてください。"
+    },
+    "litellm:azure/gpt-image-2": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:43.368Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% lower listed input rate for text-only use; image costs not comparable",
+      "summaryEn": "No model in the supplied catalog replaces Azure GPT Image 2 for image generation or editing; the recommended model is for text-only steps such as prompt drafting. Select and test a dedicated image model before March 1, 2027.",
+      "summaryJa": "提示されたカタログには、Azure GPT Image 2の画像生成・編集を代替できるモデルはありません。推奨モデルはプロンプト作成などのテキスト処理専用とし、2027年3月1日までに画像生成・編集用のモデルを選定・検証してください。"
+    },
+    "litellm:azure/gpt-image-2-2026-04-21": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:46.845Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-sonnet-5.5",
+      "costDelta": "60% cheaper at listed input rates; output comparison unavailable",
+      "summaryEn": "None of the listed models replaces Azure GPT Image for image generation; Claude Sonnet 5.5 is a fallback for text-only workloads. Confirm an active image-generation model and test it through LiteLLM before March 1, 2027.",
+      "summaryJa": "候補に Azure GPT Image の画像生成を代替できるモデルはなく、Claude Sonnet 5.5 はテキスト処理専用の代替候補です。2027年3月1日までに利用可能な画像生成モデルを選定し、LiteLLM 経由で動作を確認してください。"
+    },
+    "litellm:azure/high/1024-x-1024/gpt-image-1-mini": {
+      "model": "gpt-6.2-sol",
+      "analyzedAt": "2026-12-29T21:00:50.782Z",
+      "urgency": "HIGH",
+      "recommendedReplacement": "anthropic/claude-haiku-5.5",
+      "costDelta": "Unknown: current pricing unavailable",
+      "summaryEn": "No listed model can replace Azure's 1024×1024 image generation; the listed ID is suitable only for text tasks such as drafting image prompts. Select and test an active image-generation model before March 1, 2027.",
+      "summaryJa": "カタログ内に Azure の 1024×1024 画像生成を代替できるモデルはなく、記載のモデルは画像生成用プロンプトの作成などのテキスト処理にのみ利用できます。2027年3月1日までに、提供中の画像生成モデルを選定し、動作を検証してください。"
     }
   }
 }
